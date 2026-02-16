@@ -1,0 +1,28 @@
+{
+  "passed": false,
+  "timestamp": "2026-02-16T16:57:39.065Z",
+  "checks": [
+    {
+      "name": "Content Strategy",
+      "status": "PASS",
+      "message": "contentStrategy set to: generate-from-scratch"
+    },
+    {
+      "name": "Output Directory",
+      "status": "PASS",
+      "message": "output/ folder exists"
+    },
+    {
+      "name": "Content Completeness",
+      "status": "FAIL",
+      "message": "No content files found (checked generated/ and content/lessons/)"
+    },
+    {
+      "name": "Fidelity Check",
+      "status": "PASS",
+      "message": "No fidelity checks required for generate-from-scratch strategy"
+    }
+  ],
+  "summary": "FAIL: 1 critical issues",
+  "metrics": {}
+}

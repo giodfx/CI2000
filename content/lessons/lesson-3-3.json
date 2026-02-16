@@ -1,0 +1,290 @@
+{
+  "lessonId": "lesson-3-3",
+  "moduleId": "unit-3",
+  "title": "Presentation Best Practices & Delivery",
+  "duration": 90,
+  "deliveryMode": "async",
+  "objectives": [
+    "Apply design principles (contrast, alignment, repetition, proximity) for clear healthcare presentations (CO-5)",
+    "Utilize Slide Master and custom layouts for organizational consistency (CO-5)",
+    "Prepare presentations for delivery using Presenter View and rehearsal tools (CO-5)",
+    "Describe best practices for presenting healthcare information to diverse audiences (CO-5)"
+  ],
+  "sourceChunks": [
+    {
+      "source": "https://support.microsoft.com/en-us/office/what-is-a-slide-master-b9abb2a0-7aef-4257-a14e-4329c904da54",
+      "sections": [
+        "What is a Slide Master",
+        "Edit the Slide Master",
+        "Create custom layouts"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/use-presenter-view-in-powerpoint-fe7638e4-76fb-4349-8d81-5eb6b8f4022d",
+      "sections": [
+        "Use Presenter View",
+        "Navigate in Presenter View",
+        "See your notes"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/rehearse-your-slide-show-with-slide-timings-4fcac25a-d244-43fc-8571-3c0e0e6b3498",
+      "sections": [
+        "Rehearse timings",
+        "Set slide timings",
+        "Clear timings"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/print-your-powerpoint-slides-handouts-or-notes-194d4320-aa03-478b-9da0-7b85e4ab0b09",
+      "sections": [
+        "Print slides",
+        "Print handouts",
+        "Print notes pages"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/save-a-presentation-as-a-video-or-a-mp4-in-powerpoint-ba919059-523d-40a8-b99c-557af7f59ed8",
+      "sections": [
+        "Save as video",
+        "Video quality options",
+        "Export settings"
+      ]
+    }
+  ],
+  "content": {
+    "sections": [
+      {
+        "id": "section-1",
+        "type": "text",
+        "title": "CARP Design Principles for Healthcare Presentations",
+        "content": "<p>Effective presentation design is not about being artistic &mdash; it is about communicating clearly. The <strong>CARP principles</strong> (Contrast, Alignment, Repetition, Proximity) are four foundational design rules that transform cluttered, confusing slides into professional, readable presentations. These principles were popularized by designer Robin Williams and apply universally, from clinic brochures to boardroom slide decks. Mastering CARP will immediately improve the quality of every healthcare presentation you create.</p><h4>Contrast: Make Important Elements Stand Out</h4><p><strong>Contrast</strong> means making different elements visually distinct so the audience instantly recognizes what is most important. If two elements are different, make them <em>very</em> different &mdash; not just slightly different. Effective contrast techniques include:</p><ul><li><strong>Font size contrast</strong> &ndash; Use a large, bold title (36&ndash;44 pt) alongside smaller body text (24&ndash;28 pt). The size difference creates a clear visual hierarchy that tells the viewer where to look first.</li><li><strong>Color contrast</strong> &ndash; Place dark text on light backgrounds, or light text on dark backgrounds. Avoid pairing similar colors (like medium blue text on a dark blue background) that make text hard to read. In healthcare presentations, high contrast is especially important for audiences with visual impairments or when presenting in brightly lit clinical environments.</li><li><strong>Weight contrast</strong> &ndash; Use <strong>bold</strong> for key terms and regular weight for supporting text. This draws the eye to critical information like medication names, safety warnings, or procedure steps.</li><li><strong>Shape and size contrast</strong> &ndash; A large image next to small bullet points creates visual interest and prevents the monotonous appearance of text-only slides.</li></ul><h4>Alignment: Create Visual Order</h4><p><strong>Alignment</strong> means every element on the slide should have a visual connection to another element. Nothing should be placed arbitrarily. Strong alignment creates invisible lines that guide the viewer&rsquo;s eye through the content in a logical path.</p><ul><li><strong>Left alignment</strong> is the most readable for English text. Align all body text to the same left margin for clean, professional slides.</li><li><strong>Center alignment</strong> works for titles and short text, but long centered paragraphs are difficult to read because the eye has to search for the beginning of each line.</li><li>Avoid placing objects &ldquo;close to centered&rdquo; or &ldquo;almost aligned.&rdquo; Slight misalignments look like mistakes. Use PowerPoint&rsquo;s <strong>Align tools</strong> (Format &gt; Align) and <strong>Smart Guides</strong> (the red dotted lines that appear when objects are aligned) to snap elements into perfect position.</li></ul><h4>Repetition: Build Consistency</h4><p><strong>Repetition</strong> means using the same visual elements throughout your presentation: the same fonts, colors, bullet styles, image treatments, and layout patterns. Repetition creates a sense of unity and professionalism &mdash; it tells the audience that all slides belong together.</p><ul><li>Choose <strong>two fonts maximum</strong> (one for headings, one for body text) and use them consistently on every slide.</li><li>Use the same <strong>color palette</strong> throughout. In a UMA-branded presentation, this means using navy (#1d6ba6) for headings, teal (#00b4d8) for accents, and dark slate (#2d3748) for body text across every slide.</li><li>Apply the same <strong>bullet style</strong> and <strong>spacing</strong> to all bulleted lists.</li><li>Use the same <strong>image treatment</strong> (e.g., all photos cropped to the same shape or all images given the same border style).</li></ul><h4>Proximity: Group Related Items</h4><p><strong>Proximity</strong> means related items should be placed near each other, and unrelated items should be separated by whitespace. Proximity creates visual groupings that help the audience understand the logical structure of your content without reading every word.</p><ul><li>Keep a heading <strong>close to the content it describes</strong> and farther from the preceding section. If a heading is equidistant between two text blocks, it is unclear which one it belongs to.</li><li>Group related bullet points together and add <strong>extra space</strong> between distinct groups to signal a topic change.</li><li>Place image <strong>captions directly below or beside</strong> the image they describe, not across the slide in a disconnected text box.</li></ul><blockquote><strong>Healthcare Connection:</strong> Compare two versions of a &ldquo;Patient Check-In Procedure&rdquo; slide. <em>Version A</em> has a small title in the same font as the body, text scattered across the slide with inconsistent alignment, six different colors, and bullets with no grouping. <em>Version B</em> has a large bold navy title, left-aligned body text, a consistent blue-and-teal palette, and procedure steps grouped into three logical phases separated by whitespace. Version B is instantly more readable &mdash; that is the power of CARP.</blockquote>",
+        "wordCount": 720
+      },
+      {
+        "id": "table-1",
+        "type": "table",
+        "title": "CARP Design Principles with Healthcare Examples",
+        "sectionId": "section-1",
+        "placement": "after-section",
+        "table": {
+          "headers": [
+            "Principle",
+            "Definition",
+            "Healthcare Presentation Example",
+            "Common Mistakes to Avoid"
+          ],
+          "rows": [
+            [
+              "Contrast",
+              "Make different elements visually distinct to establish hierarchy",
+              "Large, bold navy title over smaller body text; a bright teal callout box for safety warnings",
+              "Using similar font sizes for title and body; low-contrast color combinations (gray text on white)"
+            ],
+            [
+              "Alignment",
+              "Every element should have a visual connection to other elements on the slide",
+              "All body text left-aligned to the same margin; images snapped to grid using PowerPoint's Align tools",
+              "Objects placed \"approximately\" in position; mixing left, center, and right alignment on the same slide"
+            ],
+            [
+              "Repetition",
+              "Use the same design elements (fonts, colors, styles) consistently throughout",
+              "Same two fonts on every slide; navy headings and teal accents across all 20 training slides",
+              "Using a different font or color scheme on each slide; inconsistent bullet styles"
+            ],
+            [
+              "Proximity",
+              "Group related items together; separate unrelated items with whitespace",
+              "Procedure steps grouped into logical phases with spacing between groups; captions placed directly under images",
+              "Heading equidistant between two text blocks; all content crammed together with no visual breathing room"
+            ]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "title": "The 6x6 Rule and Color Theory for Healthcare Slides",
+        "content": "<p>Beyond the CARP principles, two additional guidelines are essential for creating clear, effective slides: the <strong>6x6 rule</strong> for text quantity and <strong>color theory</strong> for visual communication.</p><h4>The 6x6 Rule</h4><p>The 6x6 rule is a widely cited guideline for limiting text on presentation slides: use no more than <strong>six bullet points per slide</strong> and no more than <strong>six words per bullet</strong>. While strict adherence is not always practical, the underlying principle is critical &mdash; <strong>slides should support your message, not replace it</strong>. Your slides are a visual aid; the detailed explanation comes from you, the presenter, or from the narration track in a self-running presentation.</p><p>Why does this matter in healthcare? Consider a training slide about medication safety. If you place an entire paragraph about each safety step on the slide, the audience will read the slide instead of listening to your explanation. Their attention splits, and retention drops. Instead, use short, keyword-driven bullets on the slide and expand on each point verbally:</p><ul><li><strong>Too much text:</strong> &ldquo;Always verify the patient&rsquo;s full legal name by checking their wristband and asking them to state their name and date of birth before administering any medication.&rdquo;</li><li><strong>6x6 approach:</strong> &ldquo;Verify patient identity: name + DOB&rdquo;</li></ul><p>The abbreviated bullet prompts your talking point without overwhelming the slide. Detailed information belongs in your <strong>speaker notes</strong> or printed handouts.</p><h4>Color Theory for Healthcare Presentations</h4><p>Color communicates meaning before anyone reads a word. In healthcare contexts, certain colors carry strong associations that you can leverage &mdash; or accidentally misuse:</p><ul><li><strong>Blue and navy</strong> &ndash; Convey trust, professionalism, and stability. These are the most common colors in healthcare branding (including UMA&rsquo;s navy #1d6ba6) because they project competence and reliability.</li><li><strong>Green</strong> &ndash; Associated with health, growth, and safety. Use green for positive outcomes, success messages, or environmental themes.</li><li><strong>Teal and light blue</strong> &ndash; Modern, clean, and calming. Teal (#00b4d8) works well as an accent color that adds energy to a blue palette without feeling aggressive.</li><li><strong>Gold and warm tones</strong> &ndash; Convey warmth, optimism, and human connection. Gold (#f0a030) is effective for highlighting achievements, callout boxes, or &ldquo;did you know&rdquo; elements.</li><li><strong>Red</strong> &ndash; Signals urgency, danger, or errors. In healthcare, red should be reserved for critical warnings, error states, and emergencies. Using red casually (e.g., for decorative headings) dilutes its power when you truly need it.</li><li><strong>White and light gray</strong> &ndash; Create breathing room and prevent visual overload. Use generous whitespace to let content &ldquo;breathe.&rdquo;</li></ul><h4>Accessibility and Color</h4><p>Never rely on color alone to convey information. Someone who is color-blind may not distinguish between red (danger) and green (safe) without additional cues like icons, labels, or patterns. WCAG 2.1 AA standards require a minimum <strong>contrast ratio of 4.5:1</strong> for normal text and 3:1 for large text. PowerPoint&rsquo;s Accessibility Checker flags low-contrast combinations automatically.</p><blockquote><strong>Healthcare Connection:</strong> A clinic quality coordinator creates a dashboard slide showing patient satisfaction metrics. She uses navy for the slide header, teal for above-target scores, gold for at-target scores, and soft coral for below-target scores. Each score also includes an upward arrow, checkmark, or downward arrow icon so the meaning is clear to viewers who cannot distinguish the colors &mdash; meeting both design and accessibility standards.</blockquote>",
+        "wordCount": 600
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "title": "Slide Master and Custom Layouts",
+        "content": "<p>The <strong>Slide Master</strong> is the behind-the-scenes control center for your presentation&rsquo;s design. Changes made on the Slide Master automatically apply to every slide in the presentation, making it the most powerful tool for ensuring consistency and saving time. For healthcare organizations that produce many presentations &mdash; training sessions, department reports, patient education materials &mdash; a well-designed Slide Master is essential for maintaining professional branding.</p><h4>Understanding the Slide Master Hierarchy</h4><p>Navigate to <strong>View &gt; Slide Master</strong> to enter Slide Master view. On the left, you will see a hierarchy of slide thumbnails:</p><ul><li><strong>Slide Master</strong> (the large thumbnail at the top) &ndash; The &ldquo;parent&rdquo; slide that controls global design elements: background, fonts, colors, logo placement, and footer information. Any change here cascades to <em>all</em> layouts below it.</li><li><strong>Slide Layouts</strong> (the smaller thumbnails below) &ndash; Individual layout templates that inherit from the Slide Master but can have unique placeholder arrangements. These correspond to the layouts you choose from the <strong>Home &gt; New Slide</strong> dropdown (Title Slide, Title and Content, Two Content, etc.).</li></ul><h4>Editing the Slide Master</h4><p>In Slide Master view, select the large Slide Master thumbnail and make your global changes:</p><ul><li><strong>Insert your organization&rsquo;s logo</strong> &ndash; Place the clinic or university logo in a consistent position (typically the bottom-right or top-left corner). Because it is on the Slide Master, the logo appears on every slide automatically.</li><li><strong>Set default fonts</strong> &ndash; Select <strong>Fonts</strong> on the Slide Master tab to choose a heading font and body font that match your organization&rsquo;s branding. For UMA presentations, this might be Inter for headings and an easily readable sans-serif like Calibri for body text.</li><li><strong>Set default colors</strong> &ndash; Select <strong>Colors</strong> to select or customize a theme color palette. Map your organization&rsquo;s brand colors to the accent positions so every chart, SmartArt, and shape automatically uses the correct colors.</li><li><strong>Configure footers</strong> &ndash; Add slide numbers, dates, or footer text (such as &ldquo;Confidential &ndash; Internal Training Only&rdquo;) that appears on every slide.</li><li><strong>Set background</strong> &ndash; Apply a background color, gradient, or subtle pattern that creates the right mood without competing with content.</li></ul><h4>Creating Custom Layouts</h4><p>If the built-in layouts do not meet your needs, create a custom layout. In Slide Master view, select <strong>Insert Layout</strong> on the Slide Master tab. A new blank layout appears in the hierarchy. Add placeholders by selecting <strong>Insert Placeholder</strong> and choosing the type (Content, Text, Picture, Chart, Table, SmartArt, Media, or Online Image). Position and size the placeholders to create your custom arrangement, then <strong>rename the layout</strong> by right-clicking and selecting <strong>Rename Layout</strong>.</p><p>Custom layouts are valuable when your organization uses a recurring slide format that does not match any built-in layout. For example, a healthcare training department might create a custom layout called &ldquo;Case Study&rdquo; with a large picture placeholder on the left for a patient scenario image, a text placeholder on the upper right for the scenario description, and a content placeholder on the lower right for discussion questions.</p><h4>Closing Slide Master View</h4><p>When you have finished editing, select <strong>Close Master View</strong> on the Slide Master tab to return to Normal view. All slides in your presentation now reflect the changes you made. Any new slides you add will inherit the updated Slide Master design and have access to your custom layouts.</p><blockquote><strong>Healthcare Connection:</strong> A clinic administrator creates a branded Slide Master for the organization: the clinic&rsquo;s logo in the bottom-right corner, a navy (#1d6ba6) header bar at the top of every slide, Inter font for headings, Calibri for body text, and a custom &ldquo;Case Study&rdquo; layout with a patient scenario structure. She saves this as a .potx template file. Now every staff member who creates a presentation starts with consistent, professional branding &mdash; no manual formatting required.</blockquote>",
+        "wordCount": 640
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "title": "Presenter View, Rehearsal, and Delivery Preparation",
+        "content": "<p>Creating great slides is only half the job &mdash; delivering the presentation effectively is equally important. PowerPoint provides tools that help you prepare, practice, and deliver with confidence. For healthcare professionals who present to colleagues, patients, or leadership, these tools make the difference between a nervous, disorganized delivery and a smooth, professional one.</p><h4>Presenter View</h4><p><strong>Presenter View</strong> is a dual-screen feature that shows the audience the slide show on one screen (typically a projector or monitor) while showing the presenter a private control panel on their own screen. To enable Presenter View, go to <strong>Slide Show tab</strong> and check <strong>Use Presenter View</strong>. When you start the slide show, the audience sees only the current slide in full screen, while your screen displays:</p><ul><li><strong>The current slide</strong> &ndash; A large preview of what the audience is seeing.</li><li><strong>The next slide</strong> &ndash; A smaller preview so you know what is coming and can transition smoothly.</li><li><strong>Speaker notes</strong> &ndash; Your detailed notes for the current slide, displayed in a resizable text area. This eliminates the need for printed note cards.</li><li><strong>Timer and clock</strong> &ndash; Shows how long you have been presenting and the current time, helping you stay on schedule.</li><li><strong>Navigation controls</strong> &ndash; Arrows to advance or go back, a slide grid to jump to any slide, and zoom tools to magnify a specific area of the current slide.</li><li><strong>Pen and laser pointer tools</strong> &ndash; Draw on slides or point to specific elements during your presentation. Annotations can be saved or discarded after the show.</li><li><strong>Subtitles toggle</strong> &ndash; Enable real-time subtitles that display your spoken words at the bottom of the audience&rsquo;s screen, supporting accessibility and multilingual audiences.</li></ul><h4>Rehearse Timings</h4><p>The <strong>Rehearse Timings</strong> feature (Slide Show tab &gt; Rehearse Timings) lets you practice your presentation while PowerPoint records how long you spend on each slide. A small timer appears in the upper-left corner as you advance through the slides at your natural pace. When you finish, PowerPoint asks if you want to save the recorded timings. If you do, the presentation will advance automatically at the rehearsed pace during Slide Show mode.</p><p>Rehearsal tips for healthcare presentations:</p><ul><li>Practice in the actual room where you will present, if possible. Familiarity with the space reduces anxiety.</li><li>Time yourself to ensure you fit within your allotted slot. Healthcare training sessions often have strict time limits due to clinical scheduling.</li><li>Speak at a measured pace, especially when introducing medical terminology or complex procedures.</li><li>Plan pauses after key slides to allow time for questions or audience reflection.</li><li>If your rehearsed time exceeds the allotted time, identify slides that can be condensed or moved to a handout.</li></ul><h4>Speaker Notes: Your Presentation Safety Net</h4><p>Speaker notes are your private reference during delivery. In Presenter View, notes appear on your screen while the audience sees only the slide. Effective speaker notes for healthcare presentations should include:</p><ul><li><strong>Key talking points</strong> &ndash; The main message for each slide, written as brief reminders rather than full paragraphs.</li><li><strong>Statistics and citations</strong> &ndash; Specific numbers, study references, or regulatory citations you want to mention without cluttering the slide.</li><li><strong>Transition phrases</strong> &ndash; How you plan to move from one topic to the next (e.g., &ldquo;Now that we&rsquo;ve covered the policy, let&rsquo;s look at a real-world scenario&hellip;&rdquo;).</li><li><strong>Anticipated questions</strong> &ndash; Common questions the audience might ask, with prepared responses.</li><li><strong>Timing cues</strong> &ndash; Notes like &ldquo;You should be at the 10-minute mark here&rdquo; to help with pacing.</li></ul><blockquote><strong>Healthcare Connection:</strong> A charge nurse presents a hand hygiene compliance update to her unit. She uses Presenter View to reference her speaker notes (including CDC compliance statistics and departmental data) without turning away from the audience. The timer in Presenter View helps her stay within the 15-minute slot before shift change. After the presentation, she uses the pen tool to circle a specific area of the compliance chart in response to a colleague&rsquo;s question.</blockquote>",
+        "wordCount": 670
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "title": "Printing, Exporting, and Presentation Etiquette",
+        "content": "<p>Presentations live beyond the slide show. Healthcare professionals frequently need to print handouts, export files in different formats, and follow professional etiquette standards for effective delivery. This section covers the final steps that take your presentation from the screen to the audience.</p><h4>Printing Options</h4><p>Navigate to <strong>File &gt; Print</strong> to access PowerPoint&rsquo;s print options. Under <strong>Settings</strong>, the <strong>Print Layout</strong> dropdown offers several formats:</p><ul><li><strong>Full Page Slides</strong> &ndash; One slide per page. Best for reviewing your own work or creating poster-sized prints for a display board.</li><li><strong>Notes Pages</strong> &ndash; One slide per page with the speaker notes printed below. Ideal for creating a presenter&rsquo;s script or sharing detailed training documentation with staff who could not attend.</li><li><strong>Outline</strong> &ndash; Prints only the text content in outline format. Useful for reviewing the structure and content flow without visual distractions.</li><li><strong>Handouts</strong> &ndash; Multiple slides per page (1, 2, 3, 4, 6, or 9 slides per page). The 3-slides-per-page layout includes lined space next to each slide for audience note-taking &mdash; the most popular choice for training handouts. The 6-slides-per-page layout is more economical for reference copies.</li></ul><p>In healthcare settings, printed handouts serve important functions: staff members may need to reference safety procedures at their workstation, training coordinators file handouts as documentation of completed training, and patient education materials may be printed for take-home use.</p><h4>Exporting Presentations</h4><p>PowerPoint can export your presentation in multiple formats to meet different distribution needs:</p><ul><li><strong>PDF (File &gt; Save As &gt; PDF)</strong> &ndash; Creates a non-editable document that preserves your exact layout. PDFs are ideal for emailing to staff, uploading to a learning management system, or posting on a clinic intranet. Every viewer sees the same design regardless of whether they have PowerPoint installed.</li><li><strong>Video/MP4 (File &gt; Export &gt; Create a Video)</strong> &ndash; Exports the presentation as a video file with your recorded narration and slide timings. Choose from Ultra HD (4K), Full HD (1080p), HD (720p), or Standard (480p). Videos can be uploaded to YouTube, a clinic&rsquo;s website, an LMS, or played on waiting room screens.</li><li><strong>GIF (File &gt; Export &gt; Create an Animated GIF)</strong> &ndash; Exports slides as an animated GIF that loops through the presentation. Useful for embedding a brief visual overview in an email or web page.</li><li><strong>Images (File &gt; Save As &gt; JPEG or PNG)</strong> &ndash; Exports each slide as an individual image file. Useful for social media posts, website content, or incorporating slides into other documents.</li><li><strong>PowerPoint Show (.ppsx)</strong> &ndash; A special format that opens directly in Slide Show mode (no editing interface). Perfect for kiosk-style displays where you want viewers to see only the presentation, not the editing tools.</li></ul><h4>Presentation Etiquette and Delivery Best Practices</h4><p>Professional presentation delivery goes beyond the slides themselves. Follow these etiquette guidelines for healthcare settings:</p><ul><li><strong>Know your audience</strong> &ndash; A presentation for physicians uses different terminology and depth than one for administrative staff or patients. Adapt your language, examples, and level of detail accordingly.</li><li><strong>Arrive early and test your technology</strong> &ndash; Connect your laptop to the projector, test audio/video playback, and verify that Presenter View works correctly. Technical difficulties erode credibility.</li><li><strong>Begin with an agenda</strong> &ndash; A brief overview slide tells the audience what to expect, how long the presentation will take, and when questions will be addressed.</li><li><strong>Maintain eye contact</strong> &ndash; With Presenter View, your notes are on the screen in front of you, so you never need to turn your back to read from the projected slide.</li><li><strong>Pace yourself</strong> &ndash; Allow time for questions after key sections. In clinical training, staff often have immediate practical questions (&ldquo;How does this apply to our specific workflow?&rdquo;) that are best addressed in the moment.</li><li><strong>End with a clear call to action</strong> &ndash; In healthcare training, the final slide should state exactly what the audience is expected to do differently. &ldquo;Questions?&rdquo; is not a strong ending &mdash; &ldquo;Starting Monday, use the new check-in procedure outlined today&rdquo; gives the audience a clear takeaway.</li><li><strong>Distribute materials after, not before</strong> &ndash; If you hand out printed slides before presenting, the audience reads ahead instead of listening. Distribute handouts after the presentation or provide them electronically.</li></ul><blockquote><strong>Healthcare Connection:</strong> After completing a staff training presentation on the new patient intake process, the training coordinator exports the presentation as a PDF for the clinic&rsquo;s shared drive, prints 3-per-page handouts with note-taking lines for attendees who want a physical copy, and saves a .ppsx version to display in the break room for staff who missed the live session. She also exports a 1080p MP4 video with narration for remote employees to view through the LMS on their own schedule.</blockquote>",
+        "wordCount": 780
+      },
+      {
+        "id": "table-2",
+        "type": "table",
+        "title": "PowerPoint Export Formats and Healthcare Use Cases",
+        "sectionId": "section-5",
+        "placement": "after-section",
+        "table": {
+          "headers": [
+            "Export Format",
+            "File Extension",
+            "When to Use in Healthcare"
+          ],
+          "rows": [
+            [
+              "PDF",
+              ".pdf",
+              "Email distribution to staff, LMS uploads, patient handouts, clinic intranet posting, archiving training documentation"
+            ],
+            [
+              "Video (MP4)",
+              ".mp4",
+              "Self-paced training modules for LMS, waiting room displays, patient portal education videos, remote staff training"
+            ],
+            [
+              "PowerPoint Show",
+              ".ppsx",
+              "Kiosk-style displays in lobbies or break rooms, unattended presentations, self-running training loops"
+            ],
+            [
+              "Animated GIF",
+              ".gif",
+              "Email newsletters, internal communications, brief visual summaries of processes or changes"
+            ],
+            [
+              "Images (JPEG/PNG)",
+              ".jpg / .png",
+              "Individual slides for social media posts, website content, embedding into Word documents or newsletters"
+            ],
+            [
+              "Notes Pages (Print)",
+              "Paper / PDF",
+              "Presenter scripts, training documentation for compliance files, detailed reference for staff who missed live sessions"
+            ]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      }
+    ],
+    "activities": [
+      {
+        "type": "knowledge-check",
+        "id": "kc-3-3-1",
+        "title": "CARP Design Principles Application",
+        "prompt": "A healthcare trainer reviews a presentation slide and notices the following issues: the title is the same size and weight as the body text, three different fonts are used on one slide, and a bullet list about safety procedures is mixed with unrelated contact information without any spacing. Which CARP principles are being violated?",
+        "options": [
+          "Only Contrast",
+          "Only Repetition and Proximity",
+          "Contrast, Repetition, and Proximity",
+          "Alignment only"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Three CARP principles are being violated: Contrast (the title and body text are the same size/weight, so nothing stands out), Repetition (three different fonts break consistency), and Proximity (safety procedures and contact information are mixed together without spacing to separate unrelated groups). Alignment is not specifically described as an issue in this scenario. Fixing these would mean making the title larger/bolder, using a maximum of two fonts consistently, and separating the safety content from the contact information with whitespace.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-3-3-2",
+        "title": "Slide Master Usage",
+        "prompt": "A clinic wants its logo to appear in the bottom-right corner of EVERY slide in a 30-slide training presentation. What is the MOST efficient way to accomplish this?",
+        "options": [
+          "Copy and paste the logo onto each of the 30 slides individually",
+          "Insert the logo on the Slide Master so it appears automatically on all current and future slides",
+          "Insert the logo on the first slide and hope it carries forward",
+          "Add the logo to the Notes Pane of each slide"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Inserting the logo on the Slide Master is the most efficient approach because any element placed on the Slide Master automatically appears on every slide that uses layouts derived from that master. This means all 30 existing slides immediately display the logo, and any new slides added later will also include it. Copying and pasting to 30 slides is time-consuming and error-prone, the first slide only affects that slide, and the Notes Pane is not visible to the audience during the presentation.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-3-3-3",
+        "title": "Export Format Selection",
+        "prompt": "A health educator has created a narrated PowerPoint training on infection control procedures. Remote staff across three clinic locations need to complete this training on their own schedule through the organization's learning management system (LMS). Which export format is BEST suited for this purpose?",
+        "options": [
+          "Print 3-per-page handouts and mail them to each location",
+          "Save as a .ppsx PowerPoint Show and email the file",
+          "Export as a 1080p MP4 video and upload it to the LMS",
+          "Export each slide as a JPEG image and upload the image files"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Exporting as a 1080p MP4 video is the best choice because it preserves the narration, slide timings, and visual design in a universally playable format that can be uploaded to any LMS. Staff can watch the training on their own schedule from any location. Printed handouts cannot convey narration, a .ppsx file requires PowerPoint to be installed, and JPEG images lose narration, animations, and the sequential flow of the presentation.",
+        "placement": "end-of-lesson"
+      }
+    ]
+  },
+  "videoResources": [
+    {
+      "title": "10X Your PowerPoint Skills with AI",
+      "url": "https://www.youtube.com/watch?v=aK8ix1PXd5k",
+      "source": "Kevin Stratvert",
+      "duration": "12:00",
+      "placement": "after-section",
+      "sectionId": "section-2"
+    },
+    {
+      "title": "How to Make Video in PowerPoint (Record and Export)",
+      "url": "https://www.youtube.com/watch?v=VWUxQ3S8S_A",
+      "source": "Kevin Stratvert",
+      "duration": "10:00",
+      "placement": "after-section",
+      "sectionId": "section-4"
+    }
+  ],
+  "metadata": {
+    "totalWordCount": 3510,
+    "estimatedReadingTime": "15 minutes",
+    "bloomsLevel": "Creating",
+    "citations": [
+      "Microsoft. (2026). What is a Slide Master? Retrieved from https://support.microsoft.com/en-us/office/what-is-a-slide-master-b9abb2a0-7aef-4257-a14e-4329c904da54",
+      "Microsoft. (2026). Use Presenter View in PowerPoint. Retrieved from https://support.microsoft.com/en-us/office/use-presenter-view-in-powerpoint-fe7638e4-76fb-4349-8d81-5eb6b8f4022d",
+      "Microsoft. (2026). Rehearse your slide show with Slide Timings. Retrieved from https://support.microsoft.com/en-us/office/rehearse-your-slide-show-with-slide-timings-4fcac25a-d244-43fc-8571-3c0e0e6b3498",
+      "Microsoft. (2026). Print your PowerPoint slides, handouts, or notes. Retrieved from https://support.microsoft.com/en-us/office/print-your-powerpoint-slides-handouts-or-notes-194d4320-aa03-478b-9da0-7b85e4ab0b09",
+      "Microsoft. (2026). Save a presentation as a video or MP4 in PowerPoint. Retrieved from https://support.microsoft.com/en-us/office/save-a-presentation-as-a-video-or-a-mp4-in-powerpoint-ba919059-523d-40a8-b99c-557af7f59ed8"
+    ],
+    "healthcareContext": {
+      "scenariosIncluded": [
+        "Before-and-after evaluation of a Patient Check-In Procedure slide using CARP principles",
+        "Quality coordinator creating a patient satisfaction dashboard with accessible color coding",
+        "Clinic administrator building a branded Slide Master with logo, colors, and custom Case Study layout",
+        "Charge nurse using Presenter View with CDC compliance statistics in speaker notes",
+        "Training coordinator exporting presentation as PDF, printed handouts, .ppsx, and MP4 for multi-channel distribution"
+      ],
+      "applicationsHighlighted": [
+        "CARP design principles (Contrast, Alignment, Repetition, Proximity)",
+        "6x6 rule for slide text reduction",
+        "Color theory and WCAG 2.1 AA contrast requirements",
+        "Slide Master editing and custom layout creation",
+        "Presenter View with speaker notes, timer, and navigation",
+        "Rehearse Timings for presentation practice",
+        "Print options (handouts, notes pages, outline)",
+        "Export formats (PDF, MP4 video, PPSX, GIF, JPEG/PNG)",
+        "Professional presentation etiquette for healthcare audiences"
+      ]
+    }
+  }
+}

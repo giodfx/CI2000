@@ -1,0 +1,225 @@
+{
+  "lessonId": "lesson-4-1",
+  "moduleId": "unit-4",
+  "title": "Excel Foundations",
+  "duration": 90,
+  "deliveryMode": "async",
+  "objectives": [
+    "Navigate the Excel interface and identify key components (cells, rows, columns, sheets, formula bar) (CO-6)",
+    "Enter, edit, and format different data types (text, numbers, dates) in cells (CO-6)",
+    "Apply number formatting, cell styles, column widths, and row heights for readable worksheets (CO-6)",
+    "Create basic spreadsheets for tracking healthcare data (patient vitals, schedules, inventories) (CO-6)"
+  ],
+  "sourceChunks": [
+    {
+      "source": "https://support.microsoft.com/en-us/office/basic-tasks-in-excel-dc775dd1-fa52-430f-9c3c-d998d1735fca",
+      "sections": ["Create a workbook", "Enter data", "Format cells", "Basic tasks in Excel"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/overview-of-formulas-in-excel-ecfdc708-9162-49e8-b993-c311f47ca173",
+      "sections": ["Cell references", "A1 reference style", "Understanding cell ranges"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/format-numbers-in-cells-85a08bca-5c01-4183-ac07-e2d8a3de2e86",
+      "sections": ["Format numbers", "Number formats", "Custom number formats", "Date and time formats"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/freeze-panes-to-lock-rows-and-columns-dab2ffc9-020d-4026-8121-67dd25f2508f",
+      "sections": ["Freeze panes", "Lock rows and columns", "Split panes"]
+    },
+    {
+      "source": "https://learn.microsoft.com/en-us/training/modules/get-started-with-excel/",
+      "sections": ["Get started with Excel", "Excel interface", "Workbook basics"]
+    }
+  ],
+  "content": {
+    "sections": [
+      {
+        "id": "section-1",
+        "type": "text",
+        "title": "The Excel Interface: Your Healthcare Data Command Center",
+        "content": "<p>Microsoft Excel is the most widely used spreadsheet application in the world, and it plays a critical role in healthcare administration. From tracking patient vitals to managing supply inventories and scheduling staff shifts, Excel provides the grid-based workspace that healthcare professionals rely on every day. Before you can harness its power, you need to understand the interface &mdash; the controls and areas you will interact with to enter, organize, and analyze data.</p><h4>Opening Excel and Creating a Workbook</h4><p>When you launch Microsoft Excel, you are greeted by the <strong>Start screen</strong>, which offers options to create a <strong>Blank workbook</strong> or choose from a gallery of templates. For most healthcare data tasks, you will start with a blank workbook. According to Microsoft's official documentation, a <strong>workbook</strong> is an Excel file that contains one or more <strong>worksheets</strong> (also called sheets or tabs). Think of a workbook as a binder and each worksheet as a separate page within it. A clinic might use one workbook with separate sheets for each month's patient visit data, or a medical office might have one sheet for the appointment schedule and another for supply orders.</p><h4>Key Interface Elements</h4><p>Once you open a blank workbook, the Excel window presents several important areas you must learn to navigate:</p><ul><li><strong>Ribbon</strong> &ndash; The horizontal toolbar across the top of the window, organized into tabs (Home, Insert, Page Layout, Formulas, Data, Review, View). Each tab groups related commands. The <strong>Home</strong> tab is where you will spend most of your time, as it contains formatting, clipboard, and basic editing tools.</li><li><strong>Formula Bar</strong> &ndash; Located just below the Ribbon, the formula bar displays the contents of the currently selected cell. When you type a formula or edit cell data, your input appears here. The formula bar is essential for reviewing and correcting data entry.</li><li><strong>Name Box</strong> &ndash; Positioned to the left of the formula bar, the Name Box shows the <strong>cell reference</strong> (address) of the active cell, such as <em>A1</em> or <em>D15</em>. You can also select the Name Box and type a cell address to jump directly to that cell &mdash; extremely helpful in large worksheets with hundreds of rows of patient data.</li><li><strong>Worksheet Grid</strong> &ndash; The main area of the screen, composed of <strong>columns</strong> (labeled with letters: A, B, C&hellip;) and <strong>rows</strong> (labeled with numbers: 1, 2, 3&hellip;). The intersection of a column and a row is a <strong>cell</strong>. Each cell has a unique address based on its column letter and row number, such as <em>B3</em> (column B, row 3).</li><li><strong>Sheet Tabs</strong> &ndash; Located at the bottom of the window, sheet tabs let you switch between worksheets in the same workbook. You can right-click a tab to rename, insert, delete, or color-code sheets for better organization.</li><li><strong>Status Bar</strong> &ndash; The bar at the very bottom of the Excel window. When you select a range of cells containing numbers, the status bar automatically displays the <strong>Average</strong>, <strong>Count</strong>, and <strong>Sum</strong> of those values &mdash; a quick way to spot-check data without writing a formula.</li></ul><h4>Cell References and Ranges</h4><p>Understanding <strong>cell references</strong> is fundamental to everything you do in Excel. The <strong>A1 reference style</strong> identifies each cell by its column letter followed by its row number. For example, the cell in the third column and fifth row is <em>C5</em>. A <strong>range</strong> is a group of adjacent cells identified by the top-left and bottom-right cells, separated by a colon. The range <em>A1:C10</em> includes all cells from column A through column C, rows 1 through 10. Ranges are used constantly in formulas, formatting, and printing.</p><blockquote><strong>Healthcare Connection:</strong> Imagine you are setting up a patient vitals log. Column A holds patient names, column B holds dates, and columns C through F hold systolic blood pressure, diastolic blood pressure, heart rate, and temperature. The cell reference <em>C2</em> might contain the first patient's systolic reading. The range <em>C2:F50</em> would encompass all vitals data for up to 49 patients. Understanding these references is the first step toward building formulas that analyze your clinical data.</blockquote>",
+        "wordCount": 720
+      },
+      {
+        "id": "table-1",
+        "type": "table",
+        "title": "Excel Interface Elements and Their Functions",
+        "sectionId": "section-1",
+        "placement": "after-section",
+        "table": {
+          "headers": ["Interface Element", "Location", "Function", "Healthcare Example"],
+          "rows": [
+            ["Ribbon", "Top of window (tabbed toolbar)", "Groups commands by category (Home, Insert, Formulas, Data, etc.)", "Use the Home tab to bold column headers in a patient tracking sheet"],
+            ["Formula Bar", "Below the Ribbon", "Displays and allows editing of the active cell's contents or formula", "Review a SUM formula calculating total supply costs"],
+            ["Name Box", "Left of Formula Bar", "Shows the address of the active cell; type an address to navigate directly", "Jump to cell A500 in a large patient roster by typing A500"],
+            ["Worksheet Grid", "Center of window", "Rows and columns forming cells where data is entered and organized", "Enter patient names in column A, vitals readings in columns B-F"],
+            ["Sheet Tabs", "Bottom of window", "Switch between worksheets; rename, add, delete, or color-code tabs", "Separate tabs for January, February, and March patient visits"],
+            ["Status Bar", "Very bottom of window", "Displays quick calculations (Sum, Average, Count) for selected cells", "Select a column of blood pressure readings to see the average instantly"],
+            ["Quick Access Toolbar", "Top-left corner (above Ribbon)", "Customizable toolbar for frequently used commands (Save, Undo, Redo)", "Add Print Preview for quick access when printing medication logs"]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "title": "Data Entry: Text, Numbers, Dates, and Auto-Fill",
+        "content": "<p>The core purpose of a spreadsheet is to hold data, and Excel accepts several types of data in each cell. Understanding these data types and how Excel treats them is essential for building accurate healthcare spreadsheets.</p><h4>Text (Labels)</h4><p><strong>Text entries</strong> &mdash; also called labels &mdash; are any entries that Excel does not recognize as numbers, dates, or formulas. Column headers like <em>Patient Name</em>, <em>Date of Visit</em>, or <em>Diagnosis Code</em> are text entries. By default, text aligns to the <strong>left</strong> side of a cell. Text entries cannot be used in mathematical calculations, but they are crucial for labeling and organizing your data. In healthcare spreadsheets, text entries often include patient names, medical record numbers (MRNs), department names, and procedure descriptions.</p><h4>Numbers (Values)</h4><p><strong>Number entries</strong> are values that Excel can use in calculations. Examples include blood pressure readings (120, 80), patient ages (45), dosage amounts (500), and dollar amounts (25.00). By default, numbers align to the <strong>right</strong> side of a cell. If you enter a number and it appears left-aligned, Excel may be interpreting it as text &mdash; often because of an invisible space or apostrophe before the number. Watch for this common data entry issue, especially when working with medical record numbers or insurance ID numbers that may contain leading zeros.</p><h4>Dates and Times</h4><p><strong>Date and time entries</strong> are a special category in Excel. While dates appear as text (e.g., <em>02/16/2026</em>), Excel actually stores them as <strong>serial numbers</strong> behind the scenes. This allows Excel to perform calculations with dates, such as determining how many days have passed between a patient's admission and discharge. Enter dates in a format Excel recognizes, such as <em>2/16/2026</em>, <em>Feb 16, 2026</em>, or <em>2026-02-16</em>. If Excel does not recognize your date format, it will store the entry as text, and date calculations will not work.</p><h4>Entering Data Efficiently</h4><p>When entering data into Excel, several keyboard techniques speed up the process:</p><ul><li><strong>Tab</strong> &ndash; Press Tab to move one cell to the right after entering data. This is efficient when filling out a row of patient information (name, date, vitals, notes).</li><li><strong>Enter</strong> &ndash; Press Enter to move one cell down. Use this when entering a list of values in a column, such as a series of patient names.</li><li><strong>Ctrl+Enter</strong> &ndash; Confirms the entry and keeps the cursor in the same cell. Useful when you want to verify data before moving on.</li><li><strong>Escape</strong> &ndash; Cancels the current entry and restores the cell to its previous value.</li></ul><h4>Auto-Fill: Excel's Time-Saving Feature</h4><p>One of Excel's most powerful data entry features is <strong>Auto-Fill</strong>. When you enter data that follows a pattern &mdash; such as dates, days of the week, months, or numbered sequences &mdash; Excel can automatically extend the pattern to fill adjacent cells. To use Auto-Fill:</p><ol><li>Enter the first value (e.g., <em>Monday</em> or <em>January</em>) in a cell.</li><li>Hover over the small square in the bottom-right corner of the cell (the <strong>fill handle</strong>).</li><li>Click and drag the fill handle down or across to fill the series.</li></ol><p>For numeric sequences, enter at least two values to establish the pattern (e.g., enter <em>1</em> in one cell and <em>2</em> in the next), select both cells, then drag the fill handle. Auto-Fill is invaluable in healthcare spreadsheets &mdash; you can quickly generate a column of appointment dates, a series of patient ID numbers, or a list of months for a yearly tracking report.</p><h4>Editing Cells</h4><p>To <strong>edit</strong> an existing cell, you have three options:</p><ul><li><strong>Overwrite</strong> &ndash; Simply select the cell and start typing. The new entry replaces the old one entirely.</li><li><strong>Edit Mode</strong> &ndash; Double-click the cell (or press <strong>F2</strong>) to place the cursor inside the cell, allowing you to edit part of the content without retyping everything.</li><li><strong>Formula Bar editing</strong> &ndash; Select the cell, then select in the formula bar to edit the contents there. This is especially useful for long text entries or complex formulas.</li></ul><p>To <strong>clear</strong> a cell's contents without deleting the cell itself, select the cell and press the <strong>Delete</strong> key. To undo a mistake, press <strong>Ctrl+Z</strong> immediately. Excel supports multiple levels of undo, so you can step back through several recent changes.</p><blockquote><strong>Healthcare Connection:</strong> When entering patient vitals into a daily tracking spreadsheet, use Tab to move efficiently across columns (name, date, systolic BP, diastolic BP, heart rate, temperature, SpO2). Use Auto-Fill to pre-populate the date column for the entire month. If you accidentally overwrite a reading, press Ctrl+Z to undo the change immediately.</blockquote>",
+        "wordCount": 810
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "title": "Number Formatting and Cell Styles",
+        "content": "<p>Raw data in Excel is only useful if it is readable and clearly understood. <strong>Number formatting</strong> controls how values appear in cells without changing the underlying data. <strong>Cell styles</strong> provide visual structure that makes spreadsheets scannable and professional. Together, these tools transform a wall of numbers into a clear, actionable healthcare document.</p><h4>Number Format Types</h4><p>Excel offers a wide variety of built-in number formats. To apply a number format, select the cells, then use the <strong>Number Format</strong> drop-down in the Home tab's Number group, or right-click and choose <strong>Format Cells</strong>. According to Microsoft's documentation, the most commonly used formats include:</p><ul><li><strong>General</strong> &ndash; The default format. Excel displays the number as entered with no specific formatting. Suitable for most healthcare data entry before you decide on a specific format.</li><li><strong>Number</strong> &ndash; Displays values with a fixed number of decimal places. Use this for vitals readings where precision matters (e.g., temperature: 98.6, weight: 165.5).</li><li><strong>Currency</strong> &ndash; Adds a dollar sign and two decimal places ($25.00). Use this for any financial data: copay amounts, supply costs, or billing charges.</li><li><strong>Accounting</strong> &ndash; Similar to Currency but aligns dollar signs at the left edge of the cell and decimal points in a column. Preferred for formal financial reports where column alignment is important.</li><li><strong>Percentage</strong> &ndash; Multiplies the value by 100 and displays a percent sign. Enter <em>0.85</em> and format as Percentage to display <em>85%</em>. Use this for compliance rates, satisfaction scores, or immunization coverage percentages.</li><li><strong>Date</strong> &ndash; Displays date serial numbers in a readable format (e.g., 2/16/2026 or February 16, 2026). Choose a consistent date format across your entire worksheet.</li><li><strong>Time</strong> &ndash; Displays time values (e.g., 8:30 AM or 14:30). Useful for tracking appointment start/end times or shift schedules.</li><li><strong>Custom</strong> &ndash; Allows you to create specialized formats using format codes. For example, you could format phone numbers as (###) ###-#### or medical record numbers with leading zeros (00000#).</li></ul><h4>Applying Cell Styles for Visual Organization</h4><p>Beyond number formatting, Excel provides <strong>cell styles</strong> that combine font, border, shading, and alignment settings into one-click presets. These are found in the <strong>Home</strong> tab under <strong>Cell Styles</strong>. Key cell style categories include:</p><ul><li><strong>Titles and Headings</strong> &ndash; Larger, bold fonts for worksheet titles and section headers.</li><li><strong>Themed Cell Styles</strong> &ndash; Color-coordinated backgrounds and fonts that match the workbook's theme.</li><li><strong>Number Format Styles</strong> &ndash; Quick-apply styles for Currency, Comma, and Percent formats.</li><li><strong>Good, Bad, and Neutral</strong> &ndash; Color-coded styles (green, red, yellow) for highlighting status indicators.</li></ul><p>For healthcare spreadsheets, using consistent cell styles ensures that anyone reading the spreadsheet can quickly identify headers, data sections, totals, and alerts. Apply a <strong>Heading 1</strong> style to the title row, use bold borders to separate data sections, and shade alternating rows for readability.</p><h4>Formatting Borders and Shading</h4><p>Borders and shading help define the structure of your worksheet visually:</p><ul><li><strong>Borders</strong> &ndash; Select cells and use the <strong>Borders</strong> button on the Home tab to add or remove cell borders. Common options include All Borders (gridlines around every cell), Outside Borders (only the perimeter), and Bottom Border (underline for totals).</li><li><strong>Fill Color (Shading)</strong> &ndash; Use the <strong>Fill Color</strong> button to add background color to cells. In healthcare spreadsheets, color-coding is powerful: shade header rows in a distinct color, highlight abnormal lab values in red, or use alternating row colors for easier reading.</li></ul><h4>Column Widths and Row Heights</h4><p>Excel's default column width often truncates longer entries like patient names or department descriptions. To adjust:</p><ul><li><strong>Manual adjustment</strong> &ndash; Drag the right edge of a column header to widen or narrow it. Drag the bottom edge of a row number to change row height.</li><li><strong>AutoFit</strong> &ndash; Double-click the right edge of a column header to automatically resize the column to fit the widest entry. This is the fastest way to ensure all data is visible.</li><li><strong>Exact sizing</strong> &ndash; Right-click the column header, choose <strong>Column Width</strong>, and enter a specific number. This ensures uniform column widths across your worksheet.</li></ul><p>In healthcare spreadsheets with many columns (patient ID, name, date, multiple vitals readings, notes), properly sized columns prevent data from being hidden and make printing easier.</p><blockquote><strong>Healthcare Connection:</strong> A clinic's daily patient vitals spreadsheet benefits enormously from proper formatting. Currency format on the copay column prevents confusion between $25 and 25 visits. Date format ensures that 2/16/2026 is not mistakenly interpreted as a math problem. Percentage format on a vaccination rate column instantly communicates 92% compliance to a clinic manager reviewing the data.</blockquote>",
+        "wordCount": 810
+      },
+      {
+        "id": "table-2",
+        "type": "table",
+        "title": "Number Format Types with Healthcare Examples",
+        "sectionId": "section-3",
+        "placement": "after-section",
+        "table": {
+          "headers": ["Number Format", "What It Does", "Healthcare Example", "Display"],
+          "rows": [
+            ["General", "No specific format; displays value as entered", "Patient age", "45"],
+            ["Number", "Fixed decimal places with optional comma separator", "Body temperature reading", "98.60"],
+            ["Currency", "Dollar sign with two decimal places", "Patient copay amount", "$25.00"],
+            ["Accounting", "Aligned dollar signs and decimals in columns", "Monthly supply budget report", "$ 1,250.00"],
+            ["Percentage", "Value multiplied by 100 with percent sign", "Flu vaccination compliance rate", "92%"],
+            ["Date (Short)", "Displays date in compact format", "Appointment date", "2/16/2026"],
+            ["Date (Long)", "Displays date with full month name", "Patient discharge date", "February 16, 2026"],
+            ["Time", "Displays time in hours and minutes", "Appointment start time", "8:30 AM"],
+            ["Custom (Phone)", "User-defined format code for phone numbers", "Patient contact number", "(555) 123-4567"],
+            ["Custom (MRN)", "Leading zeros preserved for ID numbers", "Medical record number", "007452"]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "title": "Conditional Formatting and Freezing Panes",
+        "content": "<p>Two Excel features are especially valuable for healthcare professionals who work with large datasets: <strong>conditional formatting</strong> and <strong>freezing panes</strong>. Conditional formatting automatically changes the appearance of cells based on their values, making it easy to spot trends and outliers. Freezing panes keeps header rows or columns visible as you scroll through extensive data.</p><h4>Conditional Formatting: Visual Alerts for Healthcare Data</h4><p>Conditional formatting applies formatting rules &mdash; colors, icons, data bars &mdash; to cells based on conditions you define. According to Microsoft's documentation, you can access conditional formatting from the <strong>Home</strong> tab by selecting <strong>Conditional Formatting</strong> in the Styles group. Key rule types include:</p><ul><li><strong>Highlight Cells Rules</strong> &ndash; Format cells that are greater than, less than, between, or equal to a specified value. Example: Highlight all systolic blood pressure readings greater than 140 in red to flag hypertension.</li><li><strong>Top/Bottom Rules</strong> &ndash; Format the top 10 items, bottom 10 items, above average, or below average values. Example: Highlight the top 10% longest patient wait times to identify bottleneck periods.</li><li><strong>Data Bars</strong> &ndash; Add horizontal bars inside cells that reflect the relative value. Longer bars represent higher values. Example: Apply data bars to a column of patient satisfaction scores to visually compare results across departments.</li><li><strong>Color Scales</strong> &ndash; Apply a gradient of two or three colors across a range. Example: Use a green-to-red color scale on lab result values, where green represents normal range and red represents critical values.</li><li><strong>Icon Sets</strong> &ndash; Add icons (arrows, flags, traffic lights) to cells based on value thresholds. Example: Use traffic light icons on a compliance dashboard &mdash; green for compliant, yellow for at risk, red for non-compliant.</li></ul><p>To create a conditional formatting rule:</p><ol><li>Select the range of cells you want to format (e.g., the blood pressure column C2:C100).</li><li>Select <strong>Home &gt; Conditional Formatting &gt; Highlight Cells Rules &gt; Greater Than</strong>.</li><li>Enter the threshold value (e.g., 140 for systolic BP).</li><li>Choose a formatting style (e.g., Light Red Fill with Dark Red Text).</li><li>Select <strong>OK</strong>. Any cell in the range with a value greater than 140 will automatically turn red.</li></ol><p>Conditional formatting is dynamic &mdash; if a value changes, the formatting updates automatically. This makes it ideal for live data entry situations where a medical assistant is recording vitals throughout the day.</p><h4>Freezing Panes: Keeping Headers Visible</h4><p>When your spreadsheet contains dozens or hundreds of rows &mdash; common when tracking patient visits over time &mdash; scrolling down causes the header row to disappear. Without visible headers, it becomes difficult to know which column contains which data. <strong>Freeze Panes</strong> solves this problem by locking specific rows or columns in place while the rest of the worksheet scrolls freely.</p><p>According to Microsoft's documentation on freezing panes, you have three options:</p><ul><li><strong>Freeze Top Row</strong> &ndash; Locks the first row so it remains visible as you scroll down. This is the most common use case for healthcare spreadsheets with a single header row.</li><li><strong>Freeze First Column</strong> &ndash; Locks the first column so it remains visible as you scroll right. Useful when patient names are in column A and you have many columns of data extending to the right.</li><li><strong>Freeze Panes (Custom)</strong> &ndash; Select any cell, then choose Freeze Panes. Excel freezes all rows above and all columns to the left of the selected cell. Example: Select cell B3, then Freeze Panes to lock rows 1-2 (title and headers) and column A (patient names) simultaneously.</li></ul><p>To unfreeze, go to <strong>View &gt; Freeze Panes &gt; Unfreeze Panes</strong>. You can only have one freeze configuration at a time.</p><blockquote><strong>Healthcare Connection:</strong> A clinic manager maintaining a spreadsheet of 200 patients' quarterly vitals needs both conditional formatting and frozen panes. Freeze the top row so the headers (Patient Name, Date, Systolic BP, Diastolic BP, Heart Rate, Temperature) are always visible while scrolling through 200 rows. Apply conditional formatting to the blood pressure columns so that any reading above 140/90 is highlighted in red, instantly alerting staff to patients who may need follow-up care.</blockquote>",
+        "wordCount": 720
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "title": "Building Your First Healthcare Spreadsheet: Patient Vitals Tracker",
+        "content": "<p>Now that you understand the Excel interface, data entry, formatting, conditional formatting, and freezing panes, let's put it all together by building a practical healthcare spreadsheet step by step. This walkthrough simulates a real task you might perform in a medical office: creating a <strong>patient vitals tracking spreadsheet</strong> that records daily readings for a group of patients.</p><h4>Step 1: Plan Your Spreadsheet Structure</h4><p>Before entering any data, plan the columns and data types you need. For a patient vitals tracker, you might include:</p><ul><li><strong>Column A: Patient Name</strong> (Text)</li><li><strong>Column B: Medical Record Number</strong> (Text/Custom format with leading zeros)</li><li><strong>Column C: Date of Visit</strong> (Date format)</li><li><strong>Column D: Systolic BP</strong> (Number)</li><li><strong>Column E: Diastolic BP</strong> (Number)</li><li><strong>Column F: Heart Rate (BPM)</strong> (Number)</li><li><strong>Column G: Temperature (&deg;F)</strong> (Number with 1 decimal)</li><li><strong>Column H: SpO2 (%)</strong> (Percentage)</li><li><strong>Column I: Notes</strong> (Text)</li></ul><h4>Step 2: Enter Headers and Apply Formatting</h4><p>In row 1, enter each column header. Select the entire header row (select the row number <strong>1</strong>), then apply the following formatting:</p><ul><li>Set the font to <strong>bold</strong> and size <strong>12</strong>.</li><li>Apply a <strong>fill color</strong> matching your clinic's branding (for UMA: navy #1d6ba6 with white text).</li><li>Center-align the header text.</li><li>Add a <strong>bottom border</strong> to visually separate headers from data.</li></ul><h4>Step 3: Enter Sample Patient Data</h4><p>Begin entering patient data starting in row 2. Use proper data entry techniques:</p><ul><li>Type the patient name and press <strong>Tab</strong> to move to the next column.</li><li>Enter the MRN, date, and vitals readings across the row.</li><li>Press <strong>Enter</strong> at the end of each row to move to the next patient.</li><li>Use <strong>Auto-Fill</strong> for the Date column if all patients were seen on the same date: enter the date once, then drag the fill handle down.</li></ul><h4>Step 4: Apply Number Formatting</h4><p>After entering data, apply appropriate number formats:</p><ul><li>Select the Date column and format as <strong>Short Date</strong> (2/16/2026).</li><li>Select the Temperature column and format as <strong>Number</strong> with 1 decimal place (98.6).</li><li>Select the SpO2 column and format as <strong>Percentage</strong> with 0 decimal places (98%).</li><li>Select the MRN column and apply a <strong>Custom</strong> format of <em>000000</em> to preserve leading zeros.</li></ul><h4>Step 5: Adjust Column Widths</h4><p>Select all columns (select the column/row selector button at the top-left corner of the grid), then go to <strong>Home &gt; Format &gt; AutoFit Column Width</strong>. This ensures all data and headers are fully visible. Alternatively, manually widen the Patient Name and Notes columns, which typically need more space.</p><h4>Step 6: Apply Conditional Formatting for Clinical Alerts</h4><p>Set up rules to highlight abnormal readings:</p><ul><li>Select the Systolic BP column, apply <strong>Highlight Cells Rules &gt; Greater Than &gt; 140</strong> with red fill. This flags potential hypertension.</li><li>Select the Temperature column, apply <strong>Highlight Cells Rules &gt; Greater Than &gt; 100.4</strong> with red fill. This flags fever.</li><li>Select the SpO2 column, apply <strong>Highlight Cells Rules &gt; Less Than &gt; 0.95</strong> (since 95% is stored as 0.95) with red fill. This flags low oxygen saturation.</li></ul><h4>Step 7: Freeze the Header Row</h4><p>Go to <strong>View &gt; Freeze Panes &gt; Freeze Top Row</strong>. Now you can scroll through dozens of patient rows while always seeing which column is which.</p><h4>Step 8: Save and Print</h4><p>Save your workbook as an <strong>.xlsx</strong> file with a descriptive name following your clinic's file naming convention (e.g., <em>Patient_Vitals_Feb2026.xlsx</em>). To print, go to <strong>File &gt; Print</strong>, review the preview, and adjust the page orientation to <strong>Landscape</strong> if the spreadsheet is wider than it is tall. Set the <strong>Print Area</strong> if you only need to print a specific section.</p><h4>Formatting a Clinic Schedule</h4><p>The same skills apply to creating a clinic schedule spreadsheet. Columns might include <em>Time Slot</em>, <em>Monday</em> through <em>Friday</em>, with patient names or appointment types in each cell. Use <strong>merged cells</strong> for the title row, <strong>borders</strong> to create a grid, <strong>fill colors</strong> to distinguish morning from afternoon slots, and <strong>conditional formatting</strong> to highlight open appointment slots in green. This practical application reinforces every formatting skill covered in this lesson.</p><blockquote><strong>Healthcare Connection:</strong> The patient vitals tracker you just built is not a hypothetical exercise &mdash; it mirrors the kind of spreadsheet that medical assistants, nursing aides, and office staff create and maintain every day. Whether you end up in a physician's office, urgent care clinic, or hospital department, the ability to set up, format, and maintain an organized Excel spreadsheet is a fundamental healthcare administration skill.</blockquote>",
+        "wordCount": 830
+      }
+    ],
+    "activities": [
+      {
+        "type": "knowledge-check",
+        "id": "kc-4-1-1",
+        "title": "Identifying the Formula Bar",
+        "prompt": "A medical assistant is entering patient vitals into an Excel spreadsheet and wants to review the exact contents of a cell before confirming an edit. Which part of the Excel interface displays the full contents of the currently selected cell?",
+        "options": [
+          "The Formula Bar",
+          "The Status Bar",
+          "The Name Box",
+          "The Sheet Tab"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The Formula Bar is located below the Ribbon and displays the complete contents of the active cell, including text, numbers, and formulas. The Status Bar shows quick calculations like Sum and Average, the Name Box shows the cell address, and Sheet Tabs switch between worksheets.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-4-1-2",
+        "title": "Number Formatting in Healthcare",
+        "prompt": "A billing specialist enters the value 0.15 into a cell that represents a 15% insurance discount rate. Which number format should be applied so the cell displays '15%' instead of '0.15'?",
+        "options": [
+          "Currency format",
+          "Accounting format",
+          "Percentage format",
+          "Custom format"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Percentage format multiplies the underlying value by 100 and appends a percent sign. When you enter 0.15 and apply Percentage format, Excel displays 15%. Currency and Accounting formats add dollar signs, while Custom format is used for non-standard formats like phone numbers or medical record numbers.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-4-1-3",
+        "title": "Conditional Formatting for Patient Safety",
+        "prompt": "A nurse wants Excel to automatically highlight any patient temperature reading above 100.4°F in red. Which Excel feature should the nurse use?",
+        "options": [
+          "Data Validation",
+          "Cell Styles",
+          "Conditional Formatting",
+          "Number Formatting"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Conditional Formatting automatically applies visual formatting (colors, icons, data bars) to cells based on rules you define, such as 'greater than 100.4.' Cell Styles apply static formatting that does not change based on cell values, Data Validation restricts what data can be entered, and Number Formatting controls how values display but does not add color-based alerts.",
+        "placement": "end-of-lesson"
+      }
+    ]
+  },
+  "videoResources": [
+    {
+      "title": "Basic Tasks in Excel",
+      "url": "https://support.microsoft.com/en-us/office/basic-tasks-in-excel-dc775dd1-fa52-430f-9c3c-d998d1735fca",
+      "duration": "4:00",
+      "placement": "after-section",
+      "sectionId": "section-1"
+    },
+    {
+      "title": "Format Numbers in Cells",
+      "url": "https://support.microsoft.com/en-us/office/format-numbers-in-cells-85a08bca-5c01-4183-ac07-e2d8a3de2e86",
+      "duration": "3:00",
+      "placement": "after-section",
+      "sectionId": "section-3"
+    },
+    {
+      "title": "Freeze Panes to Lock Rows and Columns",
+      "url": "https://support.microsoft.com/en-us/office/freeze-panes-to-lock-rows-and-columns-dab2ffc9-020d-4026-8121-67dd25f2508f",
+      "duration": "2:30",
+      "placement": "after-section",
+      "sectionId": "section-4"
+    }
+  ],
+  "metadata": {
+    "totalWordCount": 3890,
+    "estimatedReadingTime": "17 minutes",
+    "bloomsLevel": "Applying",
+    "citations": [
+      "Microsoft. (2026). Basic tasks in Excel. Retrieved from https://support.microsoft.com/en-us/office/basic-tasks-in-excel-dc775dd1-fa52-430f-9c3c-d998d1735fca",
+      "Microsoft. (2026). Overview of formulas in Excel. Retrieved from https://support.microsoft.com/en-us/office/overview-of-formulas-in-excel-ecfdc708-9162-49e8-b993-c311f47ca173",
+      "Microsoft. (2026). Format numbers in cells. Retrieved from https://support.microsoft.com/en-us/office/format-numbers-in-cells-85a08bca-5c01-4183-ac07-e2d8a3de2e86",
+      "Microsoft. (2026). Freeze panes to lock rows and columns. Retrieved from https://support.microsoft.com/en-us/office/freeze-panes-to-lock-rows-and-columns-dab2ffc9-020d-4026-8121-67dd25f2508f",
+      "Microsoft. (2026). Get started with Excel. Retrieved from https://learn.microsoft.com/en-us/training/modules/get-started-with-excel/"
+    ],
+    "healthcareContext": {
+      "scenariosIncluded": [
+        "Creating a patient vitals tracking spreadsheet with formatted columns for BP, heart rate, temperature, and SpO2",
+        "Formatting a clinic weekly schedule with color-coded time slots and merged cells",
+        "Using conditional formatting to flag abnormal blood pressure readings above 140 mmHg",
+        "Applying Auto-Fill to pre-populate appointment dates for the month",
+        "Custom number formatting for medical record numbers with leading zeros"
+      ],
+      "applicationsHighlighted": [
+        "Patient vitals data entry and organization in Excel",
+        "Number formatting for clinical values (temperature, blood pressure, percentages)",
+        "Conditional formatting as a clinical alert system for abnormal readings",
+        "Freezing panes for navigating large patient rosters",
+        "Clinic schedule creation with borders, shading, and structured formatting"
+      ]
+    }
+  }
+}

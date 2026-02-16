@@ -1,0 +1,232 @@
+{
+  "lessonId": "lesson-2-1",
+  "moduleId": "unit-2",
+  "title": "Creating Documents in Word",
+  "duration": 90,
+  "deliveryMode": "async",
+  "objectives": [
+    "Create new Word documents from blank templates and saved templates (CO-4)",
+    "Enter, select, edit, and navigate text using keyboard and mouse techniques (CO-4)",
+    "Save documents in multiple formats (.docx, .pdf) for different healthcare purposes (CO-4)",
+    "Apply digital file and folder management to organize Word documents (CO-2)"
+  ],
+  "sourceChunks": [
+    {
+      "source": "https://support.microsoft.com/en-us/office/basic-tasks-in-word-87b3243c-b0bf-4a29-82aa-09a681999fdc",
+      "sections": ["Word interface overview", "Create a document", "Save a document", "Edit and format text"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/create-a-document-in-word-aafc163a-3a06-45a9-b451-cb58b5309592",
+      "sections": ["Blank documents", "Templates", "Opening existing documents"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/save-a-document-in-word-b7eb6f72-4c1d-4422-b64a-c4e22c826838",
+      "sections": ["Save vs Save As", "File formats", "AutoSave and AutoRecover"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-word-95ef89dd-703f-4f61-9e2f-c2475e2e1d5c",
+      "sections": ["Frequently used shortcuts", "Navigation shortcuts", "Editing shortcuts"]
+    },
+    {
+      "source": "https://learn.microsoft.com/en-us/training/modules/intro-to-word/",
+      "sections": ["Introduction to Word", "Creating your first document", "Saving and sharing"]
+    }
+  ],
+  "content": {
+    "sections": [
+      {
+        "id": "section-1",
+        "type": "text",
+        "title": "Welcome to Microsoft Word: The Healthcare Professional's Writing Tool",
+        "content": "<p>Microsoft Word is the most widely used word processing application in the world, and it is an essential tool for healthcare professionals. Whether you are drafting a patient referral letter, composing a memo about new office procedures, creating a report for your supervisor, or preparing educational materials for patients, Word provides the features and flexibility you need to produce clear, professional documents.</p><p>In healthcare settings, accurate and well-organized documentation is not just a professional courtesy — it is a <strong>critical component of patient care and regulatory compliance</strong>. Medical offices, clinics, hospitals, and health systems rely on standardized documents for everything from internal communication to patient-facing materials. Learning to create these documents efficiently and correctly is one of the most practical skills you will gain in this course.</p><h4>The Word Interface</h4><p>When you first open Microsoft Word, you are greeted by the <strong>Start screen</strong>, which displays recent documents and template options. Once you open or create a document, you will see the main Word workspace, which includes several key components:</p><ul><li><strong>The Ribbon</strong> — The wide toolbar at the top of the screen, organized into tabs such as <em>Home</em>, <em>Insert</em>, <em>Design</em>, <em>Layout</em>, <em>References</em>, <em>Mailings</em>, <em>Review</em>, and <em>View</em>. Each tab contains groups of related commands. For example, the <em>Home</em> tab includes font formatting, paragraph alignment, and clipboard tools (cut, copy, paste).</li><li><strong>Quick Access Toolbar</strong> — A small, customizable toolbar at the very top of the window (above the Ribbon) that provides one-click access to frequently used commands like <em>Save</em>, <em>Undo</em>, and <em>Redo</em>. You can add your own favorite commands here.</li><li><strong>The Document Area</strong> — The large white workspace in the center where you type and edit your document content.</li><li><strong>The Status Bar</strong> — Located at the bottom of the window, it displays useful information such as the current page number, total word count, and the language setting. It also includes view buttons (Read Mode, Print Layout, Web Layout) and a zoom slider.</li><li><strong>The Ruler</strong> — Displayed along the top and left edges of the document area, the ruler helps you set margins, indentation, and tab stops. If it is not visible, you can enable it from the <em>View</em> tab.</li></ul><p>Take a moment to familiarize yourself with these components. In a busy medical office, knowing exactly where to find the tool you need saves valuable time — especially when a provider is waiting for a document to be completed.</p>",
+        "wordCount": 390
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "title": "Creating a New Document: Blank Documents and Templates",
+        "content": "<p>Every document in Word starts with one decision: <strong>Do you begin from a blank page or use a template?</strong> Both approaches are valuable, and healthcare professionals use each regularly depending on the situation.</p><h4>Starting with a Blank Document</h4><p>To create a blank document, open Word and select <strong>Blank document</strong> on the Start screen, or press <strong>Ctrl+N</strong> at any time while Word is open. This gives you a clean, empty page with default formatting (typically Calibri 11pt font, single spacing, and 1-inch margins). A blank document is ideal when you need full control over the content and layout — for example, when composing a one-time memo to clinic staff about updated scheduling procedures.</p><h4>Using Templates</h4><p>Templates are pre-designed document layouts that include formatting, placeholder text, and sometimes graphics. Word offers hundreds of built-in templates, and thousands more are available online through the template gallery. To access templates, select <strong>File > New</strong> and browse or search the available options.</p><p>In healthcare settings, templates are especially valuable because they help ensure <strong>consistency and compliance</strong>. Common healthcare templates include:</p><ul><li><strong>Professional letters</strong> — For referral letters, appointment confirmations, and insurance correspondence</li><li><strong>Memos</strong> — For internal office communications about policy changes, meeting agendas, or safety announcements</li><li><strong>Fax cover sheets</strong> — Still used in many medical offices for transmitting patient records between facilities</li><li><strong>Flyers and brochures</strong> — For patient education, health awareness campaigns, and community outreach events</li><li><strong>Reports</strong> — For clinical summaries, quality improvement reports, and administrative reviews</li></ul><p>When you select a template, Word creates a <em>new document based on that template</em> — the original template file remains unchanged, so you can use it again and again. This is particularly important in healthcare offices where the same form or letter format is used repeatedly with different patient or employee information.</p><blockquote><strong>Healthcare Scenario:</strong> Imagine you are a medical office assistant at Sunrise Family Practice. Your office manager asks you to draft a memo announcing that the clinic will be closed next Friday for a staff training day. You open Word, search for \"memo\" in the template gallery, and select a professional memo template. The layout, headings, and formatting are already in place — you simply fill in the details. Within minutes, you have a polished, professional document ready for distribution.</blockquote>",
+        "wordCount": 380
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "title": "Entering, Selecting, and Navigating Text",
+        "content": "<p>Once you have a document open, you are ready to begin entering and working with text. The blinking vertical line in the document area is your <strong>insertion point</strong> (also called the cursor). When you type, characters appear at the insertion point and it moves to the right. Pressing <strong>Enter</strong> starts a new paragraph, and pressing <strong>Tab</strong> inserts a tab character for indentation.</p><h4>Text Entry Best Practices</h4><p>When entering text in Word, keep these important practices in mind:</p><ul><li><strong>Do not press Enter at the end of every line.</strong> Word automatically wraps text to the next line when it reaches the margin. Press Enter only when you want to start a new paragraph. This is called <em>word wrap</em>, and it ensures your document reflows correctly if you change margins, font sizes, or page orientation later.</li><li><strong>Use one space after periods.</strong> Modern typography and most healthcare style guides recommend a single space between sentences, not two.</li><li><strong>Let AutoCorrect help you.</strong> Word automatically corrects common misspellings and capitalizes the first letter of sentences. You can customize AutoCorrect settings under <em>File > Options > Proofing</em>.</li></ul><h4>Selecting Text</h4><p>Before you can format, move, copy, or delete text, you must first <strong>select</strong> it. Selected text appears highlighted in blue. Word offers multiple selection techniques, from simple to powerful:</p><ul><li><strong>Click and drag</strong> — Position your cursor at the start of the text, hold down the left mouse button, and drag to the end of the desired selection. This is the most intuitive method for selecting specific passages.</li><li><strong>Double-click</strong> — Selects a single word. This is extremely useful when you need to change a specific medical term or capitalize a drug name.</li><li><strong>Triple-click</strong> — Selects an entire paragraph. Handy when you want to move or delete a whole paragraph of instructions.</li><li><strong>Ctrl+A</strong> — Selects all text in the document. Use this when you need to change the font or spacing for the entire document at once.</li><li><strong>Shift+Click</strong> — Click at the beginning of a selection, then hold <strong>Shift</strong> and click at the end. Everything between the two clicks is selected. This works well for selecting large blocks of text across multiple paragraphs.</li><li><strong>Ctrl+Shift+Arrow keys</strong> — Select text one word at a time using the keyboard. This method is efficient for precise selection without using the mouse.</li></ul><h4>Navigating Your Document</h4><p>Efficient navigation is critical when working with longer healthcare documents such as policy manuals or multi-page reports. Beyond the scroll bar and arrow keys, Word provides powerful navigation shortcuts:</p><ul><li><strong>Ctrl+Home</strong> — Jump to the beginning of the document</li><li><strong>Ctrl+End</strong> — Jump to the end of the document</li><li><strong>Ctrl+F</strong> — Open the Find pane to search for specific text (e.g., finding every mention of a medication name)</li><li><strong>Ctrl+G</strong> — Go to a specific page, section, or bookmark</li><li><strong>Page Up / Page Down</strong> — Scroll up or down one screen at a time</li></ul><p>In a healthcare environment, the ability to quickly navigate and select text is essential. Imagine you are updating a 15-page clinic procedures manual — using Ctrl+F to locate every reference to an outdated policy number is far more efficient than reading through every page manually.</p>",
+        "wordCount": 530
+      },
+      {
+        "id": "table-1",
+        "type": "table",
+        "title": "Essential Keyboard Shortcuts for Microsoft Word",
+        "sectionId": "section-3",
+        "placement": "after-section",
+        "table": {
+          "headers": ["Shortcut", "Action", "Healthcare Use Example"],
+          "rows": [
+            ["Ctrl+N", "Create a new blank document", "Start a new patient referral letter"],
+            ["Ctrl+O", "Open an existing document", "Open a saved insurance form template"],
+            ["Ctrl+S", "Save the current document", "Save progress on a clinical report"],
+            ["Ctrl+Z", "Undo the last action", "Reverse an accidental deletion in a memo"],
+            ["Ctrl+Y", "Redo the last undone action", "Restore text you just undid"],
+            ["Ctrl+C", "Copy selected text", "Copy a medication list to another document"],
+            ["Ctrl+X", "Cut selected text", "Move a paragraph to a different section"],
+            ["Ctrl+V", "Paste copied or cut text", "Paste an address block into a referral letter"],
+            ["Ctrl+A", "Select all text in the document", "Select the entire document to change font"],
+            ["Ctrl+F", "Open Find pane", "Search for a specific diagnosis code"],
+            ["Ctrl+H", "Open Find and Replace", "Replace an old provider name throughout a document"],
+            ["Ctrl+P", "Print the document", "Print a patient information sheet"],
+            ["Ctrl+Home", "Move to the beginning of the document", "Jump to the top of a long policy manual"],
+            ["Ctrl+End", "Move to the end of the document", "Jump to the signature line at the end"]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "title": "Basic Editing: Cut, Copy, Paste, Undo, and Redo",
+        "content": "<p>Editing is where you refine your document — moving text from one place to another, correcting mistakes, and rearranging content for clarity. Word provides a robust set of editing tools that every healthcare professional should master.</p><h4>The Clipboard: Cut, Copy, and Paste</h4><p>The <strong>clipboard</strong> is a temporary storage area that holds text or other content you have cut or copied. The three core clipboard operations are:</p><ul><li><strong>Copy (Ctrl+C)</strong> — Duplicates the selected text and places it on the clipboard. The original text remains in place. Use this when you need the same information in multiple locations — for instance, copying a patient's full name and date of birth into several different forms.</li><li><strong>Cut (Ctrl+X)</strong> — Removes the selected text from the document and places it on the clipboard. Use this when you want to <em>move</em> text from one location to another — for example, relocating a section of instructions from the middle to the beginning of a patient handout.</li><li><strong>Paste (Ctrl+V)</strong> — Inserts the clipboard contents at the current insertion point. You can paste the same content multiple times without re-copying it.</li></ul><p>Word also offers <strong>Paste Special</strong> options when you select the small arrow below the Paste button on the Home tab. These options let you choose how pasted content is formatted — keeping the source formatting, merging with the destination formatting, or pasting as plain text. In healthcare documentation, <strong>Paste as Plain Text</strong> is often useful when copying information from a website or electronic health record (EHR) system, because it strips out unwanted formatting.</p><h4>Undo and Redo</h4><p>Everyone makes mistakes — and in a fast-paced medical office, accidental edits happen frequently. Word's <strong>Undo</strong> and <strong>Redo</strong> functions are your safety net:</p><ul><li><strong>Undo (Ctrl+Z)</strong> — Reverses your most recent action. You can press Ctrl+Z multiple times to undo several actions in sequence. You can also select the dropdown arrow next to the Undo button on the Quick Access Toolbar to see a list of recent actions and undo multiple steps at once.</li><li><strong>Redo (Ctrl+Y)</strong> — Reapplies an action you just undid. If you undo too many steps, Redo brings them back one at a time.</li></ul><p>Think of Undo as your \"safety net\" when working on important healthcare documents. If you accidentally delete a paragraph from a policy document or paste the wrong text into a referral letter, a quick Ctrl+Z instantly restores your work. Developing the habit of using Undo regularly will save you time and reduce stress in your daily workflow.</p>",
+        "wordCount": 400
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "title": "Saving Your Work: Save, Save As, and File Formats",
+        "content": "<p>Saving your work is one of the most important habits you will develop as a computer user. In a healthcare environment, losing an unsaved document can mean repeating hours of work — or worse, losing critical information that affects patient care or compliance. Word offers two primary save commands, each serving a different purpose.</p><h4>Save vs. Save As</h4><p><strong>Save (Ctrl+S)</strong> updates the current file with your latest changes. If the file has already been saved once, pressing Ctrl+S simply overwrites the previous version. If the document has never been saved (it is a new, untitled document), Word will prompt you to choose a file name and location — essentially performing a Save As automatically.</p><p><strong>Save As (F12 or File > Save As)</strong> allows you to save the document with a new name, in a new location, or in a different file format. Save As creates a <em>copy</em> of the document, leaving the original unchanged. This is essential in healthcare settings when you need to create variations of the same document — for example, saving a generic patient instruction sheet with a specific patient's name, or creating a PDF version of a Word document for emailing to a patient.</p><blockquote><strong>Pro Tip:</strong> Develop the habit of pressing <strong>Ctrl+S</strong> every few minutes while working on a document. This simple habit prevents data loss from unexpected computer shutdowns, software crashes, or power outages — all of which happen in busy healthcare environments. Word also offers <strong>AutoRecover</strong>, which automatically saves a recovery version of your document at regular intervals (typically every 10 minutes). You can adjust this interval under <em>File > Options > Save</em>.</blockquote><h4>Understanding File Formats</h4><p>Word can save documents in multiple formats, and choosing the right format matters — especially in healthcare where documents are shared between different offices, systems, and platforms. Understanding when to use each format is a key professional skill.</p>",
+        "wordCount": 310
+      },
+      {
+        "id": "table-2",
+        "type": "table",
+        "title": "Common File Formats in Microsoft Word",
+        "sectionId": "section-5",
+        "placement": "after-section",
+        "table": {
+          "headers": ["Format", "Extension", "Best Used For", "Healthcare Example"],
+          "rows": [
+            ["Word Document", ".docx", "Default Word format. Fully editable with all formatting, images, and features preserved.", "Creating and editing clinic policy documents, referral letters, internal memos"],
+            ["Word 97-2003", ".doc", "Compatibility with older systems. Use when sharing with offices running older software.", "Sharing files with a partner clinic using an older computer system"],
+            ["PDF", ".pdf", "Non-editable, universally viewable documents. Preserves exact formatting across all devices.", "Patient information sheets, forms for email distribution, compliance documents"],
+            ["Rich Text Format", ".rtf", "Basic formatting preserved. Compatible across nearly all word processors and platforms.", "Transferring formatted text between different software applications"],
+            ["Plain Text", ".txt", "Text only — no formatting, images, or special features. Universal compatibility.", "Exporting data for import into electronic health record (EHR) systems"],
+            ["Web Page", ".html", "Formatted for display in a web browser.", "Creating content for the clinic intranet or patient portal"]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-6",
+        "type": "text",
+        "title": "Printing, Print Preview, and File Management",
+        "content": "<p>Even in an increasingly digital healthcare environment, printing remains a daily necessity. Patient consent forms, prescription labels, referral letters, chart notes, and office signage all require printed output. Word provides robust print tools to help you produce exactly what you need.</p><h4>Print Preview</h4><p>Before sending a document to the printer, always review it in <strong>Print Preview</strong>. Access Print Preview by pressing <strong>Ctrl+P</strong> or selecting <strong>File > Print</strong>. The preview pane on the right shows exactly how the document will appear on paper, including margins, headers, footers, page breaks, and graphics. Review your document carefully for:</p><ul><li>Correct margins and page orientation (portrait vs. landscape)</li><li>Proper page breaks — text should not be cut off awkwardly between pages</li><li>Headers and footers displaying correctly</li><li>Images positioned where you expect them</li><li>The correct number of pages</li></ul><h4>Print Settings</h4><p>The Print screen also gives you control over important settings:</p><ul><li><strong>Printer selection</strong> — Choose which printer to use (important in offices with multiple printers for different purposes, such as a color printer for patient handouts and a black-and-white printer for internal documents)</li><li><strong>Page range</strong> — Print all pages, a specific range (e.g., pages 2-4), or just the current page</li><li><strong>Number of copies</strong> — Specify how many copies to print</li><li><strong>Collation</strong> — When printing multiple copies of multi-page documents, collation keeps the pages in order</li><li><strong>Duplex printing</strong> — Print on both sides of the paper to save resources</li></ul><h4>File Management for Word Documents</h4><p>Good file management is essential when you create many documents over time. Healthcare offices generate a high volume of documents, and being able to find what you need quickly is a professional necessity. Apply these file management practices to your Word documents:</p><ul><li><strong>Use descriptive file names</strong> — Include the document type, topic, and date. For example: <em>Memo_StaffTraining_2026-02-15.docx</em> or <em>PatientHandout_DiabetesManagement_v2.docx</em></li><li><strong>Organize files in folders</strong> — Create a logical folder structure such as <em>Documents > Memos > 2026</em> or <em>Patient Materials > Handouts</em></li><li><strong>Use version naming</strong> — When revising documents, save new versions with version numbers (v1, v2, v3) or dates rather than overwriting the original</li><li><strong>Back up important files</strong> — Save copies to OneDrive, a USB drive, or your organization's network drive</li></ul><blockquote><strong>Healthcare Scenario:</strong> You have been asked to update the clinic's patient intake form. You open the existing file <em>PatientIntakeForm_2025.docx</em>, make your edits, and then use <strong>Save As</strong> to save it as <em>PatientIntakeForm_2026.docx</em>. This preserves the previous version in case you need to reference it, and the new file name clearly indicates it is the updated form. You also save a PDF copy (<em>PatientIntakeForm_2026.pdf</em>) for distribution to the front desk staff, since the PDF cannot be accidentally edited.</blockquote><h4>Putting It All Together</h4><p>In this lesson, you have learned the essential skills for creating documents in Microsoft Word — from navigating the interface and creating new documents, through entering and selecting text, editing with clipboard operations, and saving in the right format. These foundational skills are the building blocks for everything you will do in Word throughout the rest of this course and in your healthcare career. In the next lesson, you will build on this foundation by learning to format your documents with professional fonts, colors, spacing, tables, and graphics to create documents that are not only accurate, but visually polished and easy to read.</p>",
+        "wordCount": 630
+      }
+    ],
+    "activities": [
+      {
+        "type": "knowledge-check",
+        "id": "kc-2-1-1",
+        "title": "Understanding the Word Interface",
+        "prompt": "Which component of the Microsoft Word interface is the wide toolbar at the top of the screen, organized into tabs like Home, Insert, and Design?",
+        "options": [
+          "The Ribbon",
+          "The Quick Access Toolbar",
+          "The Status Bar",
+          "The Ruler"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The Ribbon is the wide toolbar organized into tabs (Home, Insert, Design, Layout, References, Mailings, Review, View) at the top of the Word window. Each tab contains groups of related commands. The Quick Access Toolbar is the small, customizable toolbar above the Ribbon. The Status Bar is at the bottom of the window, and the Ruler is along the top and left edges of the document area.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-2-1-2",
+        "title": "Save vs. Save As",
+        "prompt": "A medical office assistant needs to update a clinic policy document from 2025 and keep the original file unchanged. Which action should they use?",
+        "options": [
+          "Press Ctrl+S to save the updated file",
+          "Use Save As (F12) to save with a new file name",
+          "Use Ctrl+Z to undo the changes and start over",
+          "Close the document without saving and create a new one"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Save As (F12 or File > Save As) allows you to save the document with a new file name, creating a copy while leaving the original unchanged. This is the correct approach when updating an existing healthcare document because it preserves the original version for reference or compliance purposes. Simply pressing Ctrl+S (Save) would overwrite the original file.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-2-1-3",
+        "title": "Choosing the Right File Format",
+        "prompt": "A healthcare office needs to email a patient information sheet that patients can view but cannot accidentally edit. Which file format is the best choice?",
+        "options": [
+          ".docx (Word Document)",
+          ".txt (Plain Text)",
+          ".pdf (Portable Document Format)",
+          ".rtf (Rich Text Format)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "PDF (Portable Document Format) is the best choice for documents that need to be viewed but not edited. PDFs preserve the exact formatting of the original document and can be opened on virtually any device without Microsoft Word. In healthcare, PDFs are commonly used for patient handouts, consent forms, and any documents distributed electronically to patients or other offices where accidental editing must be prevented.",
+        "placement": "end-of-lesson"
+      }
+    ]
+  },
+  "videoResources": [
+    {
+      "title": "Basic Tasks in Word - Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/office/basic-tasks-in-word-87b3243c-b0bf-4a29-82aa-09a681999fdc",
+      "duration": "5:00",
+      "placement": "after-section",
+      "sectionId": "section-1"
+    },
+    {
+      "title": "Create a Document in Word - Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/office/create-a-document-in-word-aafc163a-3a06-45a9-b451-cb58b5309592",
+      "duration": "3:00",
+      "placement": "after-section",
+      "sectionId": "section-2"
+    },
+    {
+      "title": "Save a Document in Word - Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/office/save-a-document-in-word-b7eb6f72-4c1d-4422-b64a-c4e22c826838",
+      "duration": "3:00",
+      "placement": "after-section",
+      "sectionId": "section-5"
+    }
+  ],
+  "metadata": {
+    "totalWordCount": 3540,
+    "estimatedReadingTime": "15 minutes",
+    "bloomsLevel": "Applying",
+    "citations": [
+      "Microsoft. (2026). Basic tasks in Word. Retrieved from https://support.microsoft.com/en-us/office/basic-tasks-in-word-87b3243c-b0bf-4a29-82aa-09a681999fdc",
+      "Microsoft. (2026). Create a document in Word. Retrieved from https://support.microsoft.com/en-us/office/create-a-document-in-word-aafc163a-3a06-45a9-b451-cb58b5309592",
+      "Microsoft. (2026). Save a document in Word. Retrieved from https://support.microsoft.com/en-us/office/save-a-document-in-word-b7eb6f72-4c1d-4422-b64a-c4e22c826838",
+      "Microsoft. (2026). Keyboard shortcuts in Word. Retrieved from https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-word-95ef89dd-703f-4f61-9e2f-c2475e2e1d5c",
+      "Microsoft Learn. (2026). Introduction to Word. Retrieved from https://learn.microsoft.com/en-us/training/modules/intro-to-word/"
+    ],
+    "healthcareContext": {
+      "scenariosIncluded": [
+        "Creating a professional memo for a medical office staff training announcement",
+        "Updating and versioning a patient intake form using Save As",
+        "Navigating a multi-page clinic procedures manual using Find"
+      ],
+      "applicationsHighlighted": [
+        "Medical office memo creation using Word templates",
+        "Patient information sheet creation and PDF distribution",
+        "Healthcare file naming conventions and folder organization",
+        "Printing patient consent forms and referral letters"
+      ]
+    }
+  }
+}

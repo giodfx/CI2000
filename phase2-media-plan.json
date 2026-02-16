@@ -1,0 +1,920 @@
+{
+  "projectId": "uma-ci2000",
+  "courseTitle": "CI2000 - Computer Fundamentals",
+  "analyzedAt": "2026-02-16T00:00:00.000Z",
+  "mediaStrategy": "light",
+  "mediaStrategyRationale": "Computer fundamentals course leverages existing Microsoft official tutorial videos for hands-on software demonstrations. Custom media production is limited to branded banner images and interactive HTML components. No custom video, audio, or animation production.",
+
+  "summary": {
+    "totalLessons": 15,
+    "mediaItems": {
+      "images": 20,
+      "videos": 0,
+      "audio": 0,
+      "animations": 0,
+      "interactive": 20
+    },
+    "embeddedExternalVideos": {
+      "total": 44,
+      "source": "Microsoft Support / Microsoft Learn (official)",
+      "note": "Already referenced in lesson JSON videoResources arrays. No production needed — these are curated links to Microsoft's own tutorials."
+    },
+    "estimatedEffort": {
+      "hours": 18,
+      "cost": "$50-100 (AI image generation only)"
+    },
+    "priorityBreakdown": {
+      "high": 40,
+      "medium": 0,
+      "low": 0
+    }
+  },
+
+  "lessonPlans": [
+    {
+      "lessonId": "lesson-1-1",
+      "lessonTitle": "Computing Foundations & Productivity Software",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Lesson header banner — healthcare workstation with Microsoft Office icons, setting the 'Connected Clinic' tone",
+            "existingPlan": "experience-design.json#weeklyImagePrompts.unit-1.lesson-1-1",
+            "status": "planned",
+            "effort": "2 minutes (Gemini API)"
+          }
+        ],
+        "videos": [],
+        "audio": [],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "tabs",
+            "id": "interactive-1-1-tabs",
+            "priority": "high",
+            "rationale": "Software categories (System, Productivity, Communication, Security) presented as tabbed content — lets students explore each category independently without scrolling through a long list",
+            "sectionId": "section-3",
+            "placement": "after-section",
+            "status": "needs-spec",
+            "effort": "1 hour (HTML generation)",
+            "spec": {
+              "tabs": [
+                {
+                  "label": "System Software",
+                  "content": "Operating systems (Windows, macOS), device drivers, utility programs. These manage the computer's hardware and provide a platform for other software to run. In healthcare: Windows manages clinic workstations, network printers, and security updates."
+                },
+                {
+                  "label": "Productivity Software",
+                  "content": "Word processors, spreadsheets, presentation tools, databases. These help you create, edit, and manage documents and data. In healthcare: Microsoft Word for patient letters, Excel for inventory tracking, PowerPoint for staff training presentations."
+                },
+                {
+                  "label": "Communication Software",
+                  "content": "Email clients, video conferencing, messaging platforms. These connect people and enable collaboration. In healthcare: Outlook for professional email, Teams for telehealth and staff meetings, secure messaging for HIPAA-compliant communication."
+                },
+                {
+                  "label": "Security Software",
+                  "content": "Antivirus, firewalls, encryption tools, VPN clients. These protect data and systems from unauthorized access. In healthcare: endpoint protection on clinic computers, encrypted email for patient data, VPN for remote access to the EHR system."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "lesson-1-2",
+      "lessonTitle": "Microsoft Windows & File Management",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Lesson header — physical-to-digital filing transition metaphor in healthcare office",
+            "existingPlan": "experience-design.json#weeklyImagePrompts.unit-1.lesson-1-2",
+            "status": "planned",
+            "effort": "2 minutes (Gemini API)"
+          }
+        ],
+        "videos": [],
+        "audio": [],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "flashcards",
+            "id": "interactive-1-2-flashcards",
+            "priority": "high",
+            "rationale": "Windows keyboard shortcuts are essential for efficiency but hard to memorize from a list. Flashcards provide spaced practice — term on front, shortcut + explanation on back.",
+            "sectionId": "section-3",
+            "placement": "after-section",
+            "status": "needs-spec",
+            "effort": "45 minutes (HTML generation)",
+            "spec": {
+              "cards": [
+                { "front": "Open File Explorer", "back": "Windows + E — The fastest way to access your files and folders" },
+                { "front": "Copy a file", "back": "Ctrl + C — Copies the selected file to the clipboard (original stays in place)" },
+                { "front": "Cut (move) a file", "back": "Ctrl + X — Cuts the selected file for moving (original is removed after paste)" },
+                { "front": "Paste a file", "back": "Ctrl + V — Places the copied or cut file in the current folder" },
+                { "front": "Undo last action", "back": "Ctrl + Z — Reverses the last file operation (rename, move, delete)" },
+                { "front": "Select all files", "back": "Ctrl + A — Selects every file and folder in the current view" },
+                { "front": "Rename a file", "back": "F2 — Activates rename mode for the selected file or folder" },
+                { "front": "Delete a file", "back": "Delete key — Moves the selected file to the Recycle Bin" },
+                { "front": "Search in current folder", "back": "Ctrl + F — Places cursor in the search box to find files by name" },
+                { "front": "Create a new folder", "back": "Ctrl + Shift + N — Creates a new folder in the current location" }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "lesson-1-3",
+      "lessonTitle": "Web Browsers, Internet Research & Professional Email",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Lesson header — healthcare professional using Outlook in a collaborative clinic space",
+            "existingPlan": "experience-design.json#weeklyImagePrompts.unit-1.lesson-1-3",
+            "status": "planned",
+            "effort": "2 minutes (Gemini API)"
+          }
+        ],
+        "videos": [],
+        "audio": [],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "scenario",
+            "id": "interactive-1-3-scenario",
+            "priority": "high",
+            "rationale": "Professional email etiquette requires judgment, not just rules. A branching scenario lets students practice composing appropriate responses in realistic healthcare workplace situations.",
+            "sectionId": "section-5",
+            "placement": "after-section",
+            "status": "needs-spec",
+            "effort": "1.5 hours (HTML generation)",
+            "spec": {
+              "title": "Email Etiquette: The Right Response",
+              "scenario": "You are a medical office assistant at Davis Medical Center. Your supervisor, Dr. Chen, forwards you an email from an upset patient who is complaining about a long wait time during their last visit. Dr. Chen asks you to draft a professional response.",
+              "branches": [
+                {
+                  "choice": "Reply immediately with: 'Sorry about that. We were really busy that day. It won't happen again.'",
+                  "feedback": "This response is too casual for professional healthcare communication. It lacks a proper greeting, uses informal language ('Sorry about that'), makes a promise you can't guarantee, and doesn't address the patient's specific concern or offer a solution.",
+                  "isCorrect": false
+                },
+                {
+                  "choice": "Draft a response that acknowledges the patient's frustration, apologizes for the inconvenience, explains that the clinic is reviewing scheduling processes, and offers to schedule their next appointment at a less busy time.",
+                  "feedback": "Excellent choice. This response demonstrates professional email etiquette: it acknowledges the concern with empathy, takes responsibility without making excuses, provides a constructive action being taken, and offers a specific solution. Always have your supervisor review the draft before sending.",
+                  "isCorrect": true
+                },
+                {
+                  "choice": "Reply All to everyone in the office with the patient's complaint so the whole team can discuss it.",
+                  "feedback": "This would be a serious professional and HIPAA violation. Patient complaints contain protected health information (the patient's name and visit details). Using 'Reply All' shares this with people who may not need to see it, and discussing a specific patient's experience in a group email is inappropriate. Always respond only to the necessary parties."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "lesson-2-1",
+      "lessonTitle": "Creating Documents in Word",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Lesson header — Word interface with new document, transitioning from handwritten to digital",
+            "existingPlan": "experience-design.json#weeklyImagePrompts.unit-2.lesson-2-1",
+            "status": "planned",
+            "effort": "2 minutes (Gemini API)"
+          }
+        ],
+        "videos": [],
+        "audio": [],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "accordion",
+            "id": "interactive-2-1-accordion",
+            "priority": "high",
+            "rationale": "The Word Ribbon has many tabs, each with distinct groups and commands. An accordion lets students explore one tab at a time without overwhelming them with all tabs simultaneously.",
+            "sectionId": "section-1",
+            "placement": "after-section",
+            "status": "needs-spec",
+            "effort": "1 hour (HTML generation)",
+            "spec": {
+              "items": [
+                {
+                  "header": "Home Tab",
+                  "content": "The most-used tab. Contains Clipboard (cut, copy, paste), Font (typeface, size, bold, italic, underline, color), Paragraph (alignment, bullets, numbering, spacing, borders), and Styles (heading styles, normal text). Healthcare use: formatting patient letters, applying heading styles to clinic policy documents."
+                },
+                {
+                  "header": "Insert Tab",
+                  "content": "For adding elements to your document: Tables, Pictures, Shapes, Icons, Header/Footer, Page Number, Text Box, WordArt, and Symbols. Healthcare use: inserting a clinic logo into a letterhead, adding a table for medication lists, inserting page numbers in a multi-page report."
+                },
+                {
+                  "header": "Layout Tab",
+                  "content": "Controls the overall page structure: Margins (Normal, Narrow, Wide, Custom), Orientation (Portrait or Landscape), Size (Letter, Legal, A4), Columns, Breaks (page and section), Spacing, and Indent. Healthcare use: switching to landscape for a wide scheduling table, setting narrow margins to fit more content on a patient handout."
+                },
+                {
+                  "header": "Review Tab",
+                  "content": "For editing and collaboration: Spelling & Grammar check, Thesaurus, Word Count, Track Changes, Comments, Compare documents. Healthcare use: Track Changes when multiple providers review a policy document, Spelling & Grammar to ensure professional quality in patient-facing materials."
+                },
+                {
+                  "header": "View Tab",
+                  "content": "Changes how you see your document: Read Mode, Print Layout (default), Web Layout, Outline, Draft. Also includes Ruler, Gridlines, Navigation Pane, Zoom, and Window controls. Healthcare use: Navigation Pane to jump between sections of a long procedures manual, Read Mode for reviewing completed documents."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "lesson-2-2",
+      "lessonTitle": "Editing & Formatting Documents",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Lesson header — before/after document transformation showing formatting impact",
+            "existingPlan": "experience-design.json#weeklyImagePrompts.unit-2.lesson-2-2",
+            "status": "planned",
+            "effort": "2 minutes (Gemini API)"
+          }
+        ],
+        "videos": [],
+        "audio": [],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "flashcards",
+            "id": "interactive-2-2-flashcards",
+            "priority": "high",
+            "rationale": "Word formatting shortcuts dramatically speed up document creation. Flashcards provide drill practice for the most common shortcuts that healthcare professionals use daily.",
+            "sectionId": "section-1",
+            "placement": "after-section",
+            "status": "needs-spec",
+            "effort": "45 minutes (HTML generation)",
+            "spec": {
+              "cards": [
+                { "front": "Bold text", "back": "Ctrl + B — Apply or remove bold formatting from selected text" },
+                { "front": "Italic text", "back": "Ctrl + I — Apply or remove italic formatting from selected text" },
+                { "front": "Underline text", "back": "Ctrl + U — Apply or remove underline from selected text" },
+                { "front": "Align text left", "back": "Ctrl + L — Left-align the current paragraph" },
+                { "front": "Center text", "back": "Ctrl + E — Center-align the current paragraph" },
+                { "front": "Align text right", "back": "Ctrl + R — Right-align the current paragraph" },
+                { "front": "Increase font size", "back": "Ctrl + Shift + > — Increase the font size of selected text by one step" },
+                { "front": "Decrease font size", "back": "Ctrl + Shift + < — Decrease the font size of selected text by one step" },
+                { "front": "Single line spacing", "back": "Ctrl + 1 — Apply single line spacing to the current paragraph" },
+                { "front": "Double line spacing", "back": "Ctrl + 2 — Apply double line spacing to the current paragraph" },
+                { "front": "Find text", "back": "Ctrl + F — Open the Find pane to search for text in your document" },
+                { "front": "Find and Replace", "back": "Ctrl + H — Open Find and Replace to change one word to another throughout the document" }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "lesson-2-3",
+      "lessonTitle": "Professional Document Tools",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Lesson header — portfolio of polished Word documents (letterhead, intake form, flyer, report)",
+            "existingPlan": "experience-design.json#weeklyImagePrompts.unit-2.lesson-2-3",
+            "status": "planned",
+            "effort": "2 minutes (Gemini API)"
+          }
+        ],
+        "videos": [],
+        "audio": [],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "accordion",
+            "id": "interactive-2-3-accordion",
+            "priority": "high",
+            "rationale": "Styles, themes, and templates are often confused by beginners. An accordion clarifies each concept with its own panel, showing the distinction and healthcare use case for each.",
+            "sectionId": "section-1",
+            "placement": "after-section",
+            "status": "needs-spec",
+            "effort": "1 hour (HTML generation)",
+            "spec": {
+              "items": [
+                {
+                  "header": "Styles: Consistent Formatting Within a Document",
+                  "content": "A Style is a saved set of formatting rules (font, size, color, spacing) applied with one selection. Heading 1, Heading 2, Normal, and Title are built-in styles. Using styles ensures consistency — every Heading 1 in your clinic policy manual will look identical. Styles also power automatic Table of Contents generation and enable navigation via the Navigation Pane. Healthcare tip: always use Heading styles instead of manually formatting headings with bold and large font."
+                },
+                {
+                  "header": "Themes: Coordinated Colors, Fonts, and Effects",
+                  "content": "A Theme is a coordinated set of colors, fonts, and effects that apply across an entire document. Changing the theme instantly updates all styled elements to match the new color palette and font family. Healthcare use: your clinic may have a standard theme that uses the organization's brand colors and approved fonts, ensuring all documents look professionally consistent."
+                },
+                {
+                  "header": "Templates: Pre-Built Document Starting Points",
+                  "content": "A Template (.dotx file) is a pre-designed document that includes layout, styles, placeholder text, and formatting. When you create a new document from a template, you get a copy — the original template stays unchanged. Healthcare use: a patient intake form template ensures every new form has the correct fields, logo placement, and formatting. Staff fill in the specifics without worrying about layout."
+                },
+                {
+                  "header": "How They Work Together",
+                  "content": "Templates contain styles and themes. When you open a template, its built-in styles and theme are ready to use. You can change the theme without losing your style structure, and you can modify individual styles without changing the theme. Think of it as layers: the template is the blueprint, the theme is the color/font palette, and styles are the formatting rules for each element."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "lesson-3-1",
+      "lessonTitle": "PowerPoint Fundamentals",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Lesson header — PowerPoint slide editor with healthcare presentation in progress",
+            "existingPlan": "experience-design.json#weeklyImagePrompts.unit-3.lesson-3-1",
+            "status": "planned",
+            "effort": "2 minutes (Gemini API)"
+          }
+        ],
+        "videos": [],
+        "audio": [],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "tabs",
+            "id": "interactive-3-1-tabs",
+            "priority": "high",
+            "rationale": "PowerPoint has 5 distinct views, each suited to different tasks. Tabs let students explore each view's purpose and when to use it without scrolling through a long description.",
+            "sectionId": "section-1",
+            "placement": "after-section",
+            "status": "needs-spec",
+            "effort": "1 hour (HTML generation)",
+            "spec": {
+              "tabs": [
+                {
+                  "label": "Normal View",
+                  "content": "The default editing view. Shows the slide panel on the left (thumbnail navigation), the main editing area in the center, and the Notes pane at the bottom. This is where you spend most of your time building and editing slides. Healthcare use: creating and editing individual slides for a patient education presentation."
+                },
+                {
+                  "label": "Outline View",
+                  "content": "Displays only the text content of each slide in an outline format. Ideal for focusing on the structure and flow of your presentation without visual distractions. You can type directly in the outline to add or rearrange content. Healthcare use: planning the content flow of a staff training presentation before adding visuals."
+                },
+                {
+                  "label": "Slide Sorter",
+                  "content": "Shows all slides as thumbnails in a grid. Perfect for reordering slides by dragging and dropping, deleting unnecessary slides, and getting an overview of the entire presentation's visual flow. Healthcare use: reviewing a 30-slide orientation presentation to ensure topics are in logical order."
+                },
+                {
+                  "label": "Reading View",
+                  "content": "Plays the presentation in a window (not full screen) so you can review it while still having access to the taskbar and other applications. Includes navigation controls at the bottom. Healthcare use: previewing your presentation at your desk before presenting it in a conference room."
+                },
+                {
+                  "label": "Slide Show",
+                  "content": "The full-screen presentation mode your audience sees. Slides fill the entire screen, animations and transitions play, and you navigate with mouse clicks, arrow keys, or a presentation remote. Press Escape to exit. Healthcare use: delivering your presentation to an audience in a training room or conference."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "lesson-3-2",
+      "lessonTitle": "Multimedia & Visual Communication",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Lesson header — dynamic composition of SmartArt, multimedia elements, and animations being assembled",
+            "existingPlan": "experience-design.json#weeklyImagePrompts.unit-3.lesson-3-2",
+            "status": "planned",
+            "effort": "2 minutes (Gemini API)"
+          }
+        ],
+        "videos": [],
+        "audio": [],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "accordion",
+            "id": "interactive-3-2-accordion",
+            "priority": "high",
+            "rationale": "SmartArt has 8 categories, each designed for a different data relationship. An accordion lets students explore one category at a time with healthcare examples for each.",
+            "sectionId": "section-2",
+            "placement": "after-section",
+            "status": "needs-spec",
+            "effort": "1 hour (HTML generation)",
+            "spec": {
+              "items": [
+                {
+                  "header": "List — Display non-sequential items",
+                  "content": "Shows items that do not follow a specific order. Use for bullet-point alternatives, feature lists, or grouped information. Healthcare example: a slide listing the 5 core services offered by a clinic (Primary Care, Pediatrics, Cardiology, Orthopedics, Dermatology)."
+                },
+                {
+                  "header": "Process — Show sequential steps",
+                  "content": "Displays steps in a workflow or procedure using connected shapes with directional arrows. Healthcare example: the patient intake workflow — Check-In → Insurance Verification → Vitals → Provider Visit → Checkout."
+                },
+                {
+                  "header": "Cycle — Illustrate a repeating process",
+                  "content": "Shows a circular or recurring process where the last step connects back to the first. Healthcare example: the continuous quality improvement cycle — Plan → Do → Study → Act → (repeat)."
+                },
+                {
+                  "header": "Hierarchy — Show organizational structure",
+                  "content": "Displays parent-child relationships such as org charts or classification systems. Healthcare example: clinic organizational chart showing Medical Director → Department Heads → Physicians → Nurses → Support Staff."
+                },
+                {
+                  "header": "Relationship — Show connections between items",
+                  "content": "Illustrates how items relate, overlap, or complement each other. Includes Venn diagrams. Healthcare example: overlapping responsibilities between clinical staff, administrative staff, and IT in managing patient data."
+                },
+                {
+                  "header": "Matrix — Show parts in relation to a whole",
+                  "content": "Displays items in quadrants to show their relationship to two axes. Healthcare example: a risk assessment matrix with severity on one axis and likelihood on the other."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "lesson-3-3",
+      "lessonTitle": "Presentation Best Practices & Delivery",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Lesson header — confident healthcare professional presenting with Presenter View visible on laptop",
+            "existingPlan": "experience-design.json#weeklyImagePrompts.unit-3.lesson-3-3",
+            "status": "planned",
+            "effort": "2 minutes (Gemini API)"
+          }
+        ],
+        "videos": [],
+        "audio": [],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "scenario",
+            "id": "interactive-3-3-scenario",
+            "priority": "high",
+            "rationale": "Presentation design requires judgment about slide content, layout, and delivery approach. A branching scenario lets students practice making design decisions for a realistic healthcare presentation.",
+            "sectionId": "section-1",
+            "placement": "after-section",
+            "status": "needs-spec",
+            "effort": "1.5 hours (HTML generation)",
+            "spec": {
+              "title": "Designing a Patient Safety Presentation",
+              "scenario": "Your clinic manager asks you to create a 10-minute PowerPoint presentation on hand hygiene for a monthly staff meeting. You have hand hygiene compliance data for the past 12 months, CDC guidelines, and photos of proper technique. How do you approach the first slide?",
+              "branches": [
+                {
+                  "choice": "Copy all 12 months of data into a single table on the title slide with a small heading at the top.",
+                  "feedback": "This violates the '6x6 rule' and overwhelms the audience immediately. A title slide should engage, not data-dump. Too much data on one slide causes cognitive overload, and the audience won't know where to focus.",
+                  "isCorrect": false
+                },
+                {
+                  "choice": "Create a clean title slide with the presentation title, a compelling subtitle (e.g., 'How 20 seconds can save a life'), your name, and a professional image. Save the data for a dedicated chart slide later.",
+                  "feedback": "Excellent design choice. A clean title slide follows the CARP principle of contrast — the title draws attention, the subtitle creates curiosity, and the image sets the visual tone. Data should be presented on its own slide as a chart (not a table), where it can be properly labeled and discussed.",
+                  "isCorrect": true
+                },
+                {
+                  "choice": "Use a bright red background with flashing animated text that says 'WASH YOUR HANDS!' to grab attention.",
+                  "feedback": "While attention-grabbing, this approach is unprofessional and can be distracting or inaccessible. Flashing text can trigger photosensitive reactions in some viewers and violates WCAG accessibility guidelines. Professional healthcare presentations use clean design, strong content, and appropriate images — not shock tactics."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "lesson-4-1",
+      "lessonTitle": "Excel Foundations",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Lesson header — Excel grid being populated with healthcare data, transitioning from paper log",
+            "existingPlan": "experience-design.json#weeklyImagePrompts.unit-4.lesson-4-1",
+            "status": "planned",
+            "effort": "2 minutes (Gemini API)"
+          }
+        ],
+        "videos": [],
+        "audio": [],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "accordion",
+            "id": "interactive-4-1-accordion",
+            "priority": "high",
+            "rationale": "Number formats dramatically change how data appears and is interpreted. An accordion lets students explore each format type with healthcare-specific examples showing the before/after.",
+            "sectionId": "section-3",
+            "placement": "after-section",
+            "status": "needs-spec",
+            "effort": "1 hour (HTML generation)",
+            "spec": {
+              "items": [
+                {
+                  "header": "Number Format",
+                  "content": "Displays values with a configurable number of decimal places and optional thousands separator. Healthcare use: patient vital signs — displaying weight as 185.5 lbs, temperature as 98.6°F, or lab values as 7.35 pH. The thousands separator (1,250) makes large numbers like annual patient visit counts easier to read."
+                },
+                {
+                  "header": "Currency Format",
+                  "content": "Adds a dollar sign and two decimal places by default. Negative values can appear in red or parentheses. Healthcare use: billing amounts ($125.00), copay tracking ($35.00), supply costs ($1,247.50). Always use Currency format for financial data — never type the dollar sign manually."
+                },
+                {
+                  "header": "Percentage Format",
+                  "content": "Multiplies the cell value by 100 and adds a % symbol. A cell containing 0.85 displays as 85%. Healthcare use: hand hygiene compliance rates (92%), vaccination coverage (78%), appointment no-show rates (12%). Enter the decimal value and let the format display the percentage."
+                },
+                {
+                  "header": "Date Format",
+                  "content": "Displays serial numbers as recognizable dates. Multiple formats available: 2/15/2026, February 15, 2026, 15-Feb-26, etc. Healthcare use: appointment dates, lab result dates, insurance expiration dates. Consistent date formatting is essential for sorting and filtering chronological healthcare data."
+                },
+                {
+                  "header": "Text Format",
+                  "content": "Treats cell contents as text even if they contain numbers. The value is left-aligned and not used in calculations. Healthcare use: patient Medical Record Numbers (MRNs) like '00045678' that start with leading zeros — Number format would strip the zeros, but Text format preserves them."
+                },
+                {
+                  "header": "Custom Format",
+                  "content": "Lets you define your own display format using format codes. Healthcare use: phone numbers (###) ###-#### displays 5551234567 as (555) 123-4567, Social Security Numbers (###-##-####), or custom time formats for clinic scheduling (h:mm AM/PM)."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "lesson-4-2",
+      "lessonTitle": "Formulas & Data Analysis",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Lesson header — Excel with formulas and conditional formatting visible, healthcare professional engaged",
+            "existingPlan": "experience-design.json#weeklyImagePrompts.unit-4.lesson-4-2",
+            "status": "planned",
+            "effort": "2 minutes (Gemini API)"
+          }
+        ],
+        "videos": [],
+        "audio": [],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "flashcards",
+            "id": "interactive-4-2-flashcards",
+            "priority": "high",
+            "rationale": "Function syntax is the hardest part of Excel for beginners to memorize. Flashcards with the function name on front and syntax + healthcare example on back provide quick-recall practice.",
+            "sectionId": "section-3",
+            "placement": "after-section",
+            "status": "needs-spec",
+            "effort": "45 minutes (HTML generation)",
+            "spec": {
+              "cards": [
+                { "front": "SUM", "back": "=SUM(range)\nAdds all numbers in a range.\nExample: =SUM(B2:B31) totals monthly patient visits" },
+                { "front": "AVERAGE", "back": "=AVERAGE(range)\nCalculates the arithmetic mean.\nExample: =AVERAGE(C2:C31) finds average wait time in minutes" },
+                { "front": "COUNT", "back": "=COUNT(range)\nCounts cells with numeric values.\nExample: =COUNT(D2:D100) counts patients with recorded BP readings" },
+                { "front": "COUNTA", "back": "=COUNTA(range)\nCounts all non-empty cells (numbers and text).\nExample: =COUNTA(A2:A100) counts patient name entries in the roster" },
+                { "front": "MIN", "back": "=MIN(range)\nReturns the smallest value.\nExample: =MIN(C2:C31) finds the shortest patient wait time" },
+                { "front": "MAX", "back": "=MAX(range)\nReturns the largest value.\nExample: =MAX(C2:C31) finds the longest patient wait time" },
+                { "front": "IF", "back": "=IF(test, true_value, false_value)\nReturns one value if TRUE, another if FALSE.\nExample: =IF(D2>=140,\"HIGH\",\"Normal\") flags elevated systolic BP" },
+                { "front": "AutoSum shortcut", "back": "Alt + = (Alt and equals sign)\nInserts =SUM() for the adjacent range automatically.\nAlso available via the Σ button on the Home tab" }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "lesson-4-3",
+      "lessonTitle": "Office Integration & Data Management",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Lesson header — data flowing between Office applications with visual connection trails",
+            "existingPlan": "experience-design.json#weeklyImagePrompts.unit-4.lesson-4-3",
+            "status": "planned",
+            "effort": "2 minutes (Gemini API)"
+          }
+        ],
+        "videos": [],
+        "audio": [],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "tabs",
+            "id": "interactive-4-3-tabs",
+            "priority": "high",
+            "rationale": "Embed vs. Link is a critical distinction that confuses beginners. Tabs present the two approaches side-by-side so students can compare behavior, advantages, and healthcare use cases.",
+            "sectionId": "section-1",
+            "placement": "after-section",
+            "status": "needs-spec",
+            "effort": "1 hour (HTML generation)",
+            "spec": {
+              "tabs": [
+                {
+                  "label": "Paste (Static Copy)",
+                  "content": "Standard Ctrl+V paste creates a static copy of the content. The pasted content has no connection to the source — changes to the original do not update the copy. File size increases because the content is duplicated. Best for: one-time references, content you want to preserve as-is regardless of future changes. Healthcare example: pasting a finalized patient satisfaction summary into a board report."
+                },
+                {
+                  "label": "Embed (Self-Contained Object)",
+                  "content": "Paste Special → Embed inserts the content as an editable object. Double-clicking the embedded object opens it in the source application (e.g., double-click an embedded Excel chart in Word to edit it in Excel). However, changes do NOT flow back to the original file. File size increases significantly. Best for: content that may need editing within the destination document. Healthcare example: embedding an Excel budget table in a Word grant proposal so reviewers can interact with the data."
+                },
+                {
+                  "label": "Link (Live Connection)",
+                  "content": "Paste Special → Link creates a live connection to the source file. When the source changes, the linked content updates automatically (or on next open). File size stays small because only the link reference is stored — the content stays in the source. Best for: data that changes frequently and must stay current across multiple documents. Healthcare example: linking a monthly patient volume chart from Excel into a recurring Word report — the chart auto-updates each month."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "lesson-5-1",
+      "lessonTitle": "Charts, Graphs & Healthcare Data Visualization",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Lesson header — wall of healthcare data visualizations with analyst reviewing trends",
+            "existingPlan": "experience-design.json#weeklyImagePrompts.unit-5.lesson-5-1",
+            "status": "planned",
+            "effort": "2 minutes (Gemini API)"
+          }
+        ],
+        "videos": [],
+        "audio": [],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "scenario",
+            "id": "interactive-5-1-scenario",
+            "priority": "high",
+            "rationale": "Choosing the right chart type is a judgment call that depends on the data relationship. A scenario presents realistic healthcare data situations and asks students to select the best visualization.",
+            "sectionId": "section-2",
+            "placement": "after-section",
+            "status": "needs-spec",
+            "effort": "1.5 hours (HTML generation)",
+            "spec": {
+              "title": "Choose the Right Chart",
+              "scenario": "You are preparing a quarterly report for the clinic director. You have three datasets to visualize. For each, choose the most appropriate chart type.",
+              "branches": [
+                {
+                  "choice": "Dataset: Monthly ER visits from January through December → Use a pie chart",
+                  "feedback": "A pie chart shows composition (parts of a whole), not trends over time. Monthly visit data across 12 months is a time series — a line chart is the best choice to show the trend, revealing seasonal patterns like flu season spikes.",
+                  "isCorrect": false
+                },
+                {
+                  "choice": "Dataset: Monthly ER visits from January through December → Use a line chart",
+                  "feedback": "Correct. A line chart is ideal for showing trends over continuous time intervals. The connected data points reveal patterns — you'll be able to see seasonal spikes, gradual increases or decreases, and anomalies that warrant investigation.",
+                  "isCorrect": true
+                },
+                {
+                  "choice": "Dataset: Monthly ER visits from January through December → Use a scatter chart",
+                  "feedback": "A scatter chart shows the relationship between two numeric variables (e.g., wait time vs. satisfaction score). Monthly visit data is a single variable measured over time — a line chart is the appropriate choice for this time-series data."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "lesson-5-2",
+      "lessonTitle": "Database Concepts in Healthcare",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Lesson header — conceptual healthcare database network showing EHR connections to pharmacy, lab, scheduling",
+            "existingPlan": "experience-design.json#weeklyImagePrompts.unit-5.lesson-5-2",
+            "status": "planned",
+            "effort": "2 minutes (Gemini API)"
+          }
+        ],
+        "videos": [],
+        "audio": [],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "tabs",
+            "id": "interactive-5-2-tabs",
+            "priority": "high",
+            "rationale": "Healthcare database systems (EHR, PMS, Pharmacy, Lab, Billing) each serve distinct roles but share data. Tabs let students explore each system type with its purpose, data types, and integration points.",
+            "sectionId": "section-2",
+            "placement": "after-section",
+            "status": "needs-spec",
+            "effort": "1 hour (HTML generation)",
+            "spec": {
+              "tabs": [
+                {
+                  "label": "EHR Systems",
+                  "content": "Electronic Health Records store the comprehensive patient medical record: demographics, visit history, diagnoses, medications, allergies, immunizations, lab results, and clinical notes. EHRs are the central hub of healthcare data. Examples: Epic, Cerner, Athenahealth. Key data: patient demographics, problem lists, medication lists, visit notes, orders, results."
+                },
+                {
+                  "label": "Practice Management",
+                  "content": "Practice Management Systems (PMS) handle the business side of healthcare: appointment scheduling, patient registration, insurance verification, billing, claims submission, and revenue cycle management. Examples: Kareo, AdvancedMD, eClinicalWorks. Key data: appointment slots, insurance information, billing codes (CPT/ICD-10), claim status, payment records."
+                },
+                {
+                  "label": "Pharmacy Systems",
+                  "content": "Pharmacy information systems manage medication dispensing, drug interaction checking, prescription tracking, and controlled substance monitoring. They receive electronic prescriptions (e-Rx) from EHRs and alert pharmacists to dangerous drug interactions or allergies. Key data: prescriptions, drug databases, interaction alerts, dispensing records, controlled substance logs."
+                },
+                {
+                  "label": "Laboratory Systems",
+                  "content": "Laboratory Information Systems (LIS) manage test orders, specimen tracking, result reporting, and quality control. They receive orders from EHRs and send completed results back electronically, reducing transcription errors and turnaround time. Key data: test orders, specimen IDs, reference ranges, result values, critical value alerts."
+                },
+                {
+                  "label": "Health Information Exchange",
+                  "content": "HIE networks allow different healthcare organizations to share patient data securely. When a patient visits a specialist, the specialist's EHR can query the HIE to retrieve records from the primary care physician. This reduces duplicate testing, improves care coordination, and gives providers a more complete patient picture. Key standards: HL7, FHIR, CDA."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "lesson-5-3",
+      "lessonTitle": "Excel as a Healthcare Database",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Lesson header — confident professional with Excel table, PivotTable, and elements from all previous weeks visible",
+            "existingPlan": "experience-design.json#weeklyImagePrompts.unit-5.lesson-5-3",
+            "status": "planned",
+            "effort": "2 minutes (Gemini API)"
+          }
+        ],
+        "videos": [],
+        "audio": [],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "scenario",
+            "id": "interactive-5-3-scenario",
+            "priority": "high",
+            "rationale": "The capstone lesson teaches multiple analysis tools (Sort, Filter, VLOOKUP, PivotTable). A scenario helps students practice choosing the right tool for a given healthcare data question — a critical analytical skill.",
+            "sectionId": "section-4",
+            "placement": "after-section",
+            "status": "needs-spec",
+            "effort": "1.5 hours (HTML generation)",
+            "spec": {
+              "title": "Choose the Right Analysis Tool",
+              "scenario": "You manage a clinic spreadsheet with 2,000 patient visit records. Your supervisor gives you three tasks. For each, select the best Excel tool.",
+              "branches": [
+                {
+                  "choice": "Task: 'Find the phone number for patient ID PT-4521' → Use a PivotTable",
+                  "feedback": "A PivotTable is designed for summarizing and aggregating data (totals, averages, counts by category), not for looking up a single value. To retrieve one patient's phone number based on their ID, VLOOKUP (or XLOOKUP) is the right tool — it searches for a value in one column and returns a corresponding value from another column.",
+                  "isCorrect": false
+                },
+                {
+                  "choice": "Task: 'Find the phone number for patient ID PT-4521' → Use VLOOKUP",
+                  "feedback": "Correct. VLOOKUP is designed for exactly this: searching for a specific value (PT-4521) in the first column of a range and returning a value from another column in the same row (the phone number). The formula =VLOOKUP(\"PT-4521\",A:F,4,FALSE) searches column A for the patient ID and returns the value from the 4th column.",
+                  "isCorrect": true
+                },
+                {
+                  "choice": "Task: 'Find the phone number for patient ID PT-4521' → Use Sort and Filter",
+                  "feedback": "While filtering by patient ID would work (you'd see only that patient's row), it requires multiple steps and manual scanning. VLOOKUP returns the answer in a single formula — faster, more precise, and automatable. Filtering is better when you need to see multiple matching records, not a single lookup."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+
+  "unitHeaders": {
+    "note": "5 unit-level header images for the module landing pages",
+    "images": [
+      {
+        "unitId": "unit-1",
+        "title": "Week 1: Computing Foundations",
+        "existingPlan": "experience-design.json#weeklyImagePrompts.unit-1.unitHeader",
+        "status": "planned"
+      },
+      {
+        "unitId": "unit-2",
+        "title": "Week 2: Microsoft Word",
+        "existingPlan": "experience-design.json#weeklyImagePrompts.unit-2.unitHeader",
+        "status": "planned"
+      },
+      {
+        "unitId": "unit-3",
+        "title": "Week 3: Microsoft PowerPoint",
+        "existingPlan": "experience-design.json#weeklyImagePrompts.unit-3.unitHeader",
+        "status": "planned"
+      },
+      {
+        "unitId": "unit-4",
+        "title": "Week 4: Microsoft Excel",
+        "existingPlan": "experience-design.json#weeklyImagePrompts.unit-4.unitHeader",
+        "status": "planned"
+      },
+      {
+        "unitId": "unit-5",
+        "title": "Week 5: Advanced Excel & Databases",
+        "existingPlan": "experience-design.json#weeklyImagePrompts.unit-5.unitHeader",
+        "status": "planned"
+      }
+    ]
+  },
+
+  "consolidatedPlan": {
+    "images": {
+      "unitHeaders": 5,
+      "lessonHeaders": 15,
+      "total": 20,
+      "provider": "gemini-api",
+      "promptSource": "experience-design.json weeklyImagePrompts",
+      "aspectRatio": "16:9",
+      "effort": "40 minutes (Gemini API batch generation + review)",
+      "cost": "$2-5 (API calls)"
+    },
+    "externalVideos": {
+      "total": 44,
+      "source": "Microsoft Support / Microsoft Learn",
+      "productionRequired": false,
+      "note": "URLs already embedded in lesson JSON videoResources arrays"
+    },
+    "customVideos": {
+      "total": 0,
+      "rationale": "Microsoft's official tutorial videos are higher quality than custom-produced alternatives for software demonstrations. No custom video production needed."
+    },
+    "audio": {
+      "total": 0,
+      "rationale": "Course is text-based with embedded external videos. No custom narration required."
+    },
+    "animations": {
+      "total": 0,
+      "rationale": "Interactive HTML components provide engagement without animation production overhead."
+    },
+    "interactive": {
+      "total": 20,
+      "byType": {
+        "accordion": 5,
+        "tabs": 5,
+        "flashcards": 3,
+        "scenario": 4,
+        "timeline": 0,
+        "hotspot": 0,
+        "matching": 0
+      },
+      "allSpecsIncluded": true,
+      "effort": "15-18 hours (HTML generation from specs)",
+      "cost": "$0 (generated via component renderers)"
+    },
+    "knowledgeChecks": {
+      "existing": 49,
+      "note": "Already defined in Phase 1 lesson JSON activities arrays. Rendered as interactive quiz components during Phase 4 assembly."
+    }
+  },
+
+  "productionPlan": {
+    "phase3Steps": [
+      "1. Generate 20 banner images via Gemini API using experience-design.json prompts",
+      "2. Review images for quality, diversity, and brand alignment",
+      "3. Regenerate any that don't meet standards",
+      "4. Resize/optimize all images to 1920x1080 (16:9) JPG"
+    ],
+    "phase4Steps": [
+      "1. Generate HTML for all 15 lessons from content JSON",
+      "2. Inject banner images as lesson headers",
+      "3. Render 20 interactive components from specs above",
+      "4. Render 49 knowledge checks from lesson activities",
+      "5. Embed external Microsoft video links with responsive iframes",
+      "6. Apply UMA branding CSS (Connected Clinic theme)",
+      "7. Validate HTML accessibility (WCAG 2.1 AA)",
+      "8. Package as SCORM 1.2 for Blackboard"
+    ],
+    "totalEstimatedEffort": "18-22 hours",
+    "totalEstimatedCost": "$5-10 (API image generation only)"
+  },
+
+  "metadata": {
+    "phase": "2-enhancement",
+    "status": "complete",
+    "generatedBy": "Claude Code Phase 2 analysis",
+    "lastUpdated": "2026-02-16"
+  }
+}

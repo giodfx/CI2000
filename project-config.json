@@ -1,0 +1,65 @@
+{
+  "projectId": "uma-ci2000",
+  "clientName": "Ultimate Medical Academy",
+  "courseName": "CI2000 - Computer Fundamentals",
+  "courseAbbreviation": "CI2000",
+  "template": "professional-modern",
+  "sourceType": "generate-from-scratch",
+  "sourcePages": 0,
+  "targetDuration": "45 clock hours",
+  "reviewerSlug": "uma-ci2000",
+
+  "contentRetrieval": {
+    "method": "ai-generated",
+    "ingestedPath": null,
+    "keyFiles": {}
+  },
+
+  "mediaAssets": {
+    "images": 0,
+    "audio": 0,
+    "video": 0,
+    "totalSizeMB": 0
+  },
+
+  "structure": {
+    "modules": 5,
+    "lessons": 15,
+    "includesIntro": false,
+    "includesSummary": false
+  },
+
+  "branding": {
+    "primaryColor": "#1d6ba6",
+    "secondaryColor": "#00b4d8",
+    "accentColor": "#f0a030",
+    "organization": "Ultimate Medical Academy",
+    "website": "ultimatemedical.edu"
+  },
+
+  "localization": {
+    "country": "US",
+    "language": "en",
+    "demographics": {
+      "allowed": ["African American", "Hispanic Latino", "Asian American", "Caucasian", "South Asian", "Middle Eastern", "multiracial"],
+      "excluded": [],
+      "focus": "Allied healthcare students — Medical Assistants, Health Information Management, Pharmacy Technicians, Healthcare Management"
+    }
+  },
+
+  "imageStyle": {
+    "primary": "stylized-digital-illustration",
+    "secondary": "architectural-visualization",
+    "heroFormat": "16:9 landscape",
+    "resolution": "1920x1080"
+  },
+
+  "compliance": {
+    "wcagLevel": "AA",
+    "section508": false,
+    "scormVersion": "1.2"
+  },
+
+  "createdAt": "2026-02-16T00:00:00.000Z",
+  "lastModified": "2026-02-16T00:00:00.000Z"
+}

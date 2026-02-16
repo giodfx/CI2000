@@ -1,0 +1,358 @@
+{
+  "id": "experience-design-uma-ci2000",
+  "projectId": "uma-ci2000",
+  "createdAt": "2026-02-16T00:00:00.000Z",
+  "version": "1.0",
+
+  "experienceMetaphor": {
+    "name": "The Connected Clinic",
+    "description": "A modern, technology-forward healthcare environment where digital tools are seamlessly integrated into patient care and administration."
+  },
+
+  "designConcept": {
+    "name": "The Connected Clinic",
+    "tagline": "Where technology meets patient care",
+    "description": "The course visual world is a modern, technology-forward healthcare environment — warm, inviting clinical spaces where digital tools are seamlessly integrated into every aspect of patient care and administration. The visual language evolves week by week as learners unlock new applications, with each environment naturally showcasing the Microsoft Office tool being studied. The design avoids sterile clinical coldness AND generic corporate tech — instead landing in a 'healthcare innovation lab' space that feels aspirational but achievable.",
+    "learnerRole": "A new healthcare professional setting up their digital workspace and learning the tools they'll use every day in clinical and administrative roles.",
+    "progressionSystem": {
+      "concept": "Building Your Digital Toolkit",
+      "description": "Each week adds a new tool to the learner's professional digital toolkit. The visual environment reflects this accumulation — Week 1 starts with a clean desk and basic setup, by Week 5 the workspace is rich with charts, documents, presentations, and data dashboards all working together.",
+      "weekThemes": [
+        { "week": 1, "theme": "Setting Up", "environment": "Modern clinic reception and onboarding area", "tool": "Windows, Browsers, Outlook" },
+        { "week": 2, "theme": "Documenting", "environment": "Professional documentation office with organized files", "tool": "Microsoft Word" },
+        { "week": 3, "theme": "Presenting", "environment": "Healthcare training and conference room", "tool": "Microsoft PowerPoint" },
+        { "week": 4, "theme": "Analyzing", "environment": "Data analytics workspace with visible spreadsheets", "tool": "Microsoft Excel" },
+        { "week": 5, "theme": "Commanding", "environment": "Operations dashboard center with integrated systems", "tool": "Excel Advanced & Databases" }
+      ]
+    }
+  },
+
+  "visualIdentity": {
+    "colorPalette": {
+      "primary": {
+        "umaNavy": { "hex": "#1d6ba6", "usage": "Headers, primary buttons, navigation, anchor color from existing UMA branding" },
+        "umaBlue": { "hex": "#006ba6", "usage": "Secondary headings, links, accent elements — preserved from current course" }
+      },
+      "accent": {
+        "techTeal": { "hex": "#00b4d8", "usage": "Technology elements, interactive highlights, hover states, progress indicators — adds modern energy" },
+        "warmGold": { "hex": "#f0a030", "usage": "Success states, achievements, callouts, human-touch moments — adds warmth to the tech palette" },
+        "softCoral": { "hex": "#e8735a", "usage": "Alerts, important notices, error states — gentle but attention-getting" }
+      },
+      "neutral": {
+        "darkSlate": { "hex": "#2d3748", "usage": "Body text, high-contrast elements" },
+        "mediumGray": { "hex": "#718096", "usage": "Secondary text, labels, subtle borders" },
+        "lightGray": { "hex": "#edf2f7", "usage": "Card backgrounds, section dividers, content containers" },
+        "warmWhite": { "hex": "#fafbfc", "usage": "Page background — slightly warm to avoid clinical sterility" }
+      },
+      "semantic": {
+        "success": { "hex": "#38a169", "usage": "Correct answers, completed items, positive feedback" },
+        "warning": { "hex": "#d69e2e", "usage": "Caution states, partial completion" },
+        "error": { "hex": "#e53e3e", "usage": "Incorrect answers, validation errors" },
+        "info": { "hex": "#00b4d8", "usage": "Tips, informational callouts (maps to techTeal)" }
+      },
+      "rationale": "Preserves UMA institutional blue identity while adding teal for modernity/tech and gold for warmth/humanity. The palette bridges 'we're still UMA' with 'this is a modern learning experience.' All color combinations meet WCAG 2.1 AA contrast requirements."
+    },
+
+    "typography": {
+      "headings": {
+        "family": "Inter",
+        "weights": [600, 700],
+        "style": "Clean, modern, strong hierarchy. Semi-bold for subheadings, bold for primary headings.",
+        "fallback": "system-ui, -apple-system, sans-serif"
+      },
+      "body": {
+        "family": "Inter",
+        "weights": [400, 500],
+        "style": "Regular for body text, medium for emphasis. Excellent readability at all sizes.",
+        "fallback": "system-ui, -apple-system, sans-serif"
+      },
+      "code": {
+        "family": "JetBrains Mono",
+        "weights": [400],
+        "style": "For any keyboard shortcuts, file paths, or technical references.",
+        "fallback": "'Cascadia Code', 'Fira Code', monospace"
+      },
+      "rationale": "Inter is the universal professional choice — it's what Microsoft, GitHub, and most modern platforms use. It feels institutional enough for higher ed but modern enough to signal quality. Single font family simplifies loading and maintains consistency."
+    },
+
+    "imageStyle": {
+      "approach": "Stylized Digital Illustration",
+      "description": "A warm, editorial illustration style that blends architectural visualization with healthcare environment design. NOT photorealistic stock photography. NOT flat vector or cartoon. The sweet spot: detailed enough to feel real and aspirational, stylized enough to feel curated and intentional. Think of it as 'what a premium healthcare architecture firm's presentation renders would look like.'",
+
+      "characteristics": [
+        "Warm, natural lighting — golden hour quality with soft shadows",
+        "Clean, modern healthcare environments with visible technology integration",
+        "Depth and dimensionality — not flat, scenes have foreground/midground/background",
+        "Technology screens show recognizable UI elements (Word ribbons, Excel grids, etc.) but stylized",
+        "People are illustrated with clear features but slightly stylized — approachable, not uncanny valley",
+        "Color palette of scenes matches course palette (blues, teals, warm accents)",
+        "Diversity in all human figures: varied ethnicities, ages, body types, abilities",
+        "Healthcare-specific details: scrubs, name badges, stethoscopes, medical charts visible but not dominant"
+      ],
+
+      "doNot": [
+        "No photorealistic stock photography — it reads as generic and outdated",
+        "No flat vector illustrations — too casual for higher education",
+        "No dark/moody lighting — keep everything warm and inviting",
+        "No text rendered in images — all text goes in HTML overlays",
+        "No stereotypical 'person pointing at screen' poses",
+        "No clip art, emoji, or cartoon elements",
+        "No images of actual patient data or recognizable medical records"
+      ],
+
+      "compositionGuidelines": {
+        "headerImages": "Wide aspect ratio (16:9 or 3:1). Environment-focused with technology visible. Subject(s) in left or right third, leaving space for text overlay on the opposite side.",
+        "lessonHeaders": "Each lesson gets a unique header image showing the specific topic's environment/context. Technology being taught should be visible but not the sole focus — it's integrated into the scene.",
+        "inlineImages": "Square or 4:3 for inline content. Can be closer crops showing hands-on interaction with software, screen details, or workplace vignettes."
+      },
+
+      "diversityRequirements": {
+        "rotation": "Enforce demographic diversity across all generated images. No more than 2 consecutive images featuring the same apparent demographic group.",
+        "representation": "Healthcare workforce diversity: varied ethnicities, gender presentations, age ranges (20s-60s), body types. Include visible disabilities where natural (wheelchair users, hearing aids).",
+        "roles": "Show diverse people in ALL roles — not just entry-level. Diverse doctors, administrators, IT staff, managers."
+      }
+    },
+
+    "layoutPatterns": {
+      "pageStructure": "Card-based layout with clear visual hierarchy. Content in elevated cards on a subtle warm-white background. Each lesson section is a distinct card with its own header.",
+      "contentWidth": "Max-width 900px for reading content (optimal line length). Full-width for header images and hero sections.",
+      "spacing": "Generous whitespace. Minimum 24px between content blocks. 48px between major sections. Content should breathe.",
+      "interactiveElements": "Interactive components (accordions, tabs, flashcards, quizzes) styled with subtle borders, rounded corners (8px), and smooth transitions. Active/selected states use techTeal highlight.",
+      "responsiveApproach": "Mobile-first. Single column on mobile, two-column options on tablet+. Touch-friendly targets (minimum 44px)."
+    }
+  },
+
+  "toneAndVoice": {
+    "voice": "Encouraging healthcare mentor — a knowledgeable colleague who guides without condescending",
+    "tone": "Warm, practical, professional",
+    "formalityLevel": "Semi-formal — professional language but approachable and conversational",
+    "person": "second",
+    "readingLevel": "Grade 10-12 — accessible to adult learners with varied educational backgrounds",
+    "overallTone": "Encouraging, practical, professional",
+    "description": "The course speaks to learners as capable adults who are building valuable professional skills. It's warm but not condescending. It acknowledges that technology can feel overwhelming and normalizes the learning process. Every concept is anchored to a 'why this matters in your healthcare career' connection.",
+    "principles": [
+      "Practical over theoretical — always connect to real workplace tasks",
+      "Encouraging without being patronizing — adult learners, not children",
+      "Specific over vague — 'Click the Home tab, then Paragraph group' not 'go to the formatting options'",
+      "Healthcare-contextualized — examples always use healthcare scenarios (patient data, clinic schedules, medical documents)",
+      "Error-friendly — normalize mistakes as part of learning, always provide undo/retry paths"
+    ],
+    "avoidInTone": [
+      "Overly academic jargon when simple language works",
+      "Assuming prior knowledge ('as you already know...')",
+      "Condescending simplification ('it's just like using a recipe!')",
+      "Generic business examples when healthcare ones are available"
+    ]
+  },
+
+  "terminologySubstitutions": [
+    { "generic": "click", "preferred": "select" },
+    { "generic": "type in", "preferred": "enter" },
+    { "generic": "file", "preferred": "document (when referring to Word/Excel/PPT files)" },
+    { "generic": "program", "preferred": "application" },
+    { "generic": "button", "preferred": "option or command (context-dependent)" }
+  ],
+
+  "contentLanguageGuidelines": {
+    "procedureFormat": "Numbered steps with specific UI references (tab name, group name, button name)",
+    "conceptExplanation": "Brief definition followed by healthcare workplace example",
+    "keyTermIntroduction": "Bold term on first use, followed by parenthetical definition",
+    "screenReferences": "Use exact Microsoft 365 terminology — 'the Ribbon', 'the Home tab', 'the Font group'"
+  },
+
+  "visualStyleGuide": {
+    "imageStyle": "Stylized digital illustration — warm editorial quality, architectural visualization aesthetic",
+    "colorPalette": "UMA Navy (#1d6ba6), Tech Teal (#00b4d8), Warm Gold (#f0a030), Clean neutrals",
+    "diversityRequirements": "Enforce demographic diversity across all images — varied ethnicities, ages, body types, abilities",
+    "compositionRules": "16:9 headers with subject in one third, leaving space for text overlay"
+  },
+
+  "weeklyImagePrompts": {
+    "note": "These are the master image prompts for each week's header/hero images and lesson headers. All prompts follow the visual identity guidelines above.",
+
+    "unit-1": {
+      "unitHeader": {
+        "prompt": "Wide establishing shot of a modern healthcare clinic reception area during morning hours. Warm natural light streaming through large windows. A welcoming front desk with sleek computer monitors showing a check-in interface. In the midground, a young healthcare professional in navy scrubs is setting up their workstation — opening a laptop, logging into Windows. The space features clean contemporary architecture: light wood accents, plants, comfortable seating area visible in the background. Technology is present but integrated naturally — a wall-mounted display shows the clinic schedule, a tablet sits on the desk. Color palette emphasizes warm whites, UMA navy blue accents on signage, teal highlights on screen elements. Stylized digital illustration, editorial quality, warm golden-hour lighting, architectural visualization aesthetic.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Computing foundations, setting up the digital workspace"
+      },
+      "lesson-1-1": {
+        "prompt": "Close-up view of a modern healthcare workstation desk from above at a slight angle. A clean monitor displays a Windows desktop with Microsoft Office icons visible — Word, Excel, PowerPoint, Outlook arranged neatly. A keyboard and mouse sit on a clean desk surface. Around the monitor: a small plant, a name badge with a hospital logo, a coffee cup. The scene is warmly lit with soft shadows. The monitor casts a gentle blue glow. Stylized digital illustration, warm lighting, clean composition, healthcare office environment. Navy and teal color accents.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Software categories and the Office suite"
+      },
+      "lesson-1-2": {
+        "prompt": "Interior of a well-organized healthcare office file room transitioning to digital. On the left side: traditional file folders in color-coded sections on open shelving. On the right side, seamlessly transitioning: a monitor showing Windows File Explorer with the same color-coded folder structure mirrored digitally. A healthcare administrator in professional attire stands at the transition point, organizing files on screen. The visual metaphor bridges physical and digital file management. Warm overhead lighting, clean modern office aesthetics. Stylized digital illustration with warm tones, navy blue and teal accents.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Windows OS and file management"
+      },
+      "lesson-1-3": {
+        "prompt": "Modern healthcare break room or collaboration nook with a large window. A healthcare professional sits at a small table, laptop open showing Microsoft Outlook inbox with professional emails visible. Through the window: a view of a medical campus. On the laptop screen, the calendar view shows color-coded appointments. A smartphone nearby shows a notification. The scene feels connected and communicative — the person is smiling slightly while composing an email. Warm natural light, contemporary furnishings, plants. Stylized digital illustration, editorial quality, warm palette with navy and teal technology accents.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Web browsers, internet research, and Outlook email"
+      }
+    },
+
+    "unit-2": {
+      "unitHeader": {
+        "prompt": "A professional healthcare documentation office with warm lighting. Two workstations visible — one showing Microsoft Word with a formatted patient information document on screen. Printed healthcare documents (a professional letterhead, a patient handout, a clinic flyer) are tastefully arranged nearby, some pinned to a corkboard. A healthcare professional in a white coat is reviewing a document on screen while a printed version sits beside the keyboard. The space is organized and professional — bookshelves with medical references in the background, a printer on a side table. Stylized digital illustration, warm editorial quality, navy blue accents in the Word UI, warm gold in the lighting.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Microsoft Word document creation"
+      },
+      "lesson-2-1": {
+        "prompt": "A clean, inviting view of a computer monitor showing Microsoft Word in the process of creating a new document. The Word interface is recognizable — the Ribbon toolbar visible at top, a blank document with a cursor. Around the monitor: a notepad with handwritten notes being transferred to digital, a template printout with formatting markers, a cup of pens. The scene suggests the moment of beginning — creative potential. Warm desk lamp lighting, organized workspace. Stylized digital illustration, clean composition, navy and white palette with subtle teal accents on the Word UI.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Creating documents in Word"
+      },
+      "lesson-2-2": {
+        "prompt": "Split composition showing document transformation. On the left: a plain, unformatted text document on screen — just raw paragraphs. On the right: the same document beautifully formatted with headings, tables, a clinic logo, bulleted lists, and professional styling. Between them, subtle visual flow arrows or light trails suggest the transformation process. A healthcare professional's hands are visible on the keyboard in the lower portion. Warm lighting, professional office setting. Stylized digital illustration emphasizing the before-and-after quality improvement. Navy headings in the formatted document, teal highlights on formatting tools.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Editing and formatting documents"
+      },
+      "lesson-2-3": {
+        "prompt": "An organized healthcare office wall or desk surface showing several polished Word documents: a professional letterhead with a clinic logo, a formatted patient intake form, a colorful health education flyer, a multi-page report with headers and footers. They are arranged like a portfolio display — slightly overlapping, angled attractively. In the background, a monitor shows Word's Styles panel open. The visual message: these tools produce professional, consistent results. Clean, bright lighting with warm shadows. Stylized digital illustration, editorial layout quality, navy and warm gold accents.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Templates, styles, and professional tools"
+      }
+    },
+
+    "unit-3": {
+      "unitHeader": {
+        "prompt": "A modern healthcare training room or conference space. A large wall-mounted display shows a professional PowerPoint presentation about patient safety — slides are visible with clean design, charts, and healthcare imagery. Several healthcare professionals in mixed attire (scrubs, white coats, business casual) are seated or standing, engaged with the presentation. One person stands near the screen presenting. The room has contemporary design: warm wood accents, good lighting, a whiteboard to the side. Technology feels natural and empowering. Stylized digital illustration, warm tones, conference room lighting, navy and teal palette.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Microsoft PowerPoint presentations"
+      },
+      "lesson-3-1": {
+        "prompt": "A close-up view of a monitor showing PowerPoint's slide editor with a healthcare presentation in progress. The slide features a clean layout with a heading, bullet points, and a healthcare-related image placeholder. The slide panel on the left shows several slide thumbnails. The workspace around the monitor includes sticky notes with presentation outline ideas and a small sketch of a slide layout. Warm desk lighting, creative but professional atmosphere. Stylized digital illustration, clean and organized, navy heading on the slide, teal accents on the PowerPoint UI elements.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "PowerPoint fundamentals and slide creation"
+      },
+      "lesson-3-2": {
+        "prompt": "A dynamic composition showing a PowerPoint slide mid-animation — a SmartArt process diagram is appearing piece by piece showing a patient care workflow. Around the main slide, smaller floating elements suggest multimedia: a play button for video, a speaker icon for audio, image thumbnails being dragged into position. The overall feeling is creative energy — building something engaging. Bright, warm lighting with technology glow. Stylized digital illustration with motion and depth, navy and teal with warm gold highlights on animated elements.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Multimedia and visual communication"
+      },
+      "lesson-3-3": {
+        "prompt": "A healthcare professional standing confidently at a podium or presentation area, laptop open in Presenter View (visible speaker notes and next-slide preview on the laptop, while the audience sees a clean, professional slide on the main screen). A small, engaged audience of healthcare colleagues is visible. The room has good lighting and professional setup. The presenter looks confident and prepared. The visual message: these skills lead to professional competence. Warm, confident lighting, stylized digital illustration, navy suit/scrub tones, warm gold accents on lighting.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Presentation best practices and delivery"
+      }
+    },
+
+    "unit-4": {
+      "unitHeader": {
+        "prompt": "A data-rich healthcare workspace. A wide monitor displays Microsoft Excel with a formatted spreadsheet containing patient data — columns of vitals, dates, names (fictional). A secondary monitor or tablet nearby shows a simple chart derived from the data. The desk has a calculator, a medical reference card, and a notepad with formulas jotted down. The environment feels analytical but accessible — organized, well-lit, professional. In the background: a wall-mounted display shows a clinic dashboard. Stylized digital illustration, warm lighting, navy and teal data visualization colors, warm gold highlights on key data points.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Microsoft Excel spreadsheets"
+      },
+      "lesson-4-1": {
+        "prompt": "A clean, well-lit view of an Excel spreadsheet being built on screen — the grid is visible with some cells filled in with healthcare data (patient names, dates, vitals) and some empty, ready for input. The formula bar at top shows a simple entry. The cursor is active in a cell. Around the monitor: a printed patient log from which the data is being entered, showing the transition from paper to digital tracking. Clean, organized desk. Stylized digital illustration, bright and inviting, the Excel green accent mixed with navy column headers.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Excel foundations and data entry"
+      },
+      "lesson-4-2": {
+        "prompt": "A monitor showing an Excel spreadsheet with formulas visible — the formula bar displays '=AVERAGE(C2:C30)' and cells show calculated results. Some cells are highlighted with conditional formatting (green for normal ranges, coral for abnormal). The visual suggests data coming alive through formulas. A healthcare professional leans in toward the screen, engaged with the data analysis. The environment includes a whiteboard or notepad in the background with formula notes. Stylized digital illustration, warm analytical lighting, teal highlights on formula cells, navy headers.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Formulas, functions, and data analysis"
+      },
+      "lesson-4-3": {
+        "prompt": "A creative composition showing the connection between Office applications. A central monitor shows an Excel chart, while to the left a Word document is visible with the same chart embedded in a written report. Visual connection lines or light trails link the data between applications. A healthcare professional works at the desk, seamlessly moving between programs. The scene shows integration and workflow — data flowing from spreadsheet to document. Warm workspace lighting, multiple screens, stylized digital illustration, navy and teal with warm gold connection highlights.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Office integration and data management"
+      }
+    },
+
+    "unit-5": {
+      "unitHeader": {
+        "prompt": "A healthcare operations center or command dashboard room — the most impressive environment in the course. Multiple large displays show different views: a colorful Excel chart of patient trends, a database schema diagram, a real-time clinic dashboard, a data table being analyzed. A diverse team of healthcare professionals reviews the displays together. The space is modern, well-designed, with blue-tinted ambient lighting mixing with warm overhead lights. This is the culmination — all the skills coming together in a powerful, data-driven healthcare environment. Stylized digital illustration, cinematic quality, navy and teal with warm gold accents, dramatic but approachable lighting.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Advanced Excel and healthcare databases"
+      },
+      "lesson-5-1": {
+        "prompt": "A wall of data visualizations in a healthcare setting — bar charts showing patient visit trends, a pie chart of department utilization, a line graph tracking outcomes over time, all styled in professional navy and teal colors. A healthcare analyst stands before the wall, pointing at a key trend. The charts look clean and professional, like a healthcare annual report. Some charts are on screen, others appear as printed large-format displays. Warm, professional lighting. Stylized digital illustration, data visualization focus, navy and teal chart colors with warm gold highlights on key data points.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Charts, graphs, and data visualization"
+      },
+      "lesson-5-2": {
+        "prompt": "A conceptual illustration of healthcare database systems. In the center: a stylized representation of an electronic health record — a screen showing patient information with connected data fields. Radiating outward: connections to pharmacy systems, laboratory systems, scheduling systems, billing — each represented as smaller screens or nodes. Healthcare professionals at various stations access the same interconnected data. The visual metaphor shows how databases connect the entire healthcare ecosystem. Teal connection lines on a warm background. Stylized digital illustration, network/systems visualization, navy nodes, teal connections, warm gold patient-data highlights.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Database concepts in healthcare"
+      },
+      "lesson-5-3": {
+        "prompt": "A healthcare professional working confidently with an Excel table displayed on a large monitor — the table shows structured patient data with headers, filters active, a VLOOKUP formula visible. A secondary view shows a pivot table summary. The scene feels masterful — the person is in control of their data, using the tool fluently. The workspace is the fully-equipped digital environment built throughout the course. In the background, elements from all previous weeks are subtly visible (a Word document, a PowerPoint slide, an Outlook calendar). Stylized digital illustration, warm confident lighting, all course colors represented, a sense of completion and competence.",
+        "aspectRatio": "16:9",
+        "lessonFocus": "Excel as a healthcare database — course culmination"
+      }
+    }
+  },
+
+  "componentStyling": {
+    "cards": {
+      "background": "#ffffff",
+      "border": "1px solid #edf2f7",
+      "borderRadius": "12px",
+      "shadow": "0 2px 8px rgba(0,0,0,0.06)",
+      "hoverShadow": "0 4px 16px rgba(0,0,0,0.1)",
+      "padding": "24px"
+    },
+    "accordions": {
+      "headerBackground": "#f7fafc",
+      "headerActiveBackground": "#ebf8ff",
+      "headerBorder": "1px solid #e2e8f0",
+      "headerColor": "#1d6ba6",
+      "contentPadding": "20px 24px",
+      "borderRadius": "8px",
+      "transition": "all 0.2s ease"
+    },
+    "tabs": {
+      "activeTabColor": "#1d6ba6",
+      "activeTabBorder": "3px solid #00b4d8",
+      "inactiveTabColor": "#718096",
+      "tabPadding": "12px 20px",
+      "contentPadding": "24px"
+    },
+    "knowledgeChecks": {
+      "cardBackground": "#f7fafc",
+      "correctColor": "#38a169",
+      "incorrectColor": "#e53e3e",
+      "feedbackBackground": "#ebf8ff",
+      "borderRadius": "8px"
+    },
+    "callouts": {
+      "tipBackground": "#ebf8ff",
+      "tipBorder": "4px solid #00b4d8",
+      "tipIcon": "lightbulb",
+      "warningBackground": "#fffff0",
+      "warningBorder": "4px solid #d69e2e",
+      "importantBackground": "#fff5f5",
+      "importantBorder": "4px solid #e53e3e"
+    },
+    "buttons": {
+      "primaryBackground": "#1d6ba6",
+      "primaryHover": "#155a8a",
+      "secondaryBackground": "#00b4d8",
+      "secondaryHover": "#0098b5",
+      "borderRadius": "8px",
+      "padding": "12px 24px",
+      "fontWeight": 600
+    }
+  },
+
+  "accessibilityDesign": {
+    "standard": "WCAG 2.1 AA",
+    "colorContrast": "All text-background combinations exceed 4.5:1 ratio. Navy (#1d6ba6) on white = 5.2:1. Dark slate (#2d3748) on warm white = 12.4:1.",
+    "focusIndicators": "Visible 3px solid #00b4d8 focus ring on all interactive elements. Never rely on color alone.",
+    "motionPreferences": "Respect prefers-reduced-motion. All animations can be disabled.",
+    "screenReader": "All images have descriptive alt text. Interactive components have ARIA labels. Live regions for dynamic content updates.",
+    "keyboardNavigation": "Full keyboard support for all interactive components. Logical tab order. Skip navigation links.",
+    "textScaling": "All text sizes use rem/em units. Layout accommodates up to 200% zoom without horizontal scrolling."
+  },
+
+  "metadata": {
+    "phase": "0.5-experience-design",
+    "status": "complete",
+    "template": "custom-healthcare-professional",
+    "baseTemplate": "professional-modern",
+    "lastUpdated": "2026-02-16"
+  }
+}

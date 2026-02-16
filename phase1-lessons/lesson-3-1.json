@@ -1,0 +1,219 @@
+{
+  "lessonId": "lesson-3-1",
+  "moduleId": "unit-3",
+  "title": "PowerPoint Fundamentals",
+  "duration": 90,
+  "deliveryMode": "async",
+  "objectives": [
+    "Create a new presentation using blank slides and templates (CO-5)",
+    "Apply slide layouts, themes, and color variants for consistent design (CO-5)",
+    "Enter, format, and arrange text on slides using text boxes and placeholders (CO-5)",
+    "Insert, position, and resize images, shapes, and clip art (CO-5)",
+    "Rearrange, duplicate, and delete slides to refine presentation flow (CO-5)"
+  ],
+  "sourceChunks": [
+    {
+      "source": "https://support.microsoft.com/en-us/office/basic-tasks-for-creating-a-powerpoint-presentation-efbbc1cd-c5f1-4264-b48e-c8a7b0334e36",
+      "sections": ["Create a presentation", "Add a slide", "Save your presentation"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/what-is-a-slide-layout-99da5716-92ee-4b6a-a0b5-beea45150f3a",
+      "sections": ["What is a slide layout", "Apply or change a slide layout"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/apply-a-theme-or-color-scheme-to-your-slides-7e585330-02e8-48b3-87c3-26a7dcbb54b1",
+      "sections": ["Apply a theme", "Change the color variant", "Customize a theme"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/insert-a-picture-in-powerpoint-5f7368d2-ee94-4b94-a6f2-a663646a07e1",
+      "sections": ["Insert a picture", "Resize and position a picture"]
+    },
+    {
+      "source": "https://learn.microsoft.com/en-us/training/modules/get-started-with-powerpoint/",
+      "sections": ["Get started with PowerPoint", "Create presentations", "Manage slides"]
+    }
+  ],
+  "content": {
+    "sections": [
+      {
+        "id": "section-1",
+        "type": "text",
+        "title": "The PowerPoint Interface: Your Presentation Workspace",
+        "content": "<p>Microsoft PowerPoint is the industry-standard presentation software used across healthcare organizations for everything from patient education materials to staff training sessions and departmental reports. Before you create your first slide, take a few minutes to familiarize yourself with the PowerPoint workspace &mdash; understanding the interface will make every task faster and more intuitive.</p><h4>Launching PowerPoint and the Start Screen</h4><p>When you open PowerPoint, you are greeted by the <strong>Start Screen</strong>. On the left side you will find a list of recently opened presentations, and on the right you will see a gallery of <strong>templates</strong> and <strong>themes</strong>. You can choose <em>Blank Presentation</em> to start from scratch, or select a professionally designed template that provides prebuilt layouts, color schemes, and placeholder text. For healthcare professionals, starting with a template can save significant time &mdash; Microsoft offers templates for training presentations, project reports, and educational materials that are easily adapted to clinical contexts.</p><h4>The Ribbon and Tabs</h4><p>The <strong>Ribbon</strong> is the horizontal toolbar at the top of the screen, organized into tabs such as <strong>Home</strong>, <strong>Insert</strong>, <strong>Design</strong>, <strong>Transitions</strong>, <strong>Animations</strong>, <strong>Slide Show</strong>, <strong>Review</strong>, and <strong>View</strong>. Each tab contains groups of related commands:</p><ul><li><strong>Home tab</strong> &ndash; The most frequently used commands: clipboard operations (cut, copy, paste), font formatting (bold, italic, size, color), paragraph alignment, and slide management (new slide, layout, reset).</li><li><strong>Insert tab</strong> &ndash; Add content to your slides: images, shapes, icons, SmartArt, charts, text boxes, headers/footers, audio, and video.</li><li><strong>Design tab</strong> &ndash; Apply and customize themes, color variants, slide size, and background formatting.</li><li><strong>View tab</strong> &ndash; Switch between Normal, Outline, Slide Sorter, Notes Page, and Reading views.</li></ul><p>The Ribbon adapts to your current task. When you select an image, for example, a contextual <strong>Picture Format</strong> tab appears with tools for cropping, applying effects, and adjusting brightness and contrast.</p><h4>The Slide Pane and Thumbnail Panel</h4><p>The center of the screen is dominated by the <strong>Slide Pane</strong> &mdash; a large editing area where you design the currently selected slide. To the left, the <strong>Thumbnail Panel</strong> displays miniature versions of all slides in your presentation. You can select any thumbnail to navigate to that slide, drag thumbnails to rearrange slide order, and right-click to duplicate, delete, or hide slides.</p><h4>The Notes Pane</h4><p>Below the Slide Pane is the <strong>Notes Pane</strong>, where you type speaker notes that only you can see during a presentation. In a healthcare training context, speaker notes are invaluable: you can include detailed talking points, statistics you want to reference, or reminders about audience questions to anticipate &mdash; all without cluttering your slides with too much text.</p><h4>The Status Bar</h4><p>At the very bottom of the window, the <strong>Status Bar</strong> shows the current slide number, total slide count, language setting, and view shortcuts. On the right side of the Status Bar, the <strong>Zoom slider</strong> lets you magnify or reduce your view of the current slide.</p><blockquote><strong>Healthcare Connection:</strong> Imagine you are a medical assistant asked to create a hand hygiene training presentation for your clinic. Before typing a single word, you would open PowerPoint, choose a clean professional template from the Start Screen, and then use the Ribbon&rsquo;s Insert and Design tabs to add your content. Understanding the interface is your foundation for building effective healthcare presentations.</blockquote>",
+        "wordCount": 580
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "title": "Creating Presentations: Blank Slides, Templates, and Themes",
+        "content": "<p>PowerPoint offers multiple starting points for creating a presentation, each suited to different situations. Understanding when to use a blank presentation versus a template versus a theme will help you work efficiently and produce polished results from the start.</p><h4>Starting with a Blank Presentation</h4><p>Selecting <strong>Blank Presentation</strong> from the Start Screen creates a new file with a single white slide using the Title Slide layout. This is a clean canvas &mdash; no preapplied colors, fonts, or decorations. A blank presentation is useful when you want complete creative control or when you plan to apply a custom theme or organizational template later. In healthcare settings, blank presentations are common when your clinic provides a branded PowerPoint template file (.potx) that staff download and apply manually.</p><h4>Using Templates</h4><p>A <strong>template</strong> is a predesigned file that includes a coordinated set of slide layouts, themes, color schemes, fonts, background graphics, and sometimes sample content. Templates are accessed from the Start Screen or by navigating to <strong>File &gt; New</strong> and searching the online template gallery. Microsoft provides thousands of free templates organized by category, including education, business, and healthcare-related designs.</p><p>When you select a template, PowerPoint creates a <em>new file</em> based on that template &mdash; the original template file is never modified. This means you can use the same template repeatedly for different presentations while maintaining consistent branding. For healthcare organizations, using a standardized template ensures that every presentation &mdash; whether it is a new-hire orientation, a patient education session, or a quality improvement report &mdash; looks professional and cohesive.</p><h4>Applying and Customizing Themes</h4><p>A <strong>theme</strong> is a coordinated set of design elements: colors, fonts, and effects (such as shadows and reflections) that give your presentation a unified appearance. Themes are applied from the <strong>Design tab</strong> on the Ribbon. Hover over any theme thumbnail to preview it live on your slide before selecting to apply it.</p><p>Every theme includes several <strong>color variants</strong> &mdash; alternative color schemes that use the same layout and fonts but swap the accent colors. Select the <strong>Variants</strong> group on the Design tab to browse options. You can further customize a theme by selecting <strong>Variants &gt; Colors</strong> to choose a different color palette, <strong>Variants &gt; Fonts</strong> to change the heading and body typefaces, or <strong>Variants &gt; Background Styles</strong> to adjust the slide background.</p><p>For a clinic presentation, you might start with a theme that uses a calming blue palette (similar to UMA's own navy and teal branding), then customize the accent colors to match your organization's identity. Consistent use of themes across an organization ensures that presentations from every department look like they belong together.</p><h4>Saving and File Formats</h4><p>Save your work early and often using <strong>Ctrl+S</strong> or <strong>File &gt; Save</strong>. PowerPoint's default file format is <strong>.pptx</strong> (PowerPoint Presentation). Other useful formats include:</p><ul><li><strong>.potx</strong> (PowerPoint Template) &ndash; Saves the file as a reusable template.</li><li><strong>.pdf</strong> &ndash; Creates a non-editable document ideal for distributing handouts to patients or staff.</li><li><strong>.ppsx</strong> (PowerPoint Show) &ndash; Opens directly in Slide Show mode, which is useful for kiosk displays in a clinic waiting room.</li></ul><blockquote><strong>Healthcare Connection:</strong> A clinic administrator creating monthly staff training presentations can save a branded template (.potx) with the clinic&rsquo;s logo, colors, and standard slide layouts. Each month, a new presentation is created from this template, ensuring every training session has a consistent, professional look without starting from scratch.</blockquote>",
+        "wordCount": 560
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "title": "Slide Layouts: Choosing the Right Structure",
+        "content": "<p>Every slide in PowerPoint uses a <strong>slide layout</strong> &mdash; a predefined arrangement of placeholders that determines where text, images, and other content appear on the slide. Choosing the correct layout for each slide ensures your content is organized logically and looks professional. According to Microsoft's documentation, slide layouts are the foundation of consistent, well-designed presentations.</p><h4>Built-In Slide Layouts</h4><p>PowerPoint includes several standard layouts available from the <strong>Home tab &gt; New Slide</strong> dropdown or by right-clicking a slide thumbnail and selecting <strong>Layout</strong>. The most commonly used layouts include:</p><ul><li><strong>Title Slide</strong> &ndash; A centered title and subtitle, used as the opening slide of your presentation. In a healthcare setting, this would display the presentation title (e.g., &ldquo;Hand Hygiene Best Practices&rdquo;) and your name, department, and date.</li><li><strong>Title and Content</strong> &ndash; The most versatile layout, featuring a title placeholder at the top and a large content placeholder below that accepts text, tables, charts, SmartArt, images, or video. This is the workhorse layout for most informational slides.</li><li><strong>Two Content</strong> &ndash; Places two side-by-side content areas below a title. Ideal for comparing information, such as showing correct versus incorrect hand-washing technique, or displaying an image alongside explanatory bullet points.</li><li><strong>Comparison</strong> &ndash; Similar to Two Content but adds subtitle placeholders above each content area, making it easy to label the two sides (e.g., &ldquo;Before&rdquo; and &ldquo;After&rdquo;).</li><li><strong>Blank</strong> &ndash; A completely empty slide with no placeholders. Use this when you want to position elements freely, such as creating a custom infographic or placing a full-bleed image.</li><li><strong>Section Header</strong> &ndash; A large title area designed to introduce a new section of your presentation. In a lengthy training, section headers help the audience understand the transition between topics (e.g., moving from &ldquo;Why Hand Hygiene Matters&rdquo; to &ldquo;Proper Technique&rdquo;).</li><li><strong>Title Only</strong> &ndash; Shows only a title placeholder, leaving the rest of the slide open for manually placed content. Useful when you want to build a custom layout with precise control over element positioning.</li><li><strong>Content with Caption</strong> &ndash; A main content area paired with a smaller text area for captions or annotations. Helpful when you need to show an image or chart alongside a brief explanation.</li></ul><h4>Changing Slide Layouts</h4><p>You can change a slide's layout at any time without losing your content. Simply select the slide, go to <strong>Home &gt; Layout</strong>, and choose a new layout. PowerPoint automatically repositions your existing content into the new layout's placeholders. This flexibility is valuable when you realize mid-project that a particular slide would work better with a different structure &mdash; for example, switching a text-heavy slide from Title and Content to Two Content so you can add an accompanying image.</p><h4>Placeholders vs. Text Boxes</h4><p>It is important to distinguish between <strong>placeholders</strong> and <strong>text boxes</strong>. Placeholders are the dotted-border areas built into slide layouts &mdash; they define where standard content goes and automatically adjust when you change themes or layouts. <strong>Text boxes</strong>, inserted from the Insert tab, are independent objects that you position manually. Best practice is to use placeholders whenever possible, because they respond to theme changes and maintain consistent positioning. Use text boxes only when you need content in a location not covered by a placeholder.</p><blockquote><strong>Healthcare Connection:</strong> When building a five-slide hand hygiene presentation, you might use: a <em>Title Slide</em> for your opening, <em>Title and Content</em> slides for each step of the hand-washing procedure, a <em>Two Content</em> slide showing correct technique alongside common mistakes, and a <em>Section Header</em> to introduce a quiz at the end.</blockquote>",
+        "wordCount": 610
+      },
+      {
+        "id": "table-1",
+        "type": "table",
+        "title": "PowerPoint Slide Layouts and Healthcare Applications",
+        "sectionId": "section-3",
+        "placement": "after-section",
+        "table": {
+          "headers": ["Layout Name", "Description", "When to Use in Healthcare"],
+          "rows": [
+            ["Title Slide", "Centered title and subtitle placeholders", "Opening slide for training sessions, patient education presentations, and department meetings"],
+            ["Title and Content", "Title at top, single large content area below", "Most informational slides: procedures, policies, bulleted lists, or single images with explanations"],
+            ["Two Content", "Title with two side-by-side content areas", "Comparing correct vs. incorrect procedures, image plus text, before-and-after scenarios"],
+            ["Comparison", "Two content areas with subtitles above each", "Labeled comparisons such as \"Current Process\" vs. \"New Protocol\" or contrasting two treatment approaches"],
+            ["Blank", "No placeholders; fully open canvas", "Custom infographics, full-bleed photographs, or freely arranged diagrams"],
+            ["Section Header", "Large title for introducing a new section", "Dividing a lengthy training into segments (e.g., \"Part 1: Hand Hygiene\" and \"Part 2: PPE Usage\")"],
+            ["Title Only", "Title placeholder with open space below", "Custom layouts where you manually position charts, images, or grouped objects"],
+            ["Content with Caption", "Content area plus a smaller caption area", "Displaying a medical image or diagram alongside a brief explanatory note"]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "title": "Entering and Formatting Text on Slides",
+        "content": "<p>Text is the backbone of most presentations. In PowerPoint, you enter text by selecting inside a placeholder or text box and typing. However, effective presentation text requires careful formatting to ensure readability, professionalism, and audience engagement. Let's explore the key text formatting techniques you will use when building healthcare presentations.</p><h4>Working with Placeholders and Text Entry</h4><p>Select the <strong>&ldquo;Click to add title&rdquo;</strong> or <strong>&ldquo;Click to add text&rdquo;</strong> placeholder to begin typing. As you type, the text automatically wraps within the placeholder boundary. Press <strong>Enter</strong> to create a new paragraph or bullet point. Press <strong>Shift+Enter</strong> to create a line break within the same paragraph without starting a new bullet. This distinction is important when creating bulleted lists &mdash; for example, you might want a procedure step on one line with a clarifying note on the next line, all under the same bullet.</p><h4>Font Formatting</h4><p>The <strong>Home tab &gt; Font group</strong> provides tools for formatting text appearance:</p><ul><li><strong>Font family</strong> &ndash; Choose from available typefaces. For healthcare presentations, use clean, readable fonts like Calibri, Arial, or Segoe UI. Avoid decorative or script fonts that can be difficult to read from a distance.</li><li><strong>Font size</strong> &ndash; Presentation text should generally be <strong>24 points or larger</strong> for body text and <strong>36&ndash;44 points for titles</strong>. Text smaller than 20 points becomes unreadable in most presentation settings.</li><li><strong>Bold, Italic, and Underline</strong> &ndash; Use <strong>bold</strong> (<em>Ctrl+B</em>) to emphasize key terms such as medical terminology or critical safety steps. Use <em>italic</em> (<em>Ctrl+I</em>) sparingly for definitions or secondary information. Avoid underlining on slides, as audiences may confuse it with hyperlinks.</li><li><strong>Font color</strong> &ndash; Ensure sufficient contrast between text and background. Dark text on light backgrounds (or the reverse) is essential for readability, especially in clinical environments where presentations may be viewed on monitors with varying brightness.</li></ul><h4>Paragraph Formatting</h4><p>The <strong>Paragraph group</strong> on the Home tab controls text alignment and spacing:</p><ul><li><strong>Alignment</strong> &ndash; Left-align body text for readability. Center-align titles and headings. Avoid justified text on slides, as uneven word spacing reduces readability.</li><li><strong>Bulleted and numbered lists</strong> &ndash; Use bullets for unordered information (symptoms, supplies, tips) and numbers for sequential steps (procedures, protocols, instructions). Customize bullet characters by right-clicking and selecting <strong>Bullets &gt; Bullets and Numbering</strong>.</li><li><strong>Line spacing</strong> &ndash; Adjust line spacing from the Paragraph dialog box (select the small arrow in the Paragraph group corner). Increase spacing to 1.2&ndash;1.5 for better readability on slides that contain multiple lines of text.</li><li><strong>Text indent</strong> &ndash; Use the Increase/Decrease Indent buttons to create hierarchical bullet levels, useful for outlining complex procedures with main steps and sub-steps.</li></ul><h4>Text Boxes and WordArt</h4><p>When you need text outside of a placeholder, insert a <strong>text box</strong> from <strong>Insert &gt; Text Box</strong>, then select and drag on the slide to create it. Text boxes are useful for adding callout labels, annotations, or footer information. <strong>WordArt</strong> (Insert &gt; WordArt) creates decorative text with special effects like shadows, outlines, and gradients. In professional healthcare presentations, use WordArt sparingly &mdash; perhaps for a presentation title or section header &mdash; and ensure it remains legible.</p><blockquote><strong>Healthcare Connection:</strong> When creating a patient education slide about medication instructions, use a clear font like Calibri at 28 points, bold the medication name for emphasis, and use a numbered list for dosage steps. Patients viewing the presentation in a waiting room need to read the text easily from several feet away.</blockquote>",
+        "wordCount": 620
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "title": "Working with Images, Shapes, and Slide Management",
+        "content": "<p>Visual elements transform a text-heavy presentation into an engaging learning experience. PowerPoint provides robust tools for inserting and formatting images and shapes, as well as features for managing and organizing slides as your presentation grows.</p><h4>Inserting Images</h4><p>Images bring healthcare presentations to life &mdash; a well-chosen photograph of proper PPE usage communicates more effectively than a paragraph of text. To insert an image, navigate to <strong>Insert &gt; Pictures</strong> and choose your source:</p><ul><li><strong>This Device</strong> &ndash; Insert an image file stored on your computer. Supported formats include JPEG, PNG, GIF, BMP, and TIFF.</li><li><strong>Stock Images</strong> &ndash; Access Microsoft&rsquo;s library of free, high-quality stock photographs, illustrations, icons, and cutout images directly within PowerPoint. Healthcare-related stock images include clinical settings, medical equipment, and diverse healthcare professionals.</li><li><strong>Online Pictures</strong> &ndash; Search for images using Bing Image Search. Be mindful of copyright and licensing, especially for presentations that will be distributed externally. When using images in patient-facing materials, always verify you have the right to use them.</li></ul><h4>Formatting Images</h4><p>After inserting an image, select it to reveal the <strong>Picture Format</strong> tab on the Ribbon. Key formatting options include:</p><ul><li><strong>Crop</strong> &ndash; Remove unwanted areas from the image. Use <strong>Crop to Shape</strong> to fit the image into a circle, rounded rectangle, or other shape for a polished look.</li><li><strong>Resize</strong> &ndash; Drag corner handles to resize proportionally (hold <strong>Shift</strong> to maintain aspect ratio). Use the <strong>Size</strong> group for precise dimensions.</li><li><strong>Position</strong> &ndash; Drag the image to any location on the slide. Use <strong>Align</strong> tools (Picture Format &gt; Align) to center, distribute, or snap objects to the slide grid.</li><li><strong>Picture Styles</strong> &ndash; Apply preset styles such as rounded corners, soft edges, shadows, or reflection effects. Choose styles that enhance without distracting &mdash; a subtle shadow can make an image stand out against the background.</li><li><strong>Corrections and Color</strong> &ndash; Adjust brightness, contrast, and color saturation. Use <strong>Color &gt; Recolor</strong> to apply a color tint that matches your presentation&rsquo;s theme.</li></ul><h4>Inserting and Formatting Shapes</h4><p>Shapes are versatile elements for creating diagrams, callout boxes, flowcharts, and visual frameworks. Navigate to <strong>Insert &gt; Shapes</strong> to access a library of rectangles, circles, arrows, flowchart symbols, callout boxes, and more. Select a shape, then select and drag on the slide to draw it.</p><p>Format shapes using the <strong>Shape Format</strong> tab:</p><ul><li><strong>Shape Fill</strong> &ndash; Set a solid color, gradient, or pattern fill. In healthcare presentations, use your organization&rsquo;s brand colors for consistency.</li><li><strong>Shape Outline</strong> &ndash; Set the border color, weight (thickness), and style (solid, dashed, dotted).</li><li><strong>Shape Effects</strong> &ndash; Add shadows, reflections, glows, soft edges, or 3D effects.</li><li><strong>Add Text</strong> &ndash; Right-click any shape and select <strong>Edit Text</strong> to type inside it. This creates labeled shapes perfect for process diagrams (e.g., a patient check-in workflow: Arrival &rarr; Check-In &rarr; Vitals &rarr; Provider Visit &rarr; Checkout).</li></ul><h4>Managing Slides: Rearrange, Duplicate, and Delete</h4><p>As your presentation grows, you will frequently need to reorganize slides. PowerPoint offers several approaches:</p><ul><li><strong>Rearranging</strong> &ndash; In the Thumbnail Panel, click and drag a slide to a new position. For large presentations, switch to <strong>Slide Sorter view</strong> (View tab &gt; Slide Sorter), which displays all slides as thumbnails in a grid, making it easy to see the entire flow and drag slides to rearrange them.</li><li><strong>Duplicating</strong> &ndash; Right-click a slide thumbnail and select <strong>Duplicate Slide</strong> (or press <strong>Ctrl+D</strong>). Duplicating is useful when you need several slides with the same layout and formatting &mdash; create one slide, perfect it, then duplicate and change only the content. For a series of patient education slides with identical formatting, this saves significant time.</li><li><strong>Deleting</strong> &ndash; Right-click a slide and select <strong>Delete Slide</strong>, or select the slide and press the <strong>Delete</strong> key. If you accidentally delete a slide, press <strong>Ctrl+Z</strong> immediately to undo.</li><li><strong>Hiding</strong> &ndash; Right-click a slide and select <strong>Hide Slide</strong>. The slide remains in your file but is skipped during the slide show. This is useful for backup slides containing additional data that you might reference only if the audience asks questions.</li></ul><h4>Speaker Notes for Presentation Preparation</h4><p>The <strong>Notes Pane</strong> at the bottom of the Normal view lets you add detailed speaker notes to each slide. Select in the Notes Pane and type your talking points, data references, or reminders. During delivery, these notes appear only on the presenter&rsquo;s screen when using <strong>Presenter View</strong> (covered in Lesson 3-3). In a healthcare training presentation, speaker notes might include additional statistics, citation details, or instructions for facilitating a group discussion after a particular slide.</p><blockquote><strong>Healthcare Connection:</strong> You are building a hand hygiene training presentation for new clinical staff. Slide 1 uses a <em>Title Slide</em> with the presentation name. Slides 2&ndash;5 each use <em>Title and Content</em> with a step image on one side and procedure text on the other (Two Content layout). You duplicate Slide 2 as a starting point for Slides 3&ndash;5 to ensure consistent formatting, then use Slide Sorter view to verify the logical flow before adding speaker notes with WHO hand hygiene statistics for reference during delivery.</blockquote>",
+        "wordCount": 860
+      },
+      {
+        "id": "table-2",
+        "type": "table",
+        "title": "PowerPoint Views and Their Purposes",
+        "sectionId": "section-5",
+        "placement": "after-section",
+        "table": {
+          "headers": ["View", "How to Access", "Best Used For"],
+          "rows": [
+            ["Normal", "View tab > Normal (default view)", "Day-to-day slide editing; working on individual slides with the Thumbnail Panel and Notes Pane visible"],
+            ["Outline View", "View tab > Outline View", "Organizing presentation structure by text content; useful for planning the flow of a training before designing slides"],
+            ["Slide Sorter", "View tab > Slide Sorter", "Rearranging slides by dragging thumbnails; reviewing the overall sequence of a multi-slide presentation at a glance"],
+            ["Notes Page", "View tab > Notes Page", "Viewing each slide with its speaker notes in a printable format; ideal for preparing presentation handouts or rehearsal scripts"],
+            ["Reading View", "View tab > Reading View", "Previewing the slide show in a window (not full-screen); useful for reviewing the presentation without launching a full slide show"],
+            ["Slide Show", "Slide Show tab > From Beginning (or F5)", "Delivering the final presentation to an audience in full-screen mode; the view patients or trainees will see"]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      }
+    ],
+    "activities": [
+      {
+        "type": "knowledge-check",
+        "id": "kc-3-1-1",
+        "title": "PowerPoint Interface Identification",
+        "prompt": "A medical assistant needs to add detailed talking points about infection rates to a slide so she can reference them during her presentation to clinic staff, but she does NOT want the audience to see these notes on the projected screen. Where should she type this information?",
+        "options": [
+          "In a text box on the slide itself",
+          "In the Notes Pane below the slide editing area",
+          "In the Thumbnail Panel on the left side",
+          "In the title placeholder at the top of the slide"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Notes Pane is specifically designed for speaker notes that are visible only to the presenter (when using Presenter View) and do not appear on the projected slide. Text boxes and placeholders would display the content to the audience, and the Thumbnail Panel is for navigating between slides, not entering text.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-3-1-2",
+        "title": "Slide Layout Selection",
+        "prompt": "A health educator is creating a slide that needs to show a photograph of proper handwashing technique on one side and a bulleted list of the five steps on the other side. Which slide layout is BEST suited for this purpose?",
+        "options": [
+          "Title Slide",
+          "Blank",
+          "Two Content",
+          "Title Only"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The Two Content layout provides a title area at the top and two side-by-side content placeholders, making it ideal for displaying an image next to a bulleted list. The Title Slide is for presentation openings, Blank has no placeholders, and Title Only provides only a title with open space that would require manual positioning.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-3-1-3",
+        "title": "Theme and Template Usage",
+        "prompt": "A clinic administrator wants to ensure that every monthly staff training presentation uses the same colors, fonts, and logo. What is the MOST efficient approach in PowerPoint?",
+        "options": [
+          "Manually format each new presentation to match previous ones",
+          "Copy and paste slides from last month's presentation every time",
+          "Save a branded PowerPoint template (.potx) and create new presentations from it each month",
+          "Use a different theme for each presentation to keep things fresh"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Saving a branded PowerPoint template (.potx) is the most efficient approach because it preserves the clinic's colors, fonts, logo, and standard slide layouts in a reusable file. Each new presentation created from the template automatically inherits these design elements, ensuring consistency without manual reformatting. Copying slides is error-prone, manual formatting is time-consuming, and using different themes defeats the purpose of consistent branding.",
+        "placement": "end-of-lesson"
+      }
+    ]
+  },
+  "videoResources": [
+    {
+      "title": "Basic Tasks for Creating a PowerPoint Presentation",
+      "url": "https://support.microsoft.com/en-us/office/basic-tasks-for-creating-a-powerpoint-presentation-efbbc1cd-c5f1-4264-b48e-c8a7b0334e36",
+      "duration": "4:00",
+      "placement": "after-section",
+      "sectionId": "section-2"
+    },
+    {
+      "title": "Get Started with PowerPoint - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-powerpoint/",
+      "duration": "5:00",
+      "placement": "after-section",
+      "sectionId": "section-5"
+    }
+  ],
+  "metadata": {
+    "totalWordCount": 3530,
+    "estimatedReadingTime": "15 minutes",
+    "bloomsLevel": "Applying",
+    "citations": [
+      "Microsoft. (2026). Basic tasks for creating a PowerPoint presentation. Retrieved from https://support.microsoft.com/en-us/office/basic-tasks-for-creating-a-powerpoint-presentation-efbbc1cd-c5f1-4264-b48e-c8a7b0334e36",
+      "Microsoft. (2026). What is a slide layout? Retrieved from https://support.microsoft.com/en-us/office/what-is-a-slide-layout-99da5716-92ee-4b6a-a0b5-beea45150f3a",
+      "Microsoft. (2026). Apply a theme or color scheme to your slides. Retrieved from https://support.microsoft.com/en-us/office/apply-a-theme-or-color-scheme-to-your-slides-7e585330-02e8-48b3-87c3-26a7dcbb54b1",
+      "Microsoft. (2026). Insert a picture in PowerPoint. Retrieved from https://support.microsoft.com/en-us/office/insert-a-picture-in-powerpoint-5f7368d2-ee94-4b94-a6f2-a663646a07e1",
+      "Microsoft. (2026). Get started with PowerPoint. Microsoft Learn. Retrieved from https://learn.microsoft.com/en-us/training/modules/get-started-with-powerpoint/"
+    ],
+    "healthcareContext": {
+      "scenariosIncluded": [
+        "Creating a hand hygiene training presentation for new clinical staff",
+        "Building a patient education presentation for clinic waiting room display",
+        "Using branded templates for monthly staff training consistency",
+        "Creating a patient check-in workflow diagram with shapes",
+        "Adding WHO hand hygiene statistics in speaker notes for training delivery"
+      ],
+      "applicationsHighlighted": [
+        "PowerPoint Start Screen and template gallery",
+        "Ribbon tabs (Home, Insert, Design, View)",
+        "Slide layouts for healthcare presentation structure",
+        "Themes and color variants for professional branding",
+        "Image insertion and formatting for clinical visuals",
+        "Shapes for healthcare process diagrams",
+        "Slide Sorter view for presentation organization",
+        "Speaker Notes for presenter preparation"
+      ]
+    }
+  }
+}

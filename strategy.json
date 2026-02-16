@@ -1,0 +1,213 @@
+{
+  "id": "strategy-uma-ci2000",
+  "projectId": "uma-ci2000",
+  "createdAt": "2026-02-16T00:00:00.000Z",
+  "version": "1.0",
+
+  "courseTitle": "CI2000 - Computer Fundamentals",
+  "courseSubtitle": "Desktop Computing & Microsoft Office for Healthcare Professionals",
+  "client": "Ultimate Medical Academy",
+  "description": "A 5-week, 3-credit course providing students with foundational computer skills essential for allied healthcare careers. Covers Windows OS, web browsers, Microsoft Office suite (Word, PowerPoint, Excel), professional email communication, and healthcare information technology. This is a redesign of the existing CI2000 course that also unifies CI1154 and CI1175 under one curriculum.",
+
+  "sourceType": "generate-from-scratch",
+  "contentStrategy": "generate-from-scratch",
+  "imageGenerationProvider": "gemini-api",
+
+  "courseContext": {
+    "credits": 3.0,
+    "clockHours": 45,
+    "clockHoursBreakdown": "45 Lecture / 0 Lab",
+    "outOfClassHours": 90,
+    "durationWeeks": 5,
+    "deliveryMode": "Online",
+    "prerequisites": "None",
+    "accreditation": "ABHES",
+    "lms": "Blackboard (D2L Brightspace migration source)",
+    "textbook": "Beskeen, D., et al. (2017). Illustrated Microsoft Office 365 & Office 2019. Cengage.",
+    "existingNarrative": "Blood Drive scenario following character 'Rose' at Davis Medical Center",
+    "unification": {
+      "note": "CI2000, CI1154, and CI1175 are being unified into a single curriculum. This blueprint serves all three course numbers.",
+      "courseNumbers": ["CI2000", "CI1154", "CI1175"],
+      "rationale": "All three courses teach the same foundational computer skills to healthcare students. Unification ensures consistent quality and reduces maintenance burden."
+    }
+  },
+
+  "targetAudience": {
+    "primary": [
+      "Allied healthcare program students (Medical Assistants, Health Information Management, Pharmacy Technicians, Healthcare Management)",
+      "Students with little to no prior computer experience",
+      "Adult learners returning to education who need computer skills for healthcare careers"
+    ],
+    "secondary": [
+      "Students in programs where CI2000 is their ONLY computer course (HCM, PhT, HIM programs)",
+      "Students who will pair CI2000 with CI1000 in dual-course programs"
+    ],
+    "prerequisites": "None",
+    "experienceLevel": "Beginner",
+    "demographicNotes": "Many students are first-generation college students, working adults, or career changers entering healthcare. Computer literacy varies widely from near-zero to moderate."
+  },
+
+  "syllabusCourseObjectives": {
+    "note": "These are the ABHES-locked course objectives from the official CI2000 syllabus. All content MUST map to one or more of these.",
+    "objectives": [
+      {
+        "id": "CO-1",
+        "text": "Explore key computer software terms and concepts.",
+        "bloomsLevel": "Understanding",
+        "weeksCovered": [1]
+      },
+      {
+        "id": "CO-2",
+        "text": "Investigate Microsoft Windows features.",
+        "bloomsLevel": "Analyzing",
+        "weeksCovered": [1, 2]
+      },
+      {
+        "id": "CO-3",
+        "text": "Illustrate knowledge of web browsers.",
+        "bloomsLevel": "Applying",
+        "weeksCovered": [1]
+      },
+      {
+        "id": "CO-4",
+        "text": "Create documents using MS Word.",
+        "bloomsLevel": "Creating",
+        "weeksCovered": [2]
+      },
+      {
+        "id": "CO-5",
+        "text": "Create presentations using MS PowerPoint.",
+        "bloomsLevel": "Creating",
+        "weeksCovered": [3]
+      },
+      {
+        "id": "CO-6",
+        "text": "Develop spreadsheet using MS Excel.",
+        "bloomsLevel": "Creating",
+        "weeksCovered": [4, 5]
+      },
+      {
+        "id": "CO-7",
+        "text": "Describe how healthcare information technology works within the context of the health care provider community.",
+        "bloomsLevel": "Understanding",
+        "weeksCovered": [1, 4, 5]
+      }
+    ]
+  },
+
+  "learningObjectives": {
+    "terminal": "Upon completion of this course, students will demonstrate proficiency in foundational computing concepts, the Windows operating system, web browsers, and the Microsoft Office suite (Word, PowerPoint, Excel), with the ability to apply these skills within healthcare professional contexts.",
+    "enabling": [
+      "Identify and describe key computer software categories and their healthcare applications (CO-1)",
+      "Navigate and manage files within the Microsoft Windows operating system (CO-2)",
+      "Conduct effective internet research using web browsers and evaluate source reliability (CO-3)",
+      "Create, format, and edit professional documents using Microsoft Word (CO-4)",
+      "Design and deliver effective presentations using Microsoft PowerPoint (CO-5)",
+      "Build, format, and analyze spreadsheets using Microsoft Excel (CO-6)",
+      "Explain the role of information technology, databases, and integrated Office tools in healthcare settings (CO-7)"
+    ]
+  },
+
+  "instructionalApproach": {
+    "methodology": "Scenario-based learning with healthcare workplace context",
+    "narrativeFramework": "Students engage with realistic healthcare workplace scenarios that contextualize each Microsoft Office skill within actual job tasks (e.g., creating patient intake forms in Word, building appointment schedules in Excel, presenting health education in PowerPoint).",
+    "engagement": [
+      "Interactive scenario-based activities (3 per week, 90 pts/week)",
+      "Discussion forums with peer interaction (60 pts/week)",
+      "Hands-on application assignments with healthcare context (50 pts/week)",
+      "Video demonstrations of software procedures",
+      "Knowledge checks embedded in content"
+    ],
+    "assessmentStrategy": {
+      "formative": "Interactive activities embedded in each unit (3 per week) providing immediate feedback on software skills application",
+      "summative": "Weekly assignments requiring students to produce healthcare documents, presentations, or spreadsheets demonstrating mastery",
+      "practiceOpportunities": "SAM Training modules for each Office application module, plus ungraded practice exercises",
+      "gradingStructure": {
+        "discussions": { "weeklyPoints": 60, "totalPoints": 300, "percentage": 30 },
+        "assignments": { "weeklyPoints": 50, "totalPoints": 250, "percentage": 25 },
+        "assessments": { "weeklyPoints": 90, "totalPoints": 450, "percentage": 45 },
+        "total": 1000
+      },
+      "gradingScale": {
+        "A": "89.5-100.0 (Outstanding)",
+        "B": "79.5-89.49 (Above Average)",
+        "C": "69.5-79.49 (Average)",
+        "D": "59.5-69.49 (Below Average)",
+        "F": "Below 59.5 (Failure)"
+      }
+    }
+  },
+
+  "contentStructure": {
+    "estimatedDuration": "45 clock hours + 90 out-of-class hours",
+    "modules": 5,
+    "lessonsPerModule": 3,
+    "totalLessons": 15,
+    "activitiesPerModule": 3,
+    "totalActivities": 15,
+    "discussionsPerModule": 1,
+    "assignmentsPerModule": 1
+  },
+
+  "sourceIngestion": {
+    "primarySource": "../Sources/CI2000/D2LCCExport_953396_CI2000_TEMPLATE_251020_202612256.imscc",
+    "extractedContent": "../Sources/CI2000/extracted_imscc/",
+    "syllabus": "../Sources/CI2000/extracted_imscc/content/i11159197-f986-4d33-8fe0-4b6e70ccc2d5/SYLLABUS.html",
+    "topicalOutline": "../Sources/CI2000/extracted_imscc/content/i1a9382ff-809b-4-bab2-4abcd8188e54/Topical Outline1.html",
+    "supplementarySources": [
+      "../Sources/Other info/CI2000_vs_CI1154_vs_CI1175_Unification_Analysis.md",
+      "../Sources/Other info/CI_1000_Level_Course_Unification_Analysis.md",
+      "../Sources/Analysis from Outsiders/Employer_Assessment_Gap_Analysis.md",
+      "../Sources/Overall Analysis/CI1000_CI2000_Topic_Alignment_and_Gap_Analysis.docx",
+      "../Sources/studentfeedback/Student_Feedback_Analysis.docx"
+    ],
+    "relatedCourses": {
+      "CI1154": "../Sources/CI1154/D2LCCExport_953397_CI1154_TEMPLATE_251020_202612207.imscc",
+      "CI1175": "../Sources/CI1175/D2LCCExport_953398_CI1175_TEMPLATE_251020_202612248.imscc",
+      "CI1000": "../Sources/CI1000/D2LCCExport_713932_CI1000_TEMPLATE_250512_202612208.imscc"
+    }
+  },
+
+  "designNotes": {
+    "theme": {
+      "primary": "#0D3453",
+      "accent": "#1E6DB8",
+      "typography": "Inter, system-ui, sans-serif",
+      "mood": "Professional, accessible, healthcare-oriented"
+    },
+    "branding": "Ultimate Medical Academy branding — navy/blue color palette, clean modern design",
+    "accessibility": "WCAG 2.1 AA compliance required. All content must support screen readers, keyboard navigation, and reduced motion preferences.",
+    "sensitivityNotes": [
+      "Healthcare scenarios must be realistic but not graphic or distressing",
+      "Use diverse representation in all visual content",
+      "Avoid assumptions about prior technology experience — many students are true beginners"
+    ]
+  },
+
+  "identifiedGaps": {
+    "note": "These are topics identified by employer gap analysis and student feedback that are NOT currently covered by formal course objectives. They are documented here for syllabus committee consideration.",
+    "gaps": [
+      {
+        "topic": "Keyboarding/Typing Proficiency",
+        "priority": "CRITICAL",
+        "employerRequirement": "35+ WPM minimum for healthcare data entry roles (Alorica, Carenet)",
+        "currentStatus": "No CO in CI2000 syllabus. CI1000 has CO-6 for typing.",
+        "recommendation": "Propose new CO: 'Demonstrate keyboarding proficiency at a minimum of 35 WPM with 85% accuracy.' Typing assessments already built (5-week SCORM packages)."
+      },
+      {
+        "topic": "Microsoft Outlook / Professional Email",
+        "priority": "HIGH",
+        "employerRequirement": "Professional email communication essential for all healthcare roles",
+        "currentStatus": "Taught in Week 1 (sub-objectives 7.1, 7.2) but no dedicated CO.",
+        "recommendation": "Propose new CO: 'Demonstrate use of Microsoft Outlook for professional communication and scheduling.' Currently teachable under CO-7 umbrella."
+      }
+    ]
+  },
+
+  "metadata": {
+    "phase": "0-strategy",
+    "status": "complete",
+    "generatedBy": "Claude Code analysis of existing IMSCC, syllabus, employer gap analysis, student feedback, and unification analysis",
+    "lastUpdated": "2026-02-16"
+  }
+}

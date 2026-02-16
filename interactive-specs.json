@@ -1,0 +1,641 @@
+{
+  "projectPath": "clients/z-custom/UMA/CI2000",
+  "generatedAt": "2026-02-16T00:00:00.000Z",
+  "totalSpecs": 15,
+  "sourceFile": "phase2-media-plan.json",
+  "specs": [
+    {
+      "specId": "lesson-1-1-tabs-0",
+      "componentType": "tabs",
+      "lessonId": "lesson-1-1",
+      "title": "Software Categories in Healthcare",
+      "description": "Four software categories (System, Productivity, Communication, Security) presented as tabbed content with healthcare-specific examples for each category.",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "1 hour",
+      "placement": {
+        "position": "after-section",
+        "anchorSectionId": "section-3"
+      },
+      "content": {
+        "tabs": [
+          {
+            "label": "System Software",
+            "content": "<p><strong>Operating systems</strong> (Windows, macOS), device drivers, and utility programs. These manage the computer's hardware and provide a platform for other software to run.</p><p><strong>In healthcare:</strong> Windows manages clinic workstations, network printers, and security updates. IT departments deploy system updates centrally to keep all clinic computers secure and compliant.</p>"
+          },
+          {
+            "label": "Productivity Software",
+            "content": "<p><strong>Word processors, spreadsheets, presentation tools, and databases.</strong> These help you create, edit, and manage documents and data.</p><p><strong>In healthcare:</strong> Microsoft Word for patient letters and policy manuals, Excel for inventory tracking and patient data analysis, PowerPoint for staff training presentations and patient education materials.</p>"
+          },
+          {
+            "label": "Communication Software",
+            "content": "<p><strong>Email clients, video conferencing, and messaging platforms.</strong> These connect people and enable collaboration across locations.</p><p><strong>In healthcare:</strong> Outlook for professional email and scheduling, Teams for telehealth appointments and staff meetings, secure messaging platforms for HIPAA-compliant communication about patient care.</p>"
+          },
+          {
+            "label": "Security Software",
+            "content": "<p><strong>Antivirus, firewalls, encryption tools, and VPN clients.</strong> These protect data and systems from unauthorized access and cyber threats.</p><p><strong>In healthcare:</strong> Endpoint protection on clinic computers, encrypted email for transmitting patient data, VPN for remote access to the EHR system, and multi-factor authentication for login security.</p>"
+          }
+        ]
+      },
+      "behavior": {
+        "defaultState": "first-tab-active",
+        "allowMultiple": false,
+        "animation": "fade"
+      },
+      "styling": {
+        "variant": "professional-modern",
+        "colorScheme": "uma-healthcare",
+        "activeTabColor": "#1d6ba6",
+        "activeTabBorder": "3px solid #00b4d8"
+      },
+      "accessibility": {
+        "keyboardNav": true,
+        "ariaLabels": true,
+        "screenReaderText": "Software categories in healthcare. Use arrow keys to navigate between tabs.",
+        "role": "tablist"
+      }
+    },
+    {
+      "specId": "lesson-1-2-flashcards-0",
+      "componentType": "flashcards",
+      "lessonId": "lesson-1-2",
+      "title": "Windows File Management Keyboard Shortcuts",
+      "description": "10 essential Windows keyboard shortcuts for file operations, presented as flip cards for spaced practice.",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "45 minutes",
+      "placement": {
+        "position": "after-section",
+        "anchorSectionId": "section-3"
+      },
+      "content": {
+        "cards": [
+          { "front": "Open File Explorer", "back": "<strong>Windows + E</strong><br>The fastest way to access your files and folders from anywhere in Windows." },
+          { "front": "Copy a file", "back": "<strong>Ctrl + C</strong><br>Copies the selected file to the clipboard. The original stays in place." },
+          { "front": "Cut (move) a file", "back": "<strong>Ctrl + X</strong><br>Cuts the selected file for moving. The original is removed after paste." },
+          { "front": "Paste a file", "back": "<strong>Ctrl + V</strong><br>Places the copied or cut file in the current folder location." },
+          { "front": "Undo last action", "back": "<strong>Ctrl + Z</strong><br>Reverses the last file operation — rename, move, or delete." },
+          { "front": "Select all files", "back": "<strong>Ctrl + A</strong><br>Selects every file and folder in the current view." },
+          { "front": "Rename a file", "back": "<strong>F2</strong><br>Activates rename mode for the selected file or folder." },
+          { "front": "Delete a file", "back": "<strong>Delete key</strong><br>Moves the selected file to the Recycle Bin (not permanent)." },
+          { "front": "Search in current folder", "back": "<strong>Ctrl + F</strong><br>Places the cursor in the search box to find files by name." },
+          { "front": "Create a new folder", "back": "<strong>Ctrl + Shift + N</strong><br>Creates a new folder in the current location instantly." }
+        ]
+      },
+      "behavior": {
+        "defaultState": "front-visible",
+        "flipOnClick": true,
+        "animation": "flip-horizontal",
+        "shuffleOption": true
+      },
+      "styling": {
+        "variant": "professional-modern",
+        "colorScheme": "uma-healthcare",
+        "cardBackground": "#f7fafc",
+        "frontColor": "#1d6ba6",
+        "backColor": "#00b4d8"
+      },
+      "accessibility": {
+        "keyboardNav": true,
+        "ariaLabels": true,
+        "screenReaderText": "Flashcard deck: Windows keyboard shortcuts. Press Enter or Space to flip the card. Use arrow keys to navigate between cards.",
+        "role": "region"
+      }
+    },
+    {
+      "specId": "lesson-1-3-scenario-0",
+      "componentType": "scenario",
+      "lessonId": "lesson-1-3",
+      "title": "Email Etiquette: The Right Response",
+      "description": "Branching scenario where students draft a professional response to a patient complaint, practicing healthcare email etiquette and HIPAA awareness.",
+      "priority": "high",
+      "complexity": "medium",
+      "estimatedImplementationTime": "1.5 hours",
+      "placement": {
+        "position": "after-section",
+        "anchorSectionId": "section-5"
+      },
+      "content": {
+        "scenarioTitle": "Email Etiquette: The Right Response",
+        "scenarioContext": "You are a medical office assistant at Davis Medical Center. Your supervisor, Dr. Chen, forwards you an email from an upset patient who is complaining about a long wait time during their last visit. Dr. Chen asks you to draft a professional response.",
+        "branches": [
+          {
+            "id": "choice-1",
+            "choiceText": "Reply immediately with: 'Sorry about that. We were really busy that day. It won't happen again.'",
+            "feedback": "This response is too casual for professional healthcare communication. It lacks a proper greeting, uses informal language ('Sorry about that'), makes a promise you can't guarantee, and doesn't address the patient's specific concern or offer a solution.",
+            "isCorrect": false,
+            "feedbackType": "incorrect"
+          },
+          {
+            "id": "choice-2",
+            "choiceText": "Draft a response that acknowledges the patient's frustration, apologizes for the inconvenience, explains that the clinic is reviewing scheduling processes, and offers to schedule their next appointment at a less busy time.",
+            "feedback": "Excellent choice. This response demonstrates professional email etiquette: it acknowledges the concern with empathy, takes responsibility without making excuses, provides a constructive action being taken, and offers a specific solution. Always have your supervisor review the draft before sending.",
+            "isCorrect": true,
+            "feedbackType": "correct"
+          },
+          {
+            "id": "choice-3",
+            "choiceText": "Reply All to everyone in the office with the patient's complaint so the whole team can discuss it.",
+            "feedback": "This would be a serious professional and HIPAA violation. Patient complaints contain protected health information (the patient's name and visit details). Using 'Reply All' shares this with people who may not need to see it. Always respond only to the necessary parties.",
+            "isCorrect": false,
+            "feedbackType": "critical-error"
+          }
+        ]
+      },
+      "behavior": {
+        "defaultState": "scenario-presented",
+        "allowRetry": true,
+        "showFeedbackImmediately": true,
+        "animation": "slide-in"
+      },
+      "styling": {
+        "variant": "professional-modern",
+        "colorScheme": "uma-healthcare",
+        "scenarioBackground": "#f7fafc",
+        "correctColor": "#38a169",
+        "incorrectColor": "#e53e3e"
+      },
+      "accessibility": {
+        "keyboardNav": true,
+        "ariaLabels": true,
+        "screenReaderText": "Scenario activity: Email Etiquette. Read the scenario and select the best response from three options.",
+        "role": "region"
+      }
+    },
+    {
+      "specId": "lesson-2-1-accordion-0",
+      "componentType": "accordion",
+      "lessonId": "lesson-2-1",
+      "title": "The Microsoft Word Ribbon: Tab by Tab",
+      "description": "Five expandable panels exploring the most important Word Ribbon tabs with healthcare-specific use cases for each.",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "1 hour",
+      "placement": {
+        "position": "after-section",
+        "anchorSectionId": "section-1"
+      },
+      "content": {
+        "items": [
+          {
+            "id": "home-tab",
+            "title": "Home Tab",
+            "icon": "home",
+            "content": "<p>The most-used tab. Contains <strong>Clipboard</strong> (cut, copy, paste), <strong>Font</strong> (typeface, size, bold, italic, underline, color), <strong>Paragraph</strong> (alignment, bullets, numbering, spacing, borders), and <strong>Styles</strong> (heading styles, normal text).</p><p><strong>Healthcare use:</strong> Formatting patient letters, applying heading styles to clinic policy documents, using bullets for medication instructions.</p>"
+          },
+          {
+            "id": "insert-tab",
+            "title": "Insert Tab",
+            "icon": "plus-circle",
+            "content": "<p>For adding elements to your document: <strong>Tables</strong>, <strong>Pictures</strong>, <strong>Shapes</strong>, <strong>Icons</strong>, <strong>Header/Footer</strong>, <strong>Page Number</strong>, <strong>Text Box</strong>, and <strong>Symbols</strong>.</p><p><strong>Healthcare use:</strong> Inserting a clinic logo into a letterhead, adding a table for medication lists, inserting page numbers in a multi-page report.</p>"
+          },
+          {
+            "id": "layout-tab",
+            "title": "Layout Tab",
+            "icon": "layout",
+            "content": "<p>Controls the overall page structure: <strong>Margins</strong> (Normal, Narrow, Wide, Custom), <strong>Orientation</strong> (Portrait or Landscape), <strong>Size</strong> (Letter, Legal, A4), <strong>Columns</strong>, <strong>Breaks</strong>, <strong>Spacing</strong>, and <strong>Indent</strong>.</p><p><strong>Healthcare use:</strong> Switching to landscape for a wide scheduling table, setting narrow margins to fit more content on a patient handout.</p>"
+          },
+          {
+            "id": "review-tab",
+            "title": "Review Tab",
+            "icon": "check-circle",
+            "content": "<p>For editing and collaboration: <strong>Spelling &amp; Grammar</strong>, <strong>Thesaurus</strong>, <strong>Word Count</strong>, <strong>Track Changes</strong>, <strong>Comments</strong>, and <strong>Compare</strong> documents.</p><p><strong>Healthcare use:</strong> Track Changes when multiple providers review a policy document, Spelling &amp; Grammar to ensure professional quality in patient-facing materials.</p>"
+          },
+          {
+            "id": "view-tab",
+            "title": "View Tab",
+            "icon": "eye",
+            "content": "<p>Changes how you see your document: <strong>Read Mode</strong>, <strong>Print Layout</strong> (default), <strong>Web Layout</strong>, <strong>Outline</strong>, <strong>Draft</strong>. Also includes <strong>Ruler</strong>, <strong>Navigation Pane</strong>, <strong>Zoom</strong>, and <strong>Window</strong> controls.</p><p><strong>Healthcare use:</strong> Navigation Pane to jump between sections of a long procedures manual, Read Mode for reviewing completed documents before distribution.</p>"
+          }
+        ]
+      },
+      "behavior": {
+        "defaultState": "all-collapsed",
+        "allowMultiple": false,
+        "animation": "slide-down"
+      },
+      "styling": {
+        "variant": "professional-modern",
+        "colorScheme": "uma-healthcare",
+        "headerBackground": "#f7fafc",
+        "headerActiveBackground": "#ebf8ff",
+        "headerColor": "#1d6ba6"
+      },
+      "accessibility": {
+        "keyboardNav": true,
+        "ariaLabels": true,
+        "screenReaderText": "Accordion: Microsoft Word Ribbon tabs. Use Enter or Space to expand a section. Use arrow keys to navigate between headers.",
+        "role": "region"
+      }
+    },
+    {
+      "specId": "lesson-2-2-flashcards-0",
+      "componentType": "flashcards",
+      "lessonId": "lesson-2-2",
+      "title": "Word Formatting Keyboard Shortcuts",
+      "description": "12 essential Word formatting shortcuts for daily document work, presented as flip cards.",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "45 minutes",
+      "placement": {
+        "position": "after-section",
+        "anchorSectionId": "section-1"
+      },
+      "content": {
+        "cards": [
+          { "front": "Bold text", "back": "<strong>Ctrl + B</strong><br>Apply or remove bold formatting from selected text." },
+          { "front": "Italic text", "back": "<strong>Ctrl + I</strong><br>Apply or remove italic formatting from selected text." },
+          { "front": "Underline text", "back": "<strong>Ctrl + U</strong><br>Apply or remove underline from selected text." },
+          { "front": "Align text left", "back": "<strong>Ctrl + L</strong><br>Left-align the current paragraph." },
+          { "front": "Center text", "back": "<strong>Ctrl + E</strong><br>Center-align the current paragraph." },
+          { "front": "Align text right", "back": "<strong>Ctrl + R</strong><br>Right-align the current paragraph." },
+          { "front": "Increase font size", "back": "<strong>Ctrl + Shift + &gt;</strong><br>Increase the font size of selected text by one step." },
+          { "front": "Decrease font size", "back": "<strong>Ctrl + Shift + &lt;</strong><br>Decrease the font size of selected text by one step." },
+          { "front": "Single line spacing", "back": "<strong>Ctrl + 1</strong><br>Apply single line spacing to the current paragraph." },
+          { "front": "Double line spacing", "back": "<strong>Ctrl + 2</strong><br>Apply double line spacing to the current paragraph." },
+          { "front": "Find text", "back": "<strong>Ctrl + F</strong><br>Open the Find pane to search for text in your document." },
+          { "front": "Find and Replace", "back": "<strong>Ctrl + H</strong><br>Open Find and Replace to change text throughout the document." }
+        ]
+      },
+      "behavior": {
+        "defaultState": "front-visible",
+        "flipOnClick": true,
+        "animation": "flip-horizontal",
+        "shuffleOption": true
+      },
+      "styling": {
+        "variant": "professional-modern",
+        "colorScheme": "uma-healthcare"
+      },
+      "accessibility": {
+        "keyboardNav": true,
+        "ariaLabels": true,
+        "screenReaderText": "Flashcard deck: Word formatting shortcuts. Press Enter or Space to flip. Arrow keys to navigate.",
+        "role": "region"
+      }
+    },
+    {
+      "specId": "lesson-2-3-accordion-0",
+      "componentType": "accordion",
+      "lessonId": "lesson-2-3",
+      "title": "Styles, Themes & Templates: What's the Difference?",
+      "description": "Four expandable panels clarifying the distinction between styles, themes, templates, and how they work together.",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "1 hour",
+      "placement": {
+        "position": "after-section",
+        "anchorSectionId": "section-1"
+      },
+      "content": {
+        "items": [
+          {
+            "id": "styles",
+            "title": "Styles: Consistent Formatting Within a Document",
+            "icon": "type",
+            "content": "<p>A <strong>Style</strong> is a saved set of formatting rules (font, size, color, spacing) applied with one selection. Heading 1, Heading 2, Normal, and Title are built-in styles.</p><p>Using styles ensures consistency &mdash; every Heading 1 in your clinic policy manual will look identical. Styles also power automatic <strong>Table of Contents</strong> generation and enable navigation via the <strong>Navigation Pane</strong>.</p><p><strong>Healthcare tip:</strong> Always use Heading styles instead of manually formatting headings with bold and large font.</p>"
+          },
+          {
+            "id": "themes",
+            "title": "Themes: Coordinated Colors, Fonts & Effects",
+            "icon": "palette",
+            "content": "<p>A <strong>Theme</strong> is a coordinated set of colors, fonts, and effects that apply across an entire document. Changing the theme instantly updates all styled elements to match the new palette.</p><p><strong>Healthcare use:</strong> Your clinic may have a standard theme with the organization's brand colors and approved fonts, ensuring all documents look professionally consistent.</p>"
+          },
+          {
+            "id": "templates",
+            "title": "Templates: Pre-Built Document Starting Points",
+            "icon": "file-text",
+            "content": "<p>A <strong>Template</strong> (.dotx file) is a pre-designed document with layout, styles, placeholder text, and formatting. When you create a new document from a template, you get a copy &mdash; the original stays unchanged.</p><p><strong>Healthcare use:</strong> A patient intake form template ensures every new form has the correct fields, logo placement, and formatting. Staff fill in specifics without worrying about layout.</p>"
+          },
+          {
+            "id": "together",
+            "title": "How They Work Together",
+            "icon": "layers",
+            "content": "<p>Templates contain styles and themes. When you open a template, its built-in styles and theme are ready to use. You can change the theme without losing your style structure, and modify individual styles without changing the theme.</p><p>Think of it as layers: the <strong>template</strong> is the blueprint, the <strong>theme</strong> is the color/font palette, and <strong>styles</strong> are the formatting rules for each element.</p>"
+          }
+        ]
+      },
+      "behavior": {
+        "defaultState": "all-collapsed",
+        "allowMultiple": false,
+        "animation": "slide-down"
+      },
+      "styling": {
+        "variant": "professional-modern",
+        "colorScheme": "uma-healthcare"
+      },
+      "accessibility": {
+        "keyboardNav": true,
+        "ariaLabels": true,
+        "screenReaderText": "Accordion: Styles, Themes, and Templates comparison. Expand each section to learn the differences.",
+        "role": "region"
+      }
+    },
+    {
+      "specId": "lesson-3-1-tabs-0",
+      "componentType": "tabs",
+      "lessonId": "lesson-3-1",
+      "title": "PowerPoint Views: When to Use Each",
+      "description": "Five PowerPoint views (Normal, Outline, Slide Sorter, Reading, Slide Show) presented as tabs with purpose and healthcare use case.",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "1 hour",
+      "placement": {
+        "position": "after-section",
+        "anchorSectionId": "section-1"
+      },
+      "content": {
+        "tabs": [
+          {
+            "label": "Normal View",
+            "content": "<p>The default editing view. Shows the <strong>slide panel</strong> on the left, the <strong>main editing area</strong> in the center, and the <strong>Notes pane</strong> at the bottom. This is where you spend most of your time building slides.</p><p><strong>Healthcare use:</strong> Creating and editing individual slides for a patient education presentation.</p>"
+          },
+          {
+            "label": "Outline View",
+            "content": "<p>Displays only the <strong>text content</strong> of each slide in an outline format. Ideal for focusing on structure and flow without visual distractions. You can type directly in the outline to add or rearrange content.</p><p><strong>Healthcare use:</strong> Planning the content flow of a staff training presentation before adding visuals.</p>"
+          },
+          {
+            "label": "Slide Sorter",
+            "content": "<p>Shows all slides as <strong>thumbnails in a grid</strong>. Perfect for reordering slides by dragging and dropping, deleting unnecessary slides, and reviewing overall visual flow.</p><p><strong>Healthcare use:</strong> Reviewing a 30-slide orientation presentation to ensure topics are in logical order.</p>"
+          },
+          {
+            "label": "Reading View",
+            "content": "<p>Plays the presentation <strong>in a window</strong> (not full screen) so you can review it while still accessing the taskbar and other applications.</p><p><strong>Healthcare use:</strong> Previewing your presentation at your desk before presenting it in a conference room.</p>"
+          },
+          {
+            "label": "Slide Show",
+            "content": "<p>The <strong>full-screen presentation mode</strong> your audience sees. Slides fill the entire screen, animations play, and you navigate with mouse clicks or arrow keys. Press <strong>Escape</strong> to exit.</p><p><strong>Healthcare use:</strong> Delivering your presentation to colleagues in a training room or conference.</p>"
+          }
+        ]
+      },
+      "behavior": {
+        "defaultState": "first-tab-active",
+        "allowMultiple": false,
+        "animation": "fade"
+      },
+      "styling": {
+        "variant": "professional-modern",
+        "colorScheme": "uma-healthcare"
+      },
+      "accessibility": {
+        "keyboardNav": true,
+        "ariaLabels": true,
+        "screenReaderText": "Tabs: PowerPoint views. Use arrow keys to navigate between views.",
+        "role": "tablist"
+      }
+    },
+    {
+      "specId": "lesson-3-2-accordion-0",
+      "componentType": "accordion",
+      "lessonId": "lesson-3-2",
+      "title": "SmartArt Categories: Choose the Right Diagram",
+      "description": "Six SmartArt categories (List, Process, Cycle, Hierarchy, Relationship, Matrix) with healthcare examples for each.",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "1 hour",
+      "placement": {
+        "position": "after-section",
+        "anchorSectionId": "section-2"
+      },
+      "content": {
+        "items": [
+          {
+            "id": "list", "title": "List — Non-sequential items", "icon": "list",
+            "content": "<p>Shows items that do not follow a specific order. Use for bullet-point alternatives, feature lists, or grouped information.</p><p><strong>Healthcare example:</strong> A slide listing the 5 core services offered by a clinic (Primary Care, Pediatrics, Cardiology, Orthopedics, Dermatology).</p>"
+          },
+          {
+            "id": "process", "title": "Process — Sequential steps", "icon": "arrow-right",
+            "content": "<p>Displays steps in a workflow using connected shapes with directional arrows.</p><p><strong>Healthcare example:</strong> Patient intake workflow &mdash; Check-In &rarr; Insurance Verification &rarr; Vitals &rarr; Provider Visit &rarr; Checkout.</p>"
+          },
+          {
+            "id": "cycle", "title": "Cycle — Repeating process", "icon": "refresh",
+            "content": "<p>Shows a circular or recurring process where the last step connects back to the first.</p><p><strong>Healthcare example:</strong> The continuous quality improvement cycle &mdash; Plan &rarr; Do &rarr; Study &rarr; Act &rarr; (repeat).</p>"
+          },
+          {
+            "id": "hierarchy", "title": "Hierarchy — Organizational structure", "icon": "git-branch",
+            "content": "<p>Displays parent-child relationships such as org charts or classification systems.</p><p><strong>Healthcare example:</strong> Clinic organizational chart &mdash; Medical Director &rarr; Department Heads &rarr; Physicians &rarr; Nurses &rarr; Support Staff.</p>"
+          },
+          {
+            "id": "relationship", "title": "Relationship — Connections between items", "icon": "link",
+            "content": "<p>Illustrates how items relate, overlap, or complement each other. Includes Venn diagrams.</p><p><strong>Healthcare example:</strong> Overlapping responsibilities between clinical staff, administrative staff, and IT in managing patient data.</p>"
+          },
+          {
+            "id": "matrix", "title": "Matrix — Parts in relation to a whole", "icon": "grid",
+            "content": "<p>Displays items in quadrants to show their relationship to two axes.</p><p><strong>Healthcare example:</strong> A risk assessment matrix with severity on one axis and likelihood on the other.</p>"
+          }
+        ]
+      },
+      "behavior": {
+        "defaultState": "all-collapsed",
+        "allowMultiple": false,
+        "animation": "slide-down"
+      },
+      "styling": { "variant": "professional-modern", "colorScheme": "uma-healthcare" },
+      "accessibility": { "keyboardNav": true, "ariaLabels": true, "screenReaderText": "Accordion: SmartArt categories. Expand each to see healthcare examples.", "role": "region" }
+    },
+    {
+      "specId": "lesson-3-3-scenario-0",
+      "componentType": "scenario",
+      "lessonId": "lesson-3-3",
+      "title": "Designing a Patient Safety Presentation",
+      "description": "Branching scenario where students make slide design decisions for a healthcare staff presentation, applying CARP design principles.",
+      "priority": "high",
+      "complexity": "medium",
+      "estimatedImplementationTime": "1.5 hours",
+      "placement": {
+        "position": "after-section",
+        "anchorSectionId": "section-1"
+      },
+      "content": {
+        "scenarioTitle": "Designing a Patient Safety Presentation",
+        "scenarioContext": "Your clinic manager asks you to create a 10-minute PowerPoint presentation on hand hygiene for a monthly staff meeting. You have hand hygiene compliance data for the past 12 months, CDC guidelines, and photos of proper technique. How do you approach the first slide?",
+        "branches": [
+          { "id": "choice-1", "choiceText": "Copy all 12 months of data into a single table on the title slide with a small heading at the top.", "feedback": "This violates the '6x6 rule' and overwhelms the audience immediately. A title slide should engage, not data-dump. Too much data on one slide causes cognitive overload.", "isCorrect": false, "feedbackType": "incorrect" },
+          { "id": "choice-2", "choiceText": "Create a clean title slide with the presentation title, a compelling subtitle (e.g., 'How 20 seconds can save a life'), your name, and a professional image. Save the data for a dedicated chart slide.", "feedback": "Excellent design choice. A clean title slide follows the CARP principle of contrast — the title draws attention, the subtitle creates curiosity, and the image sets the visual tone. Data belongs on its own slide as a chart, not a table.", "isCorrect": true, "feedbackType": "correct" },
+          { "id": "choice-3", "choiceText": "Use a bright red background with flashing animated text that says 'WASH YOUR HANDS!' to grab attention.", "feedback": "While attention-grabbing, this is unprofessional and can trigger photosensitive reactions. Flashing text violates WCAG accessibility guidelines. Professional healthcare presentations use clean design, strong content, and appropriate images.", "isCorrect": false, "feedbackType": "critical-error" }
+        ]
+      },
+      "behavior": { "defaultState": "scenario-presented", "allowRetry": true, "showFeedbackImmediately": true, "animation": "slide-in" },
+      "styling": { "variant": "professional-modern", "colorScheme": "uma-healthcare" },
+      "accessibility": { "keyboardNav": true, "ariaLabels": true, "screenReaderText": "Scenario: Designing a Patient Safety Presentation. Select the best design approach.", "role": "region" }
+    },
+    {
+      "specId": "lesson-4-1-accordion-0",
+      "componentType": "accordion",
+      "lessonId": "lesson-4-1",
+      "title": "Excel Number Formats in Healthcare",
+      "description": "Six number format types (Number, Currency, Percentage, Date, Text, Custom) with healthcare-specific examples showing when to use each.",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "1 hour",
+      "placement": {
+        "position": "after-section",
+        "anchorSectionId": "section-3"
+      },
+      "content": {
+        "items": [
+          { "id": "number", "title": "Number Format", "icon": "hash", "content": "<p>Displays values with configurable decimal places and optional thousands separator.</p><p><strong>Healthcare use:</strong> Patient vital signs &mdash; weight as 185.5 lbs, temperature as 98.6&deg;F, or lab values as 7.35 pH.</p>" },
+          { "id": "currency", "title": "Currency Format", "icon": "dollar-sign", "content": "<p>Adds a dollar sign and two decimal places. Negative values can appear in red.</p><p><strong>Healthcare use:</strong> Billing amounts ($125.00), copay tracking ($35.00), supply costs ($1,247.50). Always use Currency format &mdash; never type the $ sign manually.</p>" },
+          { "id": "percentage", "title": "Percentage Format", "icon": "percent", "content": "<p>Multiplies the cell value by 100 and adds a % symbol. A cell containing 0.85 displays as 85%.</p><p><strong>Healthcare use:</strong> Hand hygiene compliance rates (92%), vaccination coverage (78%), no-show rates (12%).</p>" },
+          { "id": "date", "title": "Date Format", "icon": "calendar", "content": "<p>Displays serial numbers as recognizable dates. Multiple formats: 2/15/2026, February 15, 2026, etc.</p><p><strong>Healthcare use:</strong> Appointment dates, lab result dates, insurance expiration dates. Consistent formatting is essential for sorting.</p>" },
+          { "id": "text", "title": "Text Format", "icon": "type", "content": "<p>Treats cell contents as text even if they contain numbers. Value is left-aligned and not used in calculations.</p><p><strong>Healthcare use:</strong> Patient MRNs like '00045678' &mdash; Number format would strip leading zeros, but Text preserves them.</p>" },
+          { "id": "custom", "title": "Custom Format", "icon": "settings", "content": "<p>Define your own display format using format codes.</p><p><strong>Healthcare use:</strong> Phone numbers (###) ###-#### displays 5551234567 as (555) 123-4567, or custom time formats for clinic scheduling (h:mm AM/PM).</p>" }
+        ]
+      },
+      "behavior": { "defaultState": "all-collapsed", "allowMultiple": false, "animation": "slide-down" },
+      "styling": { "variant": "professional-modern", "colorScheme": "uma-healthcare" },
+      "accessibility": { "keyboardNav": true, "ariaLabels": true, "screenReaderText": "Accordion: Excel number formats. Expand each to see healthcare examples.", "role": "region" }
+    },
+    {
+      "specId": "lesson-4-2-flashcards-0",
+      "componentType": "flashcards",
+      "lessonId": "lesson-4-2",
+      "title": "Excel Function Syntax Quick Reference",
+      "description": "8 essential Excel functions with syntax and healthcare examples on flip cards for quick-recall practice.",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "45 minutes",
+      "placement": {
+        "position": "after-section",
+        "anchorSectionId": "section-3"
+      },
+      "content": {
+        "cards": [
+          { "front": "SUM", "back": "<strong>=SUM(range)</strong><br>Adds all numbers in a range.<br><em>=SUM(B2:B31)</em> totals monthly patient visits." },
+          { "front": "AVERAGE", "back": "<strong>=AVERAGE(range)</strong><br>Calculates the arithmetic mean.<br><em>=AVERAGE(C2:C31)</em> finds average wait time." },
+          { "front": "COUNT", "back": "<strong>=COUNT(range)</strong><br>Counts cells with numeric values.<br><em>=COUNT(D2:D100)</em> counts patients with BP readings." },
+          { "front": "COUNTA", "back": "<strong>=COUNTA(range)</strong><br>Counts all non-empty cells.<br><em>=COUNTA(A2:A100)</em> counts patient name entries." },
+          { "front": "MIN", "back": "<strong>=MIN(range)</strong><br>Returns the smallest value.<br><em>=MIN(C2:C31)</em> shortest patient wait time." },
+          { "front": "MAX", "back": "<strong>=MAX(range)</strong><br>Returns the largest value.<br><em>=MAX(C2:C31)</em> longest patient wait time." },
+          { "front": "IF", "back": "<strong>=IF(test, true, false)</strong><br>Returns one value if TRUE, another if FALSE.<br><em>=IF(D2&gt;=140,\"HIGH\",\"Normal\")</em> flags elevated BP." },
+          { "front": "AutoSum", "back": "<strong>Alt + =</strong><br>Inserts =SUM() for the adjacent range automatically. Also via the &Sigma; button on the Home tab." }
+        ]
+      },
+      "behavior": { "defaultState": "front-visible", "flipOnClick": true, "animation": "flip-horizontal", "shuffleOption": true },
+      "styling": { "variant": "professional-modern", "colorScheme": "uma-healthcare" },
+      "accessibility": { "keyboardNav": true, "ariaLabels": true, "screenReaderText": "Flashcard deck: Excel function syntax. Press Enter to flip. Arrow keys to navigate.", "role": "region" }
+    },
+    {
+      "specId": "lesson-4-3-tabs-0",
+      "componentType": "tabs",
+      "lessonId": "lesson-4-3",
+      "title": "Paste, Embed, or Link: Choosing the Right Method",
+      "description": "Three data transfer methods compared side-by-side in tabs with behavior differences and healthcare use cases.",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "1 hour",
+      "placement": {
+        "position": "after-section",
+        "anchorSectionId": "section-1"
+      },
+      "content": {
+        "tabs": [
+          { "label": "Paste (Static Copy)", "content": "<p>Standard <strong>Ctrl+V</strong> paste creates a static copy with no connection to the source. Changes to the original do <em>not</em> update the copy. File size increases.</p><p><strong>Best for:</strong> One-time references, content to preserve as-is.</p><p><strong>Healthcare example:</strong> Pasting a finalized patient satisfaction summary into a board report.</p>" },
+          { "label": "Embed (Self-Contained)", "content": "<p><strong>Paste Special &rarr; Embed</strong> inserts an editable object. Double-click to edit in the source application. Changes do <em>not</em> flow back to the original file. File size increases significantly.</p><p><strong>Best for:</strong> Content that may need editing within the destination document.</p><p><strong>Healthcare example:</strong> Embedding an Excel budget table in a Word grant proposal so reviewers can interact with the data.</p>" },
+          { "label": "Link (Live Connection)", "content": "<p><strong>Paste Special &rarr; Link</strong> creates a live connection to the source. When the source changes, linked content updates automatically. File size stays small.</p><p><strong>Best for:</strong> Data that changes frequently and must stay current.</p><p><strong>Healthcare example:</strong> Linking a monthly patient volume chart from Excel into a recurring Word report &mdash; the chart auto-updates each month.</p>" }
+        ]
+      },
+      "behavior": { "defaultState": "first-tab-active", "allowMultiple": false, "animation": "fade" },
+      "styling": { "variant": "professional-modern", "colorScheme": "uma-healthcare" },
+      "accessibility": { "keyboardNav": true, "ariaLabels": true, "screenReaderText": "Tabs: Data transfer methods. Compare paste, embed, and link approaches.", "role": "tablist" }
+    },
+    {
+      "specId": "lesson-5-1-scenario-0",
+      "componentType": "scenario",
+      "lessonId": "lesson-5-1",
+      "title": "Choose the Right Chart Type",
+      "description": "Branching scenario where students select the most appropriate chart type for different healthcare data relationships.",
+      "priority": "high",
+      "complexity": "medium",
+      "estimatedImplementationTime": "1.5 hours",
+      "placement": {
+        "position": "after-section",
+        "anchorSectionId": "section-2"
+      },
+      "content": {
+        "scenarioTitle": "Choose the Right Chart",
+        "scenarioContext": "You are preparing a quarterly report for the clinic director. You need to visualize monthly Emergency Department visits from January through December. Which chart type best shows this data?",
+        "branches": [
+          { "id": "choice-1", "choiceText": "Pie chart — each month gets a slice showing its percentage of total annual visits.", "feedback": "A pie chart shows composition (parts of a whole), not trends over time. With 12 slices, it would be cluttered and wouldn't reveal seasonal patterns. A line chart is the right choice for time-series data.", "isCorrect": false, "feedbackType": "incorrect" },
+          { "id": "choice-2", "choiceText": "Line chart — connect monthly data points to reveal the trend, showing seasonal patterns like flu season spikes.", "feedback": "Correct! A line chart is ideal for showing trends over continuous time intervals. The connected data points reveal seasonal patterns, gradual increases, and anomalies that warrant investigation.", "isCorrect": true, "feedbackType": "correct" },
+          { "id": "choice-3", "choiceText": "Scatter chart — plot each month's visits as individual data points.", "feedback": "A scatter chart shows the relationship between two numeric variables (e.g., wait time vs. satisfaction). Monthly visit data is a single variable measured over time — a line chart is the appropriate choice.", "isCorrect": false, "feedbackType": "incorrect" }
+        ]
+      },
+      "behavior": { "defaultState": "scenario-presented", "allowRetry": true, "showFeedbackImmediately": true, "animation": "slide-in" },
+      "styling": { "variant": "professional-modern", "colorScheme": "uma-healthcare" },
+      "accessibility": { "keyboardNav": true, "ariaLabels": true, "screenReaderText": "Scenario: Choose the right chart type for healthcare data.", "role": "region" }
+    },
+    {
+      "specId": "lesson-5-2-tabs-0",
+      "componentType": "tabs",
+      "lessonId": "lesson-5-2",
+      "title": "Healthcare Database Systems",
+      "description": "Five healthcare database system types (EHR, Practice Management, Pharmacy, Lab, HIE) compared in tabs with data types and integration points.",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "1 hour",
+      "placement": {
+        "position": "after-section",
+        "anchorSectionId": "section-2"
+      },
+      "content": {
+        "tabs": [
+          { "label": "EHR Systems", "content": "<p><strong>Electronic Health Records</strong> store the comprehensive patient medical record: demographics, visit history, diagnoses, medications, allergies, immunizations, lab results, and clinical notes.</p><p><strong>Examples:</strong> Epic, Cerner, Athenahealth</p><p><strong>Key data:</strong> Patient demographics, problem lists, medication lists, visit notes, orders, results.</p>" },
+          { "label": "Practice Management", "content": "<p><strong>Practice Management Systems</strong> handle the business side: appointment scheduling, patient registration, insurance verification, billing, claims submission, and revenue cycle management.</p><p><strong>Examples:</strong> Kareo, AdvancedMD, eClinicalWorks</p><p><strong>Key data:</strong> Appointment slots, insurance info, billing codes (CPT/ICD-10), claim status, payments.</p>" },
+          { "label": "Pharmacy Systems", "content": "<p><strong>Pharmacy Information Systems</strong> manage medication dispensing, drug interaction checking, prescription tracking, and controlled substance monitoring.</p><p>They receive electronic prescriptions (e-Rx) from EHRs and alert pharmacists to dangerous interactions.</p><p><strong>Key data:</strong> Prescriptions, drug databases, interaction alerts, dispensing records.</p>" },
+          { "label": "Lab Systems", "content": "<p><strong>Laboratory Information Systems (LIS)</strong> manage test orders, specimen tracking, result reporting, and quality control.</p><p>They receive orders from EHRs and send results back electronically, reducing errors and turnaround time.</p><p><strong>Key data:</strong> Test orders, specimen IDs, reference ranges, result values, critical value alerts.</p>" },
+          { "label": "Health Information Exchange", "content": "<p><strong>HIE networks</strong> allow different healthcare organizations to share patient data securely. When a patient visits a specialist, the specialist can query the HIE for primary care records.</p><p>This reduces duplicate testing and improves care coordination.</p><p><strong>Key standards:</strong> HL7, FHIR, CDA.</p>" }
+        ]
+      },
+      "behavior": { "defaultState": "first-tab-active", "allowMultiple": false, "animation": "fade" },
+      "styling": { "variant": "professional-modern", "colorScheme": "uma-healthcare" },
+      "accessibility": { "keyboardNav": true, "ariaLabels": true, "screenReaderText": "Tabs: Healthcare database systems. Explore each system type.", "role": "tablist" }
+    },
+    {
+      "specId": "lesson-5-3-scenario-0",
+      "componentType": "scenario",
+      "lessonId": "lesson-5-3",
+      "title": "Choose the Right Analysis Tool",
+      "description": "Branching scenario where students select the best Excel tool (Sort, Filter, VLOOKUP, PivotTable) for different healthcare data tasks.",
+      "priority": "high",
+      "complexity": "medium",
+      "estimatedImplementationTime": "1.5 hours",
+      "placement": {
+        "position": "after-section",
+        "anchorSectionId": "section-4"
+      },
+      "content": {
+        "scenarioTitle": "Choose the Right Analysis Tool",
+        "scenarioContext": "You manage a clinic spreadsheet with 2,000 patient visit records. Your supervisor asks: 'Find the phone number for patient ID PT-4521.' Which Excel tool should you use?",
+        "branches": [
+          { "id": "choice-1", "choiceText": "Use a PivotTable to summarize the data and find the phone number.", "feedback": "A PivotTable is designed for summarizing and aggregating data (totals, averages, counts by category), not for looking up a single value. VLOOKUP is the right tool for finding one specific record.", "isCorrect": false, "feedbackType": "incorrect" },
+          { "id": "choice-2", "choiceText": "Use VLOOKUP to search for PT-4521 in the patient ID column and return the phone number.", "feedback": "Correct! VLOOKUP searches for a value in the first column of a range and returns a value from another column. The formula =VLOOKUP(\"PT-4521\",A:F,4,FALSE) finds the patient ID and returns the phone number from column 4.", "isCorrect": true, "feedbackType": "correct" },
+          { "id": "choice-3", "choiceText": "Sort the entire spreadsheet by patient ID, then scroll to find PT-4521.", "feedback": "While sorting would work, it requires multiple steps and manual scrolling through 2,000 rows. VLOOKUP returns the answer instantly in a single formula — faster, more precise, and automatable for repeated lookups.", "isCorrect": false, "feedbackType": "incorrect" }
+        ]
+      },
+      "behavior": { "defaultState": "scenario-presented", "allowRetry": true, "showFeedbackImmediately": true, "animation": "slide-in" },
+      "styling": { "variant": "professional-modern", "colorScheme": "uma-healthcare" },
+      "accessibility": { "keyboardNav": true, "ariaLabels": true, "screenReaderText": "Scenario: Choose the right Excel analysis tool for a healthcare data task.", "role": "region" }
+    }
+  ],
+
+  "implementationSummary": {
+    "byType": {
+      "accordion": 5,
+      "tabs": 5,
+      "flashcards": 3,
+      "scenario": 4
+    },
+    "byPriority": {
+      "high": 17,
+      "medium": 0,
+      "low": 0
+    },
+    "byComplexity": {
+      "low": 13,
+      "medium": 4,
+      "high": 0
+    },
+    "totalEstimatedHours": "15-18 hours"
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "lessonId": "lesson-5-3",
+  "moduleId": "unit-5",
+  "title": "Excel as a Healthcare Database",
+  "duration": 90,
+  "deliveryMode": "async",
+  "objectives": [
+    "Create and format Excel tables with structured references for healthcare data management (CO-6, CO-7)",
+    "Apply advanced sorting and multi-level filtering to organize patient and operational records (CO-7)",
+    "Use VLOOKUP and XLOOKUP functions to retrieve patient data from structured tables (CO-6)",
+    "Generate summary reports using subtotals and basic PivotTables from healthcare datasets (CO-7)"
+  ],
+  "sourceChunks": [
+    {
+      "source": "https://support.microsoft.com/en-us/office/overview-of-excel-tables-7ab0bb7d-3a9e-4b56-a3c9-6c94334e492c",
+      "sections": ["Overview of Excel tables", "Create a table", "Table features", "Structured references"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/vlookup-function-0bbc8083-26fe-4963-8ab8-93a18ad188a1",
+      "sections": ["VLOOKUP syntax", "VLOOKUP examples", "Common errors"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/xlookup-function-b7fd680e-6d10-43e6-84f9-88eae8bf5929",
+      "sections": ["XLOOKUP syntax", "XLOOKUP advantages", "XLOOKUP examples"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576",
+      "sections": ["Create a PivotTable", "Configure PivotTable fields", "Filter and sort PivotTable data"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/subtotal-function-7b027003-f060-4b87-9f71-e6ae86fa14a5",
+      "sections": ["SUBTOTAL syntax", "Function numbers", "SUBTOTAL examples"]
+    },
+    {
+      "source": "https://learn.microsoft.com/en-us/training/modules/work-with-data-in-excel-tables/",
+      "sections": ["Excel tables overview", "Sorting and filtering", "Structured references"]
+    },
+    {
+      "source": "https://www.healthit.gov/topic/health-it-and-health-information-exchange-basics/health-it-data-analytics",
+      "sections": ["Healthcare data analysis", "Data-driven decision making"]
+    }
+  ],
+  "content": {
+    "sections": [
+      {
+        "id": "section-1",
+        "type": "text",
+        "title": "Converting Data Ranges to Excel Tables",
+        "content": "<p>In the previous lesson, you learned that dedicated database systems manage the large-scale, mission-critical data in healthcare organizations. However, not every data management task requires a full database. Healthcare professionals frequently use <strong>Microsoft Excel</strong> for departmental tracking, ad hoc reporting, and operational analysis that falls outside the scope of the EHR or practice management system. When you use Excel for these database-like tasks, converting your data from a plain range to an <strong>Excel Table</strong> transforms your spreadsheet into a far more powerful and reliable data management tool.</p><h4>What Is an Excel Table?</h4><p>An <strong>Excel Table</strong> is a structured data object that gives a range of cells special formatting, sorting, filtering, and formula capabilities. While a regular range of cells looks like a grid with data, an Excel Table adds intelligent structure: automatic headers, filter drop-downs on every column, consistent formatting, automatic expansion when you add new data, and a feature called <strong>structured references</strong> that makes formulas easier to read and maintain.</p><h4>Creating an Excel Table</h4><p>To convert a data range to an Excel Table:</p><ol><li><strong>Organize your data</strong> with column headers in the first row and one record per row below. Ensure there are no blank rows or columns within your data.</li><li><strong>Select any cell</strong> within the data range.</li><li><strong>Navigate to the Insert tab</strong> on the Ribbon and select <strong>Table</strong>, or use the keyboard shortcut <strong>Ctrl+T</strong>.</li><li>Excel detects the data range automatically. Verify the range in the dialog box and confirm that <strong>\"My table has headers\"</strong> is checked.</li><li>Select <strong>OK</strong>. Your data is now an Excel Table.</li></ol><p>You will immediately notice several changes: the headers now display filter drop-down arrows, the rows display alternating color banding for readability, and a new <strong>Table Design</strong> tab appears on the Ribbon when you select inside the table.</p><h4>Table Styles and Formatting</h4><p>Excel offers dozens of pre-built <strong>Table Styles</strong> accessible from the Table Design tab. You can choose a style that matches your organization's branding or the UMA color scheme. For a professional healthcare report, a style with navy (#1d6ba6) headers and alternating white/light blue rows provides excellent readability. You can also create custom table styles if the built-in options do not meet your needs.</p><h4>Automatic Expansion</h4><p>One of the most valuable features of an Excel Table is <strong>automatic expansion</strong>. When you type data in the row immediately below the table or the column immediately to the right, Excel automatically extends the table to include the new data. This means your formulas, formatting, and filter settings apply to new records without manual adjustments &mdash; a significant time-saver when your dataset grows over time.</p><h4>Structured References</h4><p>Inside an Excel Table, formulas use <strong>structured references</strong> instead of traditional cell addresses. Instead of writing <code>=SUM(D2:D500)</code>, you write <code>=SUM(PatientVisits[Charges])</code>, where <code>PatientVisits</code> is the table name and <code>[Charges]</code> is the column name. Structured references are self-documenting &mdash; anyone reading the formula can instantly understand what data it references. They also adjust automatically when the table expands or contracts, eliminating the common error of formulas missing newly added rows.</p><h4>Totals Row</h4><p>The <strong>Totals Row</strong> is a built-in feature that adds a summary row at the bottom of your table. To enable it, check <strong>Total Row</strong> on the Table Design tab. By default, the Totals Row shows a count or sum for the last column, but you can select any cell in the Totals Row and choose from SUM, AVERAGE, COUNT, MIN, MAX, and other aggregate functions from a drop-down list. This provides instant summary statistics without writing separate formulas.</p><blockquote><strong>Healthcare Connection:</strong> A medical office manager maintains an Excel Table called <code>SupplyOrders</code> that tracks every medical supply purchase. Each time a new order arrives, she types the details in the next blank row, and the table automatically expands to include it. The Totals Row at the bottom shows the running total of all supply expenditures year-to-date. When the CFO asks for a spending report, the data is always current and complete without any manual formula adjustments.</blockquote>",
+        "wordCount": 640
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "title": "Advanced Sorting and Filtering for Healthcare Data",
+        "content": "<p>Sorting and filtering are the most fundamental tools for exploring and analyzing data in an Excel Table. While basic single-column sorting is straightforward, healthcare data frequently requires <strong>multi-level sorting</strong> and <strong>advanced filtering</strong> to extract the specific records you need from large datasets.</p><h4>Multi-Level Sorting</h4><p>Multi-level sorting arranges your data by multiple criteria in a priority sequence. The first sort level is the primary sort, and subsequent levels break ties within the primary sort. To create a multi-level sort:</p><ol><li>Select any cell in your Excel Table.</li><li>Navigate to the <strong>Data</strong> tab and select <strong>Sort</strong>.</li><li>In the Sort dialog box, set your primary sort column, sort order (A to Z, Z to A, or smallest to largest), and then select <strong>Add Level</strong> to specify secondary and tertiary sort criteria.</li></ol><p><em>Healthcare example:</em> In a patient visit log, you want to sort first by <strong>Department</strong> (alphabetical), then within each department by <strong>Visit Date</strong> (newest first), and within each date by <strong>Patient Last Name</strong> (alphabetical). This three-level sort organizes thousands of records into a structured, easy-to-navigate format that groups visits by department and chronological order.</p><h4>Custom Sort Orders</h4><p>Excel also supports <strong>custom sort orders</strong> for situations where alphabetical or numerical ordering is not appropriate. For example, you might want to sort urgency levels in the order \"Critical, High, Medium, Low\" rather than alphabetically (which would put \"Critical\" before \"High\" but \"Low\" before \"Medium\"). You can create a custom list in Excel's options and reference it in the Sort dialog.</p><h4>AutoFilter: Quick Filtering</h4><p>Every column in an Excel Table automatically includes <strong>AutoFilter</strong> drop-down arrows. Selecting the arrow on any column header displays a list of all unique values in that column. You can check or uncheck values to show only the records that match your selection. For instance, selecting the Department filter and selecting only \"Cardiology\" instantly hides all rows except Cardiology visits.</p><h4>Advanced Filtering with Custom Criteria</h4><p>For more complex filtering needs, Excel supports <strong>custom filter criteria</strong>. Select the AutoFilter arrow and select <strong>Number Filters</strong>, <strong>Text Filters</strong>, or <strong>Date Filters</strong> (depending on the data type) to access comparison operators:</p><ul><li><strong>Equals / Does Not Equal</strong> &ndash; Show only records matching or excluding a specific value.</li><li><strong>Greater Than / Less Than</strong> &ndash; Show records above or below a threshold. <em>Example: filter for charges greater than $500.</em></li><li><strong>Between</strong> &ndash; Show records within a date or value range. <em>Example: filter for visits between January 1 and March 31.</em></li><li><strong>Contains / Begins With / Ends With</strong> &ndash; Filter text fields using partial matches. <em>Example: filter diagnoses that contain \"diabetes.\"</em></li><li><strong>Top 10 / Above Average</strong> &ndash; Filter for the highest values or values above the column average.</li></ul><h4>Filtering by Color and Icon</h4><p>If you have applied <strong>conditional formatting</strong> to your table (such as highlighting overdue follow-ups in red or flagging abnormal lab values with icons), you can filter by cell color or icon. This is powerful for quickly isolating records that need attention &mdash; for example, showing only patients with red-flagged overdue appointments.</p><h4>Combining Filters Across Columns</h4><p>Filters across multiple columns work together with AND logic: a record must meet <em>all</em> active filter criteria to appear. If you filter Department to \"Pediatrics\" AND filter Visit Date to the current month AND filter Insurance to \"Medicaid,\" only records matching all three conditions will display. This multi-column filtering capability makes Excel Tables a practical tool for ad hoc healthcare data analysis.</p><blockquote><strong>Healthcare Connection:</strong> A billing coordinator needs to review all denied insurance claims for the Orthopedics department submitted in the past 90 days. By applying three filters to the claims table &mdash; Department equals \"Orthopedics,\" Claim Status equals \"Denied,\" and Submission Date is within the last 90 days &mdash; the coordinator instantly isolates the relevant records from a table containing thousands of claims. This targeted view enables efficient review and resubmission of denied claims.</blockquote>",
+        "wordCount": 650
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "title": "VLOOKUP and XLOOKUP: Retrieving Healthcare Data",
+        "content": "<p>One of the most common tasks in healthcare data management is <strong>looking up information</strong> from one table based on a value you already know. For example, given a Patient ID, you need to pull the patient's name, insurance plan, or primary physician from a master patient list. The <strong>VLOOKUP</strong> and <strong>XLOOKUP</strong> functions are Excel's primary tools for this type of data retrieval, functioning much like querying a database.</p><h4>VLOOKUP: The Traditional Lookup</h4><p>The <strong>VLOOKUP</strong> (Vertical Lookup) function searches for a value in the first column of a range and returns a value from a specified column in the same row. Its syntax is:</p><p><strong>=VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])</strong></p><ul><li><strong>lookup_value</strong> &ndash; The value to search for (e.g., a Patient ID).</li><li><strong>table_array</strong> &ndash; The range or table containing the data to search.</li><li><strong>col_index_num</strong> &ndash; The column number (counting from the left of the table_array) containing the return value. Column 1 is the lookup column; column 2 is the next column to the right, and so on.</li><li><strong>range_lookup</strong> &ndash; Use <strong>FALSE</strong> for an exact match (almost always the correct choice for healthcare data) or TRUE for an approximate match.</li></ul><p><em>Healthcare example:</em> You have a master patient table in columns A through F (Patient_ID, Last_Name, First_Name, DOB, Insurance, Primary_MD). On a separate worksheet, you have a list of appointment Patient IDs and want to pull each patient's insurance plan. The formula would be:</p><p><strong>=VLOOKUP(A2, PatientMaster, 5, FALSE)</strong></p><p>This searches for the Patient ID in cell A2, looks in the PatientMaster table, returns the value from column 5 (Insurance), and requires an exact match.</p><h4>VLOOKUP Limitations</h4><p>While VLOOKUP is widely used and well-understood, it has several limitations you should be aware of:</p><ul><li><strong>Searches only the first column</strong> &ndash; The lookup value must be in the leftmost column of the table_array. If your Patient_ID is not in column 1, you must rearrange your data or use a workaround.</li><li><strong>Returns only to the right</strong> &ndash; VLOOKUP can only return values from columns to the right of the lookup column. It cannot look left.</li><li><strong>Column index is a number</strong> &ndash; The col_index_num is a hard-coded number, making formulas fragile if columns are inserted or deleted.</li><li><strong>Returns only the first match</strong> &ndash; If there are duplicate lookup values, VLOOKUP returns the first occurrence.</li></ul><h4>XLOOKUP: The Modern Replacement</h4><p><strong>XLOOKUP</strong>, introduced in Microsoft 365, addresses all of VLOOKUP's limitations and is the recommended function for new work. Its syntax is:</p><p><strong>=XLOOKUP(lookup_value, lookup_array, return_array, [if_not_found], [match_mode], [search_mode])</strong></p><ul><li><strong>lookup_value</strong> &ndash; The value to search for.</li><li><strong>lookup_array</strong> &ndash; The single column or row to search in.</li><li><strong>return_array</strong> &ndash; The single column or row containing the return values.</li><li><strong>if_not_found</strong> &ndash; (Optional) A custom message to display if no match is found, instead of a #N/A error.</li><li><strong>match_mode</strong> &ndash; (Optional) 0 for exact match (default), -1 for exact or next smaller, 1 for exact or next larger, 2 for wildcard.</li><li><strong>search_mode</strong> &ndash; (Optional) 1 for first-to-last (default), -1 for last-to-first, 2 for binary ascending, -2 for binary descending.</li></ul><p><em>Healthcare example:</em> Using the same patient master table, the XLOOKUP formula to retrieve the insurance plan is:</p><p><strong>=XLOOKUP(A2, PatientMaster[Patient_ID], PatientMaster[Insurance], \"Patient Not Found\")</strong></p><p>Notice the advantages: you reference specific columns by name (structured references), you can return values from any column regardless of position, and the \"Patient Not Found\" message replaces the cryptic #N/A error if the Patient ID does not exist in the master table.</p><h4>Practical Tips for Healthcare Lookups</h4><p>When using lookup functions with healthcare data, keep these best practices in mind:</p><ul><li><strong>Always use exact match</strong> (FALSE in VLOOKUP, 0 in XLOOKUP) when looking up patient IDs, MRNs, or other identifiers. Approximate matching can return incorrect patient data &mdash; a serious safety risk.</li><li><strong>Handle errors gracefully</strong> &ndash; Use XLOOKUP's if_not_found parameter or wrap VLOOKUP in an IFERROR function to display a meaningful message instead of #N/A when a lookup fails.</li><li><strong>Verify results</strong> &ndash; After building lookup formulas, spot-check several results against the source table to confirm accuracy before using the data for reports or decisions.</li></ul><blockquote><strong>Healthcare Connection:</strong> A front-desk coordinator is preparing appointment reminder letters. She has a list of 200 upcoming appointment records with Patient IDs but needs each patient's full name and phone number. Using XLOOKUP, she pulls First_Name, Last_Name, and Phone from the master patient table in seconds. The \"Patient Not Found\" fallback immediately highlights three records with invalid Patient IDs, which she flags for correction before the letters go out &mdash; preventing reminder calls to the wrong patients.</blockquote>",
+        "wordCount": 790
+      },
+      {
+        "id": "table-1",
+        "type": "table",
+        "title": "VLOOKUP vs. XLOOKUP Comparison",
+        "sectionId": "section-3",
+        "placement": "after-section",
+        "table": {
+          "headers": ["Feature", "VLOOKUP", "XLOOKUP"],
+          "rows": [
+            ["Syntax", "=VLOOKUP(value, range, col_num, match)", "=XLOOKUP(value, lookup_array, return_array, not_found, match, search)"],
+            ["Lookup Direction", "Searches first column only; returns values to the right", "Searches any specified column; returns from any other column"],
+            ["Column Reference", "Uses numeric column index (fragile if columns change)", "Uses column references by name (robust against layout changes)"],
+            ["Error Handling", "Returns #N/A if not found; requires IFERROR wrapper", "Built-in if_not_found parameter for custom error messages"],
+            ["Default Match", "Approximate match (TRUE) if not specified", "Exact match (0) by default"],
+            ["Multiple Returns", "Returns one value per formula", "Can return an entire row or multiple columns"],
+            ["Search Direction", "Top-to-bottom only", "Supports first-to-last, last-to-first, and binary search"],
+            ["Availability", "All Excel versions", "Microsoft 365 and Excel 2021+"],
+            ["Healthcare Recommendation", "Use when working with older Excel versions", "Preferred for all new healthcare data work in Microsoft 365"]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "title": "Subtotals for Grouped Healthcare Data",
+        "content": "<p>When working with large healthcare datasets, you often need to see <strong>summary statistics for groups</strong> within your data &mdash; total charges by department, average wait time by provider, or patient count by insurance type. Excel's <strong>Subtotal</strong> feature automates this process by inserting summary rows at each group boundary in your sorted data.</p><h4>How Subtotals Work</h4><p>The Subtotal feature requires that your data be <strong>sorted by the grouping column</strong> before you apply subtotals. Excel then inserts a subtotal row each time the value in the grouping column changes. For example, if your data is sorted by Department, Excel inserts a subtotal row after all the Cardiology records, another after all the Emergency records, and so on.</p><h4>Creating Subtotals</h4><p>To apply subtotals to a data range (note: Subtotals work on regular ranges, not Excel Tables &mdash; you may need to convert your table back to a range first):</p><ol><li><strong>Sort your data</strong> by the column you want to group by (e.g., Department).</li><li>Select any cell in the data range.</li><li>Navigate to the <strong>Data</strong> tab and select <strong>Subtotal</strong>.</li><li>In the Subtotal dialog box, set:<ul><li><strong>At each change in:</strong> Select the grouping column (Department).</li><li><strong>Use function:</strong> Choose SUM, COUNT, AVERAGE, MAX, MIN, or another aggregate function.</li><li><strong>Add subtotal to:</strong> Check the columns you want to subtotal (e.g., Charges, Visit Count).</li></ul></li><li>Select <strong>OK</strong>. Excel inserts subtotal rows and adds outline levels to the left margin.</li></ol><h4>Outline Levels</h4><p>After applying subtotals, Excel displays <strong>outline level buttons</strong> (1, 2, 3) in the left margin. These allow you to collapse and expand the view:</p><ul><li><strong>Level 1</strong> &ndash; Shows only the grand total.</li><li><strong>Level 2</strong> &ndash; Shows group subtotals and the grand total (the summary view).</li><li><strong>Level 3</strong> &ndash; Shows all individual records plus subtotals (the detail view).</li></ul><p>The Level 2 view is especially useful for management reports. It provides a concise summary of charges, visit counts, or other metrics by department without requiring the viewer to scroll through hundreds of individual records.</p><h4>The SUBTOTAL Function</h4><p>Behind the scenes, Excel uses the <strong>SUBTOTAL function</strong> in the subtotal rows it creates. You can also use SUBTOTAL manually in formulas. Unlike SUM or AVERAGE, the SUBTOTAL function can <strong>ignore hidden rows</strong> (rows hidden by filtering), making it ideal for summarizing filtered data. The syntax is:</p><p><strong>=SUBTOTAL(function_num, ref1, [ref2], ...)</strong></p><p>The <strong>function_num</strong> argument specifies which aggregate function to use. Common function numbers include: 1 (AVERAGE), 2 (COUNT), 3 (COUNTA), 4 (MAX), 5 (MIN), 9 (SUM), and 101-111 for the same functions but ignoring manually hidden rows. Using <strong>109</strong> instead of 9, for example, calculates a SUM that excludes any rows you have manually hidden.</p><p><em>Healthcare example:</em> After filtering a patient visit table to show only Cardiology visits, the formula <strong>=SUBTOTAL(109, E:E)</strong> in the Totals Row calculates the sum of charges for only the visible (filtered) Cardiology rows, ignoring all hidden rows from other departments.</p><blockquote><strong>Healthcare Connection:</strong> A department manager needs to present a summary of patient visit charges by department for the quarterly budget meeting. After sorting the visit log by Department and applying subtotals on the Charges column, she selects Outline Level 2 to see a clean summary: Emergency $245,000, Cardiology $189,000, Orthopedics $156,000, Primary Care $312,000, Pediatrics $98,000, with a Grand Total of $1,000,000. This one-page summary, generated in seconds, provides exactly the level of detail the budget committee needs.</blockquote>",
+        "wordCount": 590
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "title": "PivotTables: Powerful Healthcare Data Summaries",
+        "content": "<p>If Subtotals provide a straightforward grouped summary, <strong>PivotTables</strong> take data summarization to an entirely different level. A PivotTable is an interactive data analysis tool that lets you reorganize, summarize, filter, and analyze large datasets by dragging fields into different areas. PivotTables are arguably the single most powerful feature in Excel for healthcare data analysis, and mastering the basics will dramatically enhance your ability to generate insights from operational data.</p><h4>What Is a PivotTable?</h4><p>A <strong>PivotTable</strong> summarizes data from a source table or range into a compact, interactive report. The name \"pivot\" comes from the ability to <em>rotate</em> (pivot) the arrangement of fields to view the same data from different perspectives. You can instantly switch from viewing patient visits summarized by department to viewing them summarized by insurance type, provider, or month &mdash; all without changing the source data.</p><h4>Creating a PivotTable: Step by Step</h4><p>Here is how to create a PivotTable from a healthcare data table:</p><ol><li><strong>Select any cell</strong> inside your Excel Table or data range.</li><li>Navigate to the <strong>Insert</strong> tab and select <strong>PivotTable</strong>.</li><li>In the dialog box, verify the data source range and choose where to place the PivotTable: a <strong>New Worksheet</strong> (recommended for large analyses) or a specific location in an existing worksheet.</li><li>Select <strong>OK</strong>. Excel creates an empty PivotTable and opens the <strong>PivotTable Fields</strong> pane on the right side of the screen.</li></ol><h4>The PivotTable Fields Pane</h4><p>The Fields pane contains two sections: a <strong>field list</strong> at the top (showing all column headers from your source data) and four <strong>areas</strong> at the bottom where you drag fields to build the report:</p><ul><li><strong>Rows</strong> &ndash; Fields placed here become row labels in the PivotTable. Dragging \"Department\" here creates a row for each department.</li><li><strong>Columns</strong> &ndash; Fields placed here become column headers. Dragging \"Month\" here creates a column for each month.</li><li><strong>Values</strong> &ndash; Fields placed here are summarized (summed, counted, averaged, etc.). Dragging \"Charges\" here shows the sum of charges in each cell.</li><li><strong>Filters</strong> &ndash; Fields placed here create a drop-down filter at the top of the PivotTable. Dragging \"Insurance_Type\" here lets you filter the entire PivotTable to show only Medicare patients, only Medicaid patients, etc.</li></ul><h4>Healthcare PivotTable Example</h4><p><em>Scenario:</em> You have an Excel Table with 10,000 patient visit records. Each record includes Visit_Date, Department, Provider, Insurance_Type, Diagnosis_Category, and Charges. Your clinic director asks: \"How do patient visit counts and total charges break down by department and month?\"</p><p>To answer this question with a PivotTable:</p><ol><li>Drag <strong>Department</strong> to the Rows area.</li><li>Drag <strong>Visit_Date</strong> to the Columns area. Excel automatically groups dates by month (and optionally by quarter and year).</li><li>Drag <strong>Charges</strong> to the Values area. By default, Excel sums the charges.</li><li>To also see visit counts, drag <strong>Visit_Date</strong> (or any field) to the Values area a second time and change its summary function from Sum to <strong>Count</strong>.</li></ol><p>The resulting PivotTable shows a grid with departments down the left side, months across the top, and total charges (or visit counts) in each cell. Row and column grand totals appear automatically. The entire process takes about 30 seconds, whereas manually calculating the same summary with formulas would take considerably longer and be more error-prone.</p><h4>Filtering and Sorting PivotTables</h4><p>PivotTables have built-in filtering on every row and column label. Select the drop-down arrow next to \"Row Labels\" to filter for specific departments, or use the Filters area to restrict the entire report to a specific insurance type. You can also sort PivotTable values &mdash; for example, sorting departments by total charges from largest to smallest to identify the highest-revenue departments.</p><h4>Refreshing PivotTable Data</h4><p>PivotTables do not automatically update when the source data changes. After adding new records or modifying existing data, right-click anywhere in the PivotTable and select <strong>Refresh</strong>, or select <strong>Refresh</strong> on the PivotTable Analyze tab. This updates the PivotTable to reflect the current state of the source data.</p><blockquote><strong>Healthcare Connection:</strong> At the end of each quarter, the clinic's operations analyst creates a PivotTable summarizing 25,000 patient visits. The director first asks to see total visits by department and month. Then she asks, \"Show me the same breakdown but only for Medicare patients.\" The analyst drags Insurance_Type to the Filters area and selects Medicare. In seconds, the PivotTable updates to show only Medicare visits by department and month. Next, the director asks, \"Now show me average charges instead of total charges.\" The analyst right-clicks the Values field, changes Sum to Average, and the entire report recalculates. Three different analytical views of 25,000 records, generated in under a minute &mdash; this is the power of PivotTables in healthcare data analysis.</blockquote>",
+        "wordCount": 790
+      },
+      {
+        "id": "table-2",
+        "type": "table",
+        "title": "PivotTable Field Areas: Quick Reference",
+        "sectionId": "section-5",
+        "placement": "after-section",
+        "table": {
+          "headers": ["PivotTable Area", "What It Does", "Typical Healthcare Field", "Effect on Report"],
+          "rows": [
+            ["Rows", "Creates row labels that define the left side of the report", "Department, Provider, Insurance_Type", "Groups data into rows: one row per department, provider, etc."],
+            ["Columns", "Creates column headers across the top of the report", "Month, Quarter, Year, Visit_Type", "Groups data into columns: one column per month, quarter, etc."],
+            ["Values", "Calculates summary statistics (Sum, Count, Average, etc.)", "Charges, Visit_Count, Wait_Time", "Displays aggregated numbers in each cell of the report"],
+            ["Filters", "Adds a report-level filter drop-down above the PivotTable", "Insurance_Type, Location, Fiscal_Year", "Filters the entire report to show only selected categories"]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-6",
+        "type": "text",
+        "title": "Bringing It Together: Excel Database Best Practices for Healthcare",
+        "content": "<p>Throughout this lesson, you have learned to use Excel Tables, advanced sorting and filtering, lookup functions, subtotals, and PivotTables &mdash; a powerful toolkit for managing and analyzing healthcare data. To use these tools effectively and safely, keep the following best practices in mind.</p><h4>Data Organization Principles</h4><ul><li><strong>One record per row, one field per column</strong> &ndash; Do not merge cells, insert blank rows for spacing, or put multiple data points in a single cell. These practices break sorting, filtering, and PivotTable functionality.</li><li><strong>Consistent data entry</strong> &ndash; Use the same spelling, abbreviation, and formatting for repeated values. If one record says \"Cardiology\" and another says \"Cardio\" or \"CARDIOLOGY,\" Excel treats them as three different departments, producing inaccurate summaries and lookup failures.</li><li><strong>Use data validation</strong> &ndash; Apply Excel's Data Validation feature to enforce controlled vocabularies. Create drop-down lists for fields like Department, Insurance_Type, and Visit_Type so users select from a predefined list rather than typing free text. This prevents misspellings and inconsistencies.</li><li><strong>Include a unique identifier</strong> &ndash; Every table should have a column that uniquely identifies each record (Patient ID, Appointment ID, Claim Number). This supports accurate lookups and prevents duplicate entries.</li></ul><h4>Security and Privacy Considerations</h4><ul><li><strong>Be mindful of PHI</strong> &ndash; If your Excel file contains Protected Health Information, it must be treated with the same security standards as any healthcare database. Store files on encrypted, access-controlled drives, never email unencrypted PHI, and use Excel's password protection and file encryption features.</li><li><strong>Limit access</strong> &ndash; Share Excel files through SharePoint or OneDrive with appropriate permissions rather than emailing copies. This maintains a single source of truth and prevents unauthorized distribution.</li><li><strong>Do not use Excel as a permanent clinical database</strong> &ndash; Excel is excellent for departmental tracking, ad hoc analysis, and reporting. It is not a substitute for a HIPAA-compliant EHR or practice management system for storing patient clinical records. Use Excel to analyze exports from these systems, not to replace them.</li></ul><h4>Exporting and Sharing Results</h4><p>When you need to share your analysis with colleagues or management:</p><ul><li><strong>Export PivotTable results</strong> by copying and pasting the PivotTable as values into a new worksheet, then sharing that worksheet without the source data.</li><li><strong>Save as PDF</strong> for reports that recipients should not modify.</li><li><strong>Remove sensitive columns</strong> before sharing. If your analysis used patient names or IDs internally, remove those columns from the shared version and include only de-identified aggregate data.</li></ul><h4>Calculated Columns in Tables</h4><p>A <strong>calculated column</strong> is a column in an Excel Table where every cell contains the same formula, automatically applied to every row. When you type a formula in one cell of an empty table column, Excel fills the entire column with that formula. For example, adding a column that calculates days since last visit: <strong>=TODAY()-[@LastVisitDate]</strong>. The <code>@</code> symbol in the structured reference means \"the value in this row.\" Calculated columns ensure consistent calculations across all records without manual copying.</p><blockquote><strong>Healthcare Connection:</strong> A clinic compliance officer exports de-identified patient visit data from the EHR into an Excel Table for a quality audit. She uses XLOOKUP to match diagnosis codes to quality measure criteria, creates a PivotTable to summarize compliance rates by provider and quarter, and exports the PivotTable summary as a PDF for the audit committee. The original data file, which contains PHI, remains on the clinic's encrypted SharePoint site with restricted access. The shared PDF contains only aggregate statistics with no individual patient identifiers &mdash; maintaining HIPAA compliance while enabling data-driven quality improvement.</blockquote>",
+        "wordCount": 590
+      }
+    ],
+    "activities": [
+      {
+        "type": "knowledge-check",
+        "id": "kc-5-3-1",
+        "title": "Understanding Excel Table Features",
+        "prompt": "A healthcare office manager converts a patient visit data range to an Excel Table. She types a new record in the row immediately below the last table row. What happens automatically?",
+        "options": [
+          "Excel prompts the manager to manually extend the table range",
+          "The new row is excluded from the table and must be manually added",
+          "The table automatically expands to include the new row, applying all formatting and formulas",
+          "The new row is added but loses the table's conditional formatting"
+        ],
+        "correctAnswer": 2,
+        "explanation": "One of the key advantages of Excel Tables is automatic expansion. When you type data in the row immediately below the last table row (or the column immediately to the right), Excel automatically extends the table to include the new data. All table formatting, filter settings, structured references, and calculated column formulas are automatically applied to the new row. This ensures that your data management stays current without manual adjustments.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-5-3-2",
+        "title": "Using XLOOKUP for Patient Data Retrieval",
+        "prompt": "A medical assistant has a list of Patient IDs and needs to retrieve each patient's primary physician from a master patient table called PatientDirectory. The Patient_ID column is in the PatientDirectory table, and the Primary_MD column contains the physician names. Which XLOOKUP formula correctly retrieves the physician name for the Patient ID in cell A2?",
+        "options": [
+          "=XLOOKUP(A2, PatientDirectory[Primary_MD], PatientDirectory[Patient_ID])",
+          "=XLOOKUP(A2, PatientDirectory[Patient_ID], PatientDirectory[Primary_MD], \"Not Found\")",
+          "=VLOOKUP(A2, PatientDirectory, \"Primary_MD\", FALSE)",
+          "=XLOOKUP(PatientDirectory[Patient_ID], A2, PatientDirectory[Primary_MD])"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The correct XLOOKUP formula is =XLOOKUP(A2, PatientDirectory[Patient_ID], PatientDirectory[Primary_MD], \"Not Found\"). The first argument (A2) is the lookup value. The second argument specifies where to search (the Patient_ID column). The third argument specifies where to return values from (the Primary_MD column). The optional fourth argument provides a friendly message if no match is found. Option A reverses the lookup and return arrays. Option C uses VLOOKUP but incorrectly puts the column name in quotes instead of using a column number. Option D incorrectly places the lookup_array as the first argument.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-5-3-3",
+        "title": "PivotTable Configuration for Healthcare Analysis",
+        "prompt": "A clinic analyst is building a PivotTable from 15,000 patient visit records. The clinic director wants to see total charges broken down by department (rows) and month (columns), with the ability to filter the entire report by insurance type. Where should the analyst place the Insurance_Type field in the PivotTable Fields pane?",
+        "options": [
+          "In the Rows area, below the Department field",
+          "In the Columns area, next to the Month field",
+          "In the Values area, set to Count",
+          "In the Filters area, to create a report-level drop-down filter"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The Filters area creates a report-level drop-down filter at the top of the PivotTable. Placing Insurance_Type in the Filters area allows the director to select a specific insurance type (e.g., Medicare) and have the entire PivotTable recalculate to show only visits for that insurance type, while maintaining the Department (rows) by Month (columns) layout. Placing it in Rows would add sub-rows under each department. Placing it in Columns would add sub-columns under each month. Placing it in Values would count insurance types rather than filter by them.",
+        "placement": "end-of-lesson"
+      }
+    ]
+  },
+  "videoResources": [
+    {
+      "title": "Overview of Excel Tables",
+      "url": "https://support.microsoft.com/en-us/office/overview-of-excel-tables-7ab0bb7d-3a9e-4b56-a3c9-6c94334e492c",
+      "duration": "3:00",
+      "placement": "after-section",
+      "sectionId": "section-1"
+    },
+    {
+      "title": "XLOOKUP Function in Excel",
+      "url": "https://support.microsoft.com/en-us/office/xlookup-function-b7fd680e-6d10-43e6-84f9-88eae8bf5929",
+      "duration": "4:00",
+      "placement": "after-section",
+      "sectionId": "section-3"
+    },
+    {
+      "title": "Create a PivotTable to Analyze Worksheet Data",
+      "url": "https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576",
+      "duration": "5:00",
+      "placement": "after-section",
+      "sectionId": "section-5"
+    }
+  ],
+  "metadata": {
+    "totalWordCount": 4050,
+    "estimatedReadingTime": "17 minutes",
+    "bloomsLevel": "Creating",
+    "citations": [
+      "Microsoft. (2026). Overview of Excel tables. Retrieved from https://support.microsoft.com/en-us/office/overview-of-excel-tables-7ab0bb7d-3a9e-4b56-a3c9-6c94334e492c",
+      "Microsoft. (2026). VLOOKUP function. Retrieved from https://support.microsoft.com/en-us/office/vlookup-function-0bbc8083-26fe-4963-8ab8-93a18ad188a1",
+      "Microsoft. (2026). XLOOKUP function. Retrieved from https://support.microsoft.com/en-us/office/xlookup-function-b7fd680e-6d10-43e6-84f9-88eae8bf5929",
+      "Microsoft. (2026). Create a PivotTable to analyze worksheet data. Retrieved from https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576",
+      "Microsoft. (2026). SUBTOTAL function. Retrieved from https://support.microsoft.com/en-us/office/subtotal-function-7b027003-f060-4b87-9f71-e6ae86fa14a5",
+      "Microsoft. (2026). Work with data in Excel tables. Retrieved from https://learn.microsoft.com/en-us/training/modules/work-with-data-in-excel-tables/",
+      "HealthIT.gov. (2026). Health IT data analytics. Retrieved from https://www.healthit.gov/topic/health-it-and-health-information-exchange-basics/health-it-data-analytics"
+    ],
+    "healthcareContext": {
+      "scenariosIncluded": [
+        "Medical office manager tracking supply orders with auto-expanding Excel Table",
+        "Billing coordinator filtering denied Orthopedics claims from past 90 days",
+        "Front-desk coordinator using XLOOKUP to pull patient names and phones for appointment reminders",
+        "Department manager generating quarterly budget summary with Subtotals at Outline Level 2",
+        "Operations analyst building PivotTable with 25,000 patient visits, pivoting by department, month, and insurance type",
+        "Compliance officer exporting de-identified PivotTable summary for quality audit"
+      ],
+      "applicationsHighlighted": [
+        "Excel Tables with structured references for healthcare data management",
+        "Multi-level sorting and advanced filtering for patient and claims data",
+        "VLOOKUP and XLOOKUP for patient data retrieval by ID and MRN",
+        "Subtotals with outline levels for grouped department summaries",
+        "PivotTables for interactive multi-dimensional healthcare data analysis",
+        "Data validation and PHI security in Excel-based healthcare workflows",
+        "Calculated columns for automated per-record computations"
+      ]
+    }
+  }
+}

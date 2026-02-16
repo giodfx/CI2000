@@ -1,0 +1,223 @@
+{
+  "lessonId": "lesson-2-2",
+  "moduleId": "unit-2",
+  "title": "Editing & Formatting Documents",
+  "duration": 90,
+  "deliveryMode": "async",
+  "objectives": [
+    "Apply character formatting (font, size, color, bold, italic, underline) to enhance document readability (CO-4)",
+    "Configure paragraph formatting (alignment, line spacing, indentation, bullets, numbering) for professional layout (CO-4)",
+    "Insert and format tables to organize structured healthcare data (CO-4)",
+    "Insert, position, and resize graphics and images within documents (CO-4)",
+    "Utilize Find and Replace, spell check, and other editing tools (CO-4)"
+  ],
+  "sourceChunks": [
+    {
+      "source": "https://support.microsoft.com/en-us/office/change-the-font-size-1d5d4c25-56b1-4d52-a270-0e19e9da5e64",
+      "sections": ["Change font size", "Character formatting options"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/insert-a-table-in-word-a138f745-73ef-4879-b99a-2f3d38be612a",
+      "sections": ["Insert a table", "Table formatting", "Table Design and Layout tabs"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/insert-pictures-in-word-3c51edf4-22e1-460a-b372-9329a8724c72",
+      "sections": ["Insert pictures", "Position and resize images", "Text wrapping"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/insert-a-header-or-footer-b87ee4df-abc1-41f8-995b-b39f6d99c7ed",
+      "sections": ["Insert headers and footers", "Add page numbers", "Different first page"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/use-find-and-replace-to-change-text-92f62b9e-5fbb-4d89-a23f-56b0e1e9caa2",
+      "sections": ["Find text", "Replace text", "Advanced find options"]
+    },
+    {
+      "source": "https://learn.microsoft.com/en-us/training/modules/format-text-with-word/",
+      "sections": ["Format text", "Paragraph formatting", "Document layout"]
+    }
+  ],
+  "content": {
+    "sections": [
+      {
+        "id": "section-1",
+        "type": "text",
+        "title": "Character Formatting: Fonts, Sizes, and Text Effects",
+        "content": "<p>In the previous lesson, you learned to create and save Word documents. Now it is time to make those documents <strong>look professional</strong>. Formatting transforms plain text into polished, readable documents that convey competence and attention to detail — qualities that are essential in healthcare settings where documents may be reviewed by patients, supervisors, insurance companies, or regulatory agencies.</p><h4>What Is Character Formatting?</h4><p>Character formatting refers to any formatting applied to individual characters or selected text. This includes font family, font size, font color, and text effects like bold, italic, underline, strikethrough, subscript, and superscript. Character formatting is applied from the <strong>Font group</strong> on the <em>Home</em> tab of the Ribbon, or through the <strong>Font dialog box</strong> (accessible by selecting the small arrow at the bottom-right corner of the Font group, or by pressing <strong>Ctrl+D</strong>).</p><h4>Font Family</h4><p>The font family (also called the typeface) determines the visual style of your text. Word includes hundreds of fonts, but in professional healthcare documents, readability should always be your primary concern. The most commonly used fonts in healthcare and business settings include:</p><ul><li><strong>Calibri</strong> — Word's default font since 2007. Clean, modern, and highly readable. Excellent for everyday office documents.</li><li><strong>Arial</strong> — A widely used sans-serif font that is clean and professional. Common in healthcare forms and signage.</li><li><strong>Times New Roman</strong> — A traditional serif font often required for formal reports, academic papers, and legal documents.</li><li><strong>Verdana</strong> — Designed for screen readability, making it a good choice for documents that will be viewed primarily on computers or tablets.</li></ul><p>To change the font, select your text and choose a new font from the <strong>Font dropdown</strong> on the Home tab. You can also type the font name directly into the dropdown box for faster access.</p><h4>Font Size</h4><p>Font size is measured in <strong>points</strong> (pt). Standard body text in most healthcare documents is <strong>11pt or 12pt</strong>. Headings are typically larger (14pt to 18pt), while footnotes and fine print may be smaller (8pt to 10pt). Keep in mind that <strong>patient-facing documents</strong> should use at least 12pt font for readability, and documents for elderly patients or those with visual impairments should use <strong>14pt or larger</strong>.</p><p>To change the font size, select your text and either choose a size from the <strong>Font Size dropdown</strong>, type a specific size directly into the box, or use the <strong>Increase Font Size (Ctrl+Shift+>)</strong> and <strong>Decrease Font Size (Ctrl+Shift+<)</strong> buttons.</p><h4>Bold, Italic, Underline, and Other Effects</h4><p>Text effects add emphasis and visual hierarchy to your documents:</p><ul><li><strong>Bold (Ctrl+B)</strong> — Used for headings, key terms, warnings, and important instructions. In healthcare documents, bold text draws attention to critical information such as medication dosages or allergy alerts.</li><li><strong>Italic (Ctrl+I)</strong> — Used for emphasis, titles of publications, medical terminology in Latin, and introductory or explanatory notes.</li><li><strong>Underline (Ctrl+U)</strong> — Use sparingly in modern documents, as underlined text can be confused with hyperlinks. However, it is sometimes used in healthcare forms to indicate fill-in fields.</li><li><strong>Font Color</strong> — Adds color to text for emphasis or categorization. In healthcare materials, red is often used for warnings or urgent information, while blue may indicate clickable links or references.</li><li><strong>Text Highlight</strong> — Applies a colored background behind text, similar to a physical highlighter. Useful for marking text that needs review or revision.</li></ul><blockquote><strong>Accessibility Note:</strong> When using font colors, always ensure sufficient contrast between the text color and the background. Light-colored text on a white background is difficult to read, especially for patients or colleagues with visual impairments. Dark text on a light background provides the best readability. The Web Content Accessibility Guidelines (WCAG) recommend a minimum contrast ratio of 4.5:1 for standard text.</blockquote>",
+        "wordCount": 650
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "title": "Paragraph Formatting: Alignment, Spacing, and Lists",
+        "content": "<p>While character formatting affects individual text characters, <strong>paragraph formatting</strong> controls the overall layout and appearance of entire paragraphs. Paragraph formatting includes alignment, line spacing, indentation, and the use of bulleted or numbered lists. These settings are found in the <strong>Paragraph group</strong> on the Home tab or in the <strong>Paragraph dialog box</strong> (select the small arrow at the bottom-right of the Paragraph group).</p><h4>Text Alignment</h4><p>Alignment determines how text is positioned horizontally within the margins. Word offers four alignment options:</p><ul><li><strong>Left Align (Ctrl+L)</strong> — Text is flush with the left margin and ragged on the right. This is the default and most common alignment for body text in healthcare documents because it is the easiest to read.</li><li><strong>Center (Ctrl+E)</strong> — Text is centered between the left and right margins. Used for titles, headings, and invitations. In healthcare, centered text is common on patient handout titles and flyer headlines.</li><li><strong>Right Align (Ctrl+R)</strong> — Text is flush with the right margin and ragged on the left. Less common, but used for dates, page numbers, and return addresses in letters.</li><li><strong>Justify (Ctrl+J)</strong> — Text is flush with both the left and right margins, with extra spacing added between words to fill each line evenly. This creates a formal, polished look and is often used in newsletters, brochures, and official reports.</li></ul><h4>Line Spacing and Paragraph Spacing</h4><p><strong>Line spacing</strong> controls the vertical distance between lines within a paragraph. Common settings include:</p><ul><li><strong>Single (1.0)</strong> — Lines are close together. Used in forms and compact documents where space is limited.</li><li><strong>1.15</strong> — Word's default. Slightly more open than single spacing for improved readability.</li><li><strong>1.5</strong> — A comfortable reading spacing, often used in educational materials and patient handouts.</li><li><strong>Double (2.0)</strong> — Required for many academic papers and draft documents that need space for handwritten annotations.</li></ul><p><strong>Paragraph spacing</strong> (also called \"before and after\" spacing) adds space above or below a paragraph. This is different from pressing Enter to create blank lines — paragraph spacing is more precise and consistent. You can set it to 6pt, 8pt, 10pt, 12pt, or any custom value. Using paragraph spacing instead of extra blank lines creates a more polished, professionally formatted document.</p><h4>Indentation</h4><p>Indentation moves text inward from the left or right margin. The most common types are:</p><ul><li><strong>First Line Indent</strong> — Indents only the first line of a paragraph. Traditional in formal writing, though less common in modern business and healthcare documents.</li><li><strong>Hanging Indent</strong> — The first line is at the left margin while subsequent lines are indented. Used for reference lists and bibliographies.</li><li><strong>Left/Right Indent</strong> — Moves the entire paragraph inward from the margin. Useful for block quotes, special notices, or offset text such as patient instructions within a longer document.</li></ul><h4>Bullets and Numbered Lists</h4><p>Lists are one of the most effective formatting tools for healthcare documents because they present information in a clear, scannable format. Use <strong>bulleted lists</strong> when the items have no required order (e.g., a list of symptoms or a list of items to bring to an appointment). Use <strong>numbered lists</strong> when sequence matters (e.g., step-by-step instructions for taking a medication or preparing for a procedure).</p><p>To create a list, select the <strong>Bullets</strong> or <strong>Numbering</strong> button in the Paragraph group on the Home tab. You can customize bullet symbols and numbering styles by selecting the dropdown arrow next to each button. Word also supports <strong>multilevel lists</strong> for creating outlines and nested items, which are useful for complex healthcare procedure documents.</p>",
+        "wordCount": 620
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "title": "Inserting and Formatting Tables",
+        "content": "<p>Tables are indispensable in healthcare documentation. They organize structured data into rows and columns, making complex information easy to read and compare. In medical settings, tables are used for everything from clinic schedules and staff contact lists to medication tracking charts and lab result summaries.</p><h4>Inserting a Table</h4><p>To insert a table in Word, navigate to the <strong>Insert</strong> tab and select <strong>Table</strong>. You have several options:</p><ul><li><strong>Grid Selection</strong> — Hover over the grid to select the number of rows and columns (up to 10x8). Select to insert the table instantly.</li><li><strong>Insert Table Dialog</strong> — Select \"Insert Table...\" for precise control over the number of rows, columns, and column width behavior (fixed, auto-fit to contents, or auto-fit to window).</li><li><strong>Draw Table</strong> — Draw custom table borders with your mouse. Useful for complex, irregular table layouts.</li><li><strong>Quick Tables</strong> — Pre-formatted table templates such as calendars, tabular lists, and matrices.</li></ul><h4>Working with Tables</h4><p>Once a table is inserted, Word adds two new contextual tabs to the Ribbon: <strong>Table Design</strong> and <strong>Table Layout</strong>.</p><p>The <strong>Table Design</strong> tab provides visual formatting options:</p><ul><li><strong>Table Styles</strong> — Pre-built color and formatting schemes. Select any style to apply it instantly. Styles that use your document's theme colors will update automatically if you change the theme.</li><li><strong>Header Row</strong> — Formats the first row differently (often with a colored background and bold white text) to clearly label each column.</li><li><strong>Banded Rows</strong> — Applies alternating row shading for easier reading. This is especially helpful in healthcare tables with many rows of data.</li><li><strong>Borders and Shading</strong> — Customize the borders around and within the table, and add background colors to specific cells.</li></ul><p>The <strong>Table Layout</strong> tab provides structural options:</p><ul><li><strong>Insert Rows/Columns</strong> — Add new rows above or below, or new columns to the left or right of the current cell.</li><li><strong>Delete</strong> — Remove rows, columns, or the entire table.</li><li><strong>Merge Cells</strong> — Combine two or more cells into one. Useful for creating section headers that span multiple columns.</li><li><strong>Cell Size</strong> — Set exact row heights and column widths for precise control.</li><li><strong>Alignment</strong> — Control how text is aligned within each cell (top, center, bottom and left, center, right).</li><li><strong>Sort</strong> — Sort table data alphabetically or numerically by any column.</li></ul><blockquote><strong>Healthcare Scenario:</strong> You are the front desk coordinator at Valley View Medical Center. The office manager asks you to create a table showing the clinic's weekly hours for each department. You insert a 4-column, 7-row table with columns for Department, Weekday Hours, Saturday Hours, and Phone Extension. You apply a professional table style with a navy header row and alternating row shading, making it easy for patients and staff to scan quickly.</blockquote>",
+        "wordCount": 470
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "title": "Inserting Graphics, Images, and Other Visual Elements",
+        "content": "<p>Visual elements such as images, shapes, icons, and text boxes enhance the readability and professional appearance of healthcare documents. A well-placed clinic logo on a letterhead, an anatomical diagram in a patient education brochure, or a directional arrow on an office map can communicate more effectively than text alone.</p><h4>Inserting Pictures</h4><p>To insert an image, go to the <strong>Insert</strong> tab and select <strong>Pictures</strong>. Word offers two options:</p><ul><li><strong>This Device</strong> — Insert an image file stored on your computer (JPEG, PNG, GIF, BMP, etc.)</li><li><strong>Online Pictures</strong> — Search for stock photos and creative commons images from within Word using Bing Image Search</li></ul><p>After inserting an image, select it to display the <strong>Picture Format</strong> contextual tab on the Ribbon. This tab provides tools for adjusting and formatting the image:</p><ul><li><strong>Resize</strong> — Drag the corner handles to resize proportionally. Avoid dragging side handles, which can stretch or distort the image.</li><li><strong>Crop</strong> — Remove unwanted parts of the image. Select <em>Crop</em> on the Picture Format tab, then drag the crop handles.</li><li><strong>Text Wrapping</strong> — Controls how text flows around the image. Options include <em>In Line with Text</em> (the default, which treats the image like a character), <em>Square</em> (text wraps around the image's bounding box), <em>Tight</em> (text wraps closely around the image shape), and <em>Behind Text</em> or <em>In Front of Text</em> (for watermarks or overlays).</li><li><strong>Position</strong> — Place the image at a predefined location on the page (top center, bottom right, etc.).</li><li><strong>Picture Styles</strong> — Apply borders, shadows, reflections, and other visual effects to the image.</li></ul><h4>Inserting Shapes and Text Boxes</h4><p>The <strong>Shapes</strong> gallery (Insert tab > Shapes) provides lines, arrows, rectangles, circles, callouts, flowchart elements, and more. Shapes are useful for creating diagrams, process flows, and organizational charts in healthcare training materials.</p><p><strong>Text boxes</strong> are rectangular containers that hold text and can be positioned anywhere on the page. They are useful for sidebar content, callout boxes, and pull quotes. To insert a text box, go to <strong>Insert > Text Box</strong> and choose from built-in styles or draw your own.</p><h4>Headers and Footers</h4><p>Headers and footers appear at the top and bottom of every page in a document. They are commonly used for:</p><ul><li><strong>Organization name and logo</strong> — Branding on every page of the document</li><li><strong>Document title</strong> — Especially in multi-page reports</li><li><strong>Page numbers</strong> — Essential for documents longer than two pages</li><li><strong>Date or version number</strong> — Helps recipients verify they have the current version</li><li><strong>Confidentiality notices</strong> — Required on documents containing patient information</li></ul><p>To insert a header or footer, go to <strong>Insert > Header</strong> or <strong>Insert > Footer</strong> and choose from built-in designs, or select <em>Edit Header/Edit Footer</em> to create a custom one. You can also insert page numbers directly from <strong>Insert > Page Number</strong>.</p><blockquote><strong>Healthcare Scenario:</strong> Your clinic director asks you to create a patient information handout about diabetes self-management. You insert the clinic logo in the header, add a relevant stock photo of a person checking their blood sugar, and insert a text box with an important callout: \"<em>Always consult your healthcare provider before making changes to your medication or diet.</em>\" The footer includes the clinic name, phone number, and page numbers. The result is a professional, branded document that patients can trust.</blockquote>",
+        "wordCount": 590
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "title": "Page Setup and Document Layout",
+        "content": "<p>Page setup options control the overall physical layout of your document — how it will appear when printed or viewed in Print Layout mode. These settings are found on the <strong>Layout</strong> tab of the Ribbon.</p><h4>Margins</h4><p>Margins are the blank spaces between the text and the edges of the page. Word's default margins are 1 inch on all sides, which works well for most healthcare documents. However, you may need to adjust margins for specific purposes:</p><ul><li><strong>Narrow margins (0.5 inch)</strong> — When you need to fit more content on a page, such as a dense reference chart or a multi-column patient handout</li><li><strong>Wide margins (1.25 or 1.5 inch)</strong> — When documents will be hole-punched for binders, or when you want a more spacious, readable layout</li><li><strong>Custom margins</strong> — For documents with specific requirements, such as letterhead with a pre-printed logo area at the top</li></ul><p>To change margins, go to <strong>Layout > Margins</strong> and select from presets, or select <em>Custom Margins</em> for precise control.</p><h4>Page Orientation</h4><p>Word offers two page orientations:</p><ul><li><strong>Portrait</strong> (vertical) — The default orientation. Taller than it is wide. Best for letters, memos, reports, and most healthcare documents.</li><li><strong>Landscape</strong> (horizontal) — Wider than it is tall. Best for wide tables, charts, timelines, and certificates. In healthcare, landscape orientation is often used for scheduling grids, comparison charts, and printed certificates of completion.</li></ul><h4>Page Breaks and Section Breaks</h4><p>A <strong>page break</strong> forces the text following it to start on a new page. Insert a page break by pressing <strong>Ctrl+Enter</strong> or going to <strong>Insert > Page Break</strong>. Use page breaks instead of pressing Enter repeatedly — this ensures your document reflows correctly if you add or remove content above the break.</p><p>A <strong>section break</strong> divides your document into sections that can have different formatting. For example, you might want the first page of a clinic report in portrait orientation with different margins, while the second page is landscape with a wide table. Section breaks (found under <strong>Layout > Breaks</strong>) make this possible. Each section can have its own headers, footers, margins, orientation, and page numbering.</p>",
+        "wordCount": 360
+      },
+      {
+        "id": "table-1",
+        "type": "table",
+        "title": "Formatting Toolbar Quick Reference",
+        "sectionId": "section-1",
+        "placement": "after-section",
+        "table": {
+          "headers": ["Button/Tool", "Location", "Keyboard Shortcut", "Purpose"],
+          "rows": [
+            ["Bold", "Home > Font", "Ctrl+B", "Applies bold weight to selected text for emphasis on key terms and warnings"],
+            ["Italic", "Home > Font", "Ctrl+I", "Applies italic style for emphasis, titles, and medical terminology"],
+            ["Underline", "Home > Font", "Ctrl+U", "Underlines selected text; used for fill-in fields in healthcare forms"],
+            ["Font Color", "Home > Font", "(dropdown)", "Changes text color for visual categorization and emphasis"],
+            ["Text Highlight", "Home > Font", "(dropdown)", "Applies colored background behind text for review markup"],
+            ["Align Left", "Home > Paragraph", "Ctrl+L", "Aligns text to the left margin (default for body text)"],
+            ["Center", "Home > Paragraph", "Ctrl+E", "Centers text horizontally; used for titles and headings"],
+            ["Justify", "Home > Paragraph", "Ctrl+J", "Aligns text flush with both margins for a formal appearance"],
+            ["Bullets", "Home > Paragraph", "(select button)", "Creates an unordered bulleted list for symptoms, supplies, items"],
+            ["Numbering", "Home > Paragraph", "(select button)", "Creates a numbered list for step-by-step procedures and protocols"],
+            ["Line Spacing", "Home > Paragraph", "(dropdown)", "Adjusts the vertical distance between lines within a paragraph"],
+            ["Format Painter", "Home > Clipboard", "Ctrl+Shift+C / Ctrl+Shift+V", "Copies formatting from one selection and applies it to another"],
+            ["Find and Replace", "Home > Editing", "Ctrl+H", "Finds specific text and replaces it with different text throughout the document"],
+            ["Spelling & Grammar", "Review > Proofing", "F7", "Checks the document for spelling and grammar errors"]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-6",
+        "type": "text",
+        "title": "Find and Replace, Spelling and Grammar, and the Format Painter",
+        "content": "<p>Word includes several powerful editing tools that help you work efficiently and maintain accuracy in your documents — both of which are critical in healthcare settings where errors can have serious consequences.</p><h4>Find and Replace</h4><p>The <strong>Find and Replace</strong> feature (Ctrl+H) allows you to locate specific text in your document and optionally replace it with different text. This is enormously valuable in healthcare documentation where names, terms, dates, or codes may need to be updated throughout a document.</p><p>The <strong>Find</strong> pane (Ctrl+F) opens the Navigation pane on the left side of the screen, showing all instances of your search term with surrounding context. You can select any result to jump directly to that location in the document.</p><p>The <strong>Replace</strong> function (accessed from Find and Replace dialog or Ctrl+H) lets you specify both the text to find and the replacement text. You can replace occurrences one at a time or use <strong>Replace All</strong> to change every instance simultaneously. Use Replace All with caution — always review the results to ensure no unintended replacements were made.</p><blockquote><strong>Healthcare Example:</strong> Your clinic recently merged with another practice, and the official name changed from \"Sunrise Family Practice\" to \"Sunrise-Valley Family Medicine.\" You have a 20-page employee handbook that references the old name dozens of times. Rather than reading through every page, you press Ctrl+H, type the old name in the \"Find what\" field and the new name in the \"Replace with\" field, then select Replace All. Word updates every instance in seconds, and you can review the results to confirm accuracy.</blockquote><h4>Spelling and Grammar Check</h4><p>Word continuously checks your spelling and grammar as you type, marking potential errors with colored underlines:</p><ul><li><strong>Red wavy underline</strong> — Indicates a possible spelling error. Right-click the word to see suggested corrections, add it to the dictionary, or ignore the suggestion.</li><li><strong>Blue double underline</strong> — Indicates a possible grammar or style issue (such as subject-verb disagreement, passive voice, or informal language). Right-click to see suggestions.</li></ul><p>You can also run a comprehensive review by pressing <strong>F7</strong> or going to <strong>Review > Spelling & Grammar</strong>. This opens the Editor pane, which walks through each issue one at a time. In healthcare documentation, always run a spelling and grammar check before finalizing any document — errors in patient-facing materials undermine your organization's credibility, and errors in clinical documentation can lead to misunderstandings about patient care.</p><p>Be aware that Word's spell checker may not recognize specialized <strong>medical terminology</strong>. Words like <em>tachycardia</em>, <em>hemoglobin</em>, or <em>acetaminophen</em> may be flagged as misspelled even when they are correct. You can add these terms to your <strong>custom dictionary</strong> so Word recognizes them in the future (right-click the term and select \"Add to Dictionary\").</p><h4>The Format Painter</h4><p>The <strong>Format Painter</strong> is one of the most useful — and underused — tools in Word. It copies all formatting from one selection and applies it to another, saving you the time of manually setting font, size, color, spacing, and other attributes for each section of your document.</p><p>To use the Format Painter:</p><ol><li>Select the text that has the formatting you want to copy.</li><li>Select the <strong>Format Painter</strong> button (paintbrush icon) in the Clipboard group on the Home tab.</li><li>Your cursor changes to a paintbrush. Select or drag over the text you want to apply the formatting to.</li></ol><p><strong>Double-click</strong> the Format Painter button to \"lock\" it on, allowing you to apply the same formatting to multiple selections. Press <strong>Esc</strong> or select the Format Painter button again to turn it off. This is invaluable when you need to format multiple headings, labels, or sections in a long healthcare document consistently.</p><h4>Creating a Formatted Patient Information Sheet: Step-by-Step</h4><p>Let us bring all of these formatting skills together with a practical healthcare scenario. Imagine you need to create a patient information sheet about preparing for a blood draw. Here is how you would approach it:</p><ol><li><strong>Set up the document:</strong> Open a blank document. Set the margins to 1 inch (the default). Set the font to Arial 12pt for the body text.</li><li><strong>Create the title:</strong> Type \"Preparing for Your Blood Draw\" and format it as Arial 16pt, Bold, Center-aligned. Use a dark blue font color (#1d6ba6) for a professional healthcare appearance.</li><li><strong>Add the clinic header:</strong> Insert the clinic name and contact information in the document header. Add the clinic logo image if available.</li><li><strong>Write the introduction:</strong> Type a brief introductory paragraph in Arial 12pt, Left-aligned, 1.15 line spacing, explaining the purpose of the handout.</li><li><strong>Add a numbered list:</strong> Type the preparation steps as a numbered list: (1) Drink plenty of water the day before, (2) Wear a short-sleeved shirt, (3) Eat a light meal 1-2 hours before your appointment, (4) Bring your insurance card and photo ID, (5) Arrive 10 minutes early to complete paperwork.</li><li><strong>Add an important notice:</strong> Insert a text box with a warning: \"If you are taking blood-thinning medications, inform the phlebotomist before your draw.\" Format the text box with a light yellow background and a bold red heading.</li><li><strong>Add a table:</strong> Insert a table listing common lab tests, their purposes, and typical fasting requirements.</li><li><strong>Final touches:</strong> Add page numbers in the footer. Run Spelling and Grammar check. Review in Print Preview. Save as both .docx and .pdf.</li></ol><p>By following these steps, you create a professional, formatted document that serves patients effectively and reflects well on your healthcare organization.</p>",
+        "wordCount": 930
+      }
+    ],
+    "activities": [
+      {
+        "type": "knowledge-check",
+        "id": "kc-2-2-1",
+        "title": "Character Formatting for Healthcare Documents",
+        "prompt": "A healthcare office is creating a patient handout for elderly patients with visual impairments. What is the MINIMUM recommended font size for such a document?",
+        "options": [
+          "8pt",
+          "10pt",
+          "12pt",
+          "14pt or larger"
+        ],
+        "correctAnswer": 3,
+        "explanation": "For patients with visual impairments or elderly patients, documents should use 14pt or larger font to ensure readability. Standard business documents typically use 11pt or 12pt, but healthcare documents intended for patients with visual challenges should prioritize accessibility by using larger type sizes. The standard body text size of 11-12pt is the minimum for general audiences.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-2-2-2",
+        "title": "Bulleted vs. Numbered Lists",
+        "prompt": "A medical assistant is creating a document with instructions for patients preparing for surgery. The instructions must be followed in a specific sequence. Which formatting tool is MOST appropriate?",
+        "options": [
+          "Bulleted list",
+          "Numbered list",
+          "Indented paragraphs",
+          "Text boxes"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A numbered list is the correct choice when items must be followed in a specific sequence or order, such as step-by-step surgical preparation instructions. Bulleted lists are used when items have no required order (e.g., a list of supplies). Numbered lists clearly communicate that the order matters, which is critical for patient safety in healthcare procedures.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-2-2-3",
+        "title": "Using Find and Replace",
+        "prompt": "A clinic's name has changed from \"Metro Health Clinic\" to \"Metro Health Partners.\" The office administrator needs to update a 30-page policy manual that references the old name over 50 times. What is the MOST efficient approach?",
+        "options": [
+          "Read through each page and manually change every instance",
+          "Use Find and Replace (Ctrl+H) to replace all instances at once",
+          "Delete the entire document and retype it with the new name",
+          "Use the Format Painter to copy the new name to each location"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Find and Replace (Ctrl+H) is the most efficient tool for this task. You type the old name in the 'Find what' field and the new name in the 'Replace with' field, then select Replace All. Word will update every instance throughout the entire document in seconds. After using Replace All, you should review the results to confirm all replacements were correct. The Format Painter copies formatting, not text content, so it would not help in this situation.",
+        "placement": "end-of-lesson"
+      }
+    ]
+  },
+  "videoResources": [
+    {
+      "title": "Change the Font Size - Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/office/change-the-font-size-1d5d4c25-56b1-4d52-a270-0e19e9da5e64",
+      "duration": "2:00",
+      "placement": "after-section",
+      "sectionId": "section-1"
+    },
+    {
+      "title": "Insert a Table in Word - Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/office/insert-a-table-in-word-a138f745-73ef-4879-b99a-2f3d38be612a",
+      "duration": "3:00",
+      "placement": "after-section",
+      "sectionId": "section-3"
+    },
+    {
+      "title": "Insert Pictures in Word - Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/office/insert-pictures-in-word-3c51edf4-22e1-460a-b372-9329a8724c72",
+      "duration": "3:00",
+      "placement": "after-section",
+      "sectionId": "section-4"
+    },
+    {
+      "title": "Use Find and Replace - Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/office/use-find-and-replace-to-change-text-92f62b9e-5fbb-4d89-a23f-56b0e1e9caa2",
+      "duration": "2:30",
+      "placement": "after-section",
+      "sectionId": "section-6"
+    }
+  ],
+  "metadata": {
+    "totalWordCount": 3980,
+    "estimatedReadingTime": "17 minutes",
+    "bloomsLevel": "Applying",
+    "citations": [
+      "Microsoft. (2026). Change the font size. Retrieved from https://support.microsoft.com/en-us/office/change-the-font-size-1d5d4c25-56b1-4d52-a270-0e19e9da5e64",
+      "Microsoft. (2026). Insert a table in Word. Retrieved from https://support.microsoft.com/en-us/office/insert-a-table-in-word-a138f745-73ef-4879-b99a-2f3d38be612a",
+      "Microsoft. (2026). Insert pictures in Word. Retrieved from https://support.microsoft.com/en-us/office/insert-pictures-in-word-3c51edf4-22e1-460a-b372-9329a8724c72",
+      "Microsoft. (2026). Insert a header or footer. Retrieved from https://support.microsoft.com/en-us/office/insert-a-header-or-footer-b87ee4df-abc1-41f8-995b-b39f6d99c7ed",
+      "Microsoft. (2026). Use Find and Replace to change text. Retrieved from https://support.microsoft.com/en-us/office/use-find-and-replace-to-change-text-92f62b9e-5fbb-4d89-a23f-56b0e1e9caa2",
+      "Microsoft Learn. (2026). Format text with Word. Retrieved from https://learn.microsoft.com/en-us/training/modules/format-text-with-word/"
+    ],
+    "healthcareContext": {
+      "scenariosIncluded": [
+        "Creating a patient information handout about blood draw preparation",
+        "Formatting a clinic weekly hours table with professional styling",
+        "Using Find and Replace to update a clinic name across a policy manual",
+        "Creating a branded patient education document with clinic logo and contact information"
+      ],
+      "applicationsHighlighted": [
+        "Character formatting for patient-facing documents with accessibility considerations",
+        "Tables for clinic schedules, lab test references, and structured healthcare data",
+        "Headers and footers with clinic branding and confidentiality notices",
+        "Spell check with custom dictionary for medical terminology",
+        "Format Painter for consistent formatting across long healthcare documents"
+      ]
+    }
+  }
+}

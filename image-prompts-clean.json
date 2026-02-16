@@ -1,0 +1,133 @@
+{
+  "projectId": "uma-ci2000",
+  "generatedAt": "2026-02-16",
+  "provider": "comfyui",
+  "note": "All prompts TEXT-FREE. Consistent 3D rendered illustration style matching unit-3-header reference. Banner proportions 1280x480.",
+  "aspectRatio": "8:3",
+  "width": 1280,
+  "height": 480,
+  "styleDirective": "3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized characters with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion, clean geometry. Navy #1d6ba6 and teal #00b4d8 color palette with warm gold #f0a030 accents. No text, no words, no letters, no readable content anywhere.",
+
+  "prompts": [
+    {
+      "id": "unit-1-header",
+      "filename": "unit-1-header.png",
+      "type": "hero",
+      "prompt": "Wide panoramic view of a modern healthcare clinic reception area during golden morning hours. Warm natural light streams through large floor-to-ceiling windows. A welcoming curved front desk with sleek monitors glowing with abstract colorful light. Two stylized healthcare workers in navy scrubs walk through the lobby carrying laptop bags. Clean contemporary architecture with light wood panel walls, lush green potted plants, teal upholstered waiting chairs. Monitors on the desk show abstract teal and navy gradient shapes. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized characters with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and teal color palette with warm gold accents. No text, no words, no letters, no readable content anywhere."
+    },
+    {
+      "id": "lesson-1-1-hero",
+      "filename": "lesson-1-1-hero.png",
+      "type": "hero",
+      "prompt": "A stylized healthcare worker in navy scrubs sits at a modern workstation in a bright clinic office. Clean widescreen monitor displays abstract colorful geometric blocks in navy, teal, and gold tones. Light wood desk with wireless keyboard, ergonomic mouse, a small green succulent in a white pot, a hospital badge on a lanyard, and a steaming coffee cup on a teal coaster. Brass desk lamp casts warm directional light. Large window in background shows trees and blue sky. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized character with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and teal color palette with warm gold accents. No text, no words, no letters, no readable screens."
+    },
+    {
+      "id": "lesson-1-2-hero",
+      "filename": "lesson-1-2-hero.png",
+      "type": "hero",
+      "prompt": "Interior of a healthcare office showing a transition from traditional to digital filing. Left side: color-coded file folders in neat rows on open wooden shelving with blue, green, red, and yellow folder tabs. Right side: a modern monitor displaying the same colors mirrored as abstract digital colored blocks. A stylized healthcare administrator in professional attire stands between physical and digital sides, one hand on a folder, other gesturing toward the monitor. Warm overhead pendant lighting. White walls with natural wood trim. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized character with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and teal color palette with warm gold accents. No text, no labels, no readable file names."
+    },
+    {
+      "id": "lesson-1-3-hero",
+      "filename": "lesson-1-3-hero.png",
+      "type": "hero",
+      "prompt": "Modern healthcare break room with a large picture window showing a medical campus with green trees. A stylized healthcare professional in teal scrubs sits at a small round table, laptop open showing warm abstract colorful shapes on screen. Smartphone nearby with a small notification glow. The person types with a slight smile. Contemporary furnishings with a potted fiddle-leaf fig plant and teal accent pillows on a bench seat. Warm natural afternoon golden light fills the space. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized character with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and teal color palette with warm gold accents. No text, no words, no readable screens."
+    },
+    {
+      "id": "unit-2-header",
+      "filename": "unit-2-header.png",
+      "type": "hero",
+      "prompt": "A professional healthcare documentation office with warm amber pendant lighting. Two modern workstations with monitors showing clean abstract layouts of navy and white geometric blocks. Elegantly printed materials arranged on a side table with navy blue decorative borders. A stylized healthcare professional in a white lab coat sits at a desk with one hand on a wireless mouse. Cherry wood bookshelves with medical reference volumes line the back wall. A compact printer sits on a side table. The space is organized and warm. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized character with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and teal color palette with warm gold accents. No text, no words, no readable documents."
+    },
+    {
+      "id": "lesson-2-1-hero",
+      "filename": "lesson-2-1-hero.png",
+      "type": "hero",
+      "prompt": "A stylized healthcare worker in business casual attire sits at a clean modern desk, hands on keyboard, looking at a widescreen monitor. The monitor shows a blank white canvas workspace with abstract navy blue toolbar blocks along the top edge. On the desk: a spiral notepad with squiggly pencil marks, a ceramic mug of colorful pens, and a small cactus in a white pot. Warm brass desk lamp creates directional golden light. The scene conveys creative potential and fresh starts. Light wood desk, clean white walls. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized character with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and teal color palette with warm gold accents. No text, no words, no readable content."
+    },
+    {
+      "id": "lesson-2-2-hero",
+      "filename": "lesson-2-2-hero.png",
+      "type": "hero",
+      "prompt": "Split composition showing a dramatic transformation at a healthcare workstation. Left monitor shows plain unformatted gray blocks stacked vertically. Right monitor shows beautifully structured abstract layout with navy blue header blocks, teal accent lines, organized sections with warm gold highlights. Subtle glowing teal sparkle particles flow between the two screens suggesting the transformation. A stylized healthcare professional in scrubs sits at the desk with hands on a backlit keyboard. Warm overhead lighting, clean white office walls. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized character with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and teal color palette with warm gold accents. No text, no words, no readable content."
+    },
+    {
+      "id": "lesson-2-3-hero",
+      "filename": "lesson-2-3-hero.png",
+      "type": "hero",
+      "prompt": "A healthcare office desktop showing polished printed materials arranged as a professional portfolio display. Materials include a crisp white sheet with a navy blue decorative header band and a healthcare cross symbol, a multi-section page with color-coded abstract blocks, a colorful health education brochure with clean layout. They overlap at attractive angles on a clean white desk with soft shadows. In the background, a stylized healthcare worker in a white coat reviews the materials while a monitor shows abstract colored shapes. Bright overhead lighting with warm desk lamp shadows. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized character with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and warm gold accents. No text, no words, no readable content."
+    },
+    {
+      "id": "unit-3-header",
+      "filename": "unit-3-header.png",
+      "type": "hero",
+      "prompt": "A modern healthcare training room with warm overhead lighting. A large wall-mounted widescreen display shows a professional visual composition with clean abstract design blocks in navy and teal. Several stylized healthcare professionals in mixed attire including navy scrubs, white coats, and business casual are seated around a curved conference table, engaged and attentive. One confident professional stands near the screen gesturing toward the display. Contemporary design with warm light wood accent walls, recessed LED lighting, a glass whiteboard to the side, modern ergonomic chairs in charcoal gray. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized characters with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and teal color palette with warm gold accents. No text, no words, no readable slides."
+    },
+    {
+      "id": "lesson-3-1-hero",
+      "filename": "lesson-3-1-hero.png",
+      "type": "hero",
+      "prompt": "A stylized healthcare educator in business attire sits at a desk building a visual presentation on a widescreen monitor. The screen shows a colorful slide composition with a navy blue abstract header block, teal accent shapes, and a stethoscope image within the layout. A panel on the left shows smaller colorful thumbnail compositions. Colorful sticky notes arranged in a planning pattern on the desk beside a small hand-drawn sketch of layout rectangles. Warm brass desk lamp lighting. Clean modern office with light wood desk and white walls. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized character with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and teal color palette with warm gold accents. No text, no words, no readable content, no bullet points."
+    },
+    {
+      "id": "lesson-3-2-hero",
+      "filename": "lesson-3-2-hero.png",
+      "type": "hero",
+      "prompt": "A modern healthcare training room where a stylized professional in navy scrubs demonstrates multimedia content on a large wall-mounted display. The screen shows abstract geometric shapes including circles, arrows, and rectangular blocks in navy, teal, and warm gold arranged in a flowing process pattern. A circular play button shape and speaker wave icon float near the screen with subtle motion trails. Three stylized colleagues sit at a curved table watching the demonstration. Clean contemporary room with recessed lighting and light wood accent walls. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized characters with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and teal color palette with warm gold accents. No text, no words, no labels."
+    },
+    {
+      "id": "lesson-3-3-hero",
+      "filename": "lesson-3-3-hero.png",
+      "type": "hero",
+      "prompt": "A stylized healthcare professional in business attire stands confidently at a sleek modern podium in a well-lit presentation space. Their laptop sits open showing a warm glow. Behind them, a large wall-mounted display shows a clean professional visual with navy blue abstract blocks and a healthcare image. A small engaged audience of stylized healthcare colleagues in scrubs and white coats sits in modern chairs, some taking notes. Excellent recessed lighting creates a warm professional atmosphere. The presenter makes a confident open-palm gesture. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized characters with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and charcoal tones with warm gold accent lighting. No text, no words, no readable slides."
+    },
+    {
+      "id": "unit-4-header",
+      "filename": "unit-4-header.png",
+      "type": "hero",
+      "prompt": "A healthcare analytics workspace with a dramatic atmosphere. A wide curved ultrawide monitor displays a colorful grid of cells in varying shades of blue, teal, green, coral, and gold creating a beautiful mosaic pattern without any readable content. A secondary tablet nearby shows abstract colorful bars in navy and teal. A stylized healthcare analyst in a white coat sits at the desk with a sleek calculator, medical reference card, and notepad. Dark wood desk accents with warm pendant lighting. Frosted glass wall in the background catches ambient teal light. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized character with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and teal color palette with warm gold accents. No text, no numbers, no readable content."
+    },
+    {
+      "id": "lesson-4-1-hero",
+      "filename": "lesson-4-1-hero.png",
+      "type": "hero",
+      "prompt": "A stylized healthcare data entry clerk in teal scrubs works at a clean modern desk, entering information into a monitor showing a colorful data grid with organized rows and columns of abstract colored cells in navy, teal, white, and light gold. Some cells are filled with soft colored blocks, others remain empty suggesting work in progress. A teal highlight glows on one cell. On the desk: a printed paper log with abstract colored dots representing the transition from paper to digital. Warm oak desk surface with a pen holder and small green plant. Warm desk lamp golden glow. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized character with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and teal color palette. No text, no numbers, no readable data."
+    },
+    {
+      "id": "lesson-4-2-hero",
+      "filename": "lesson-4-2-hero.png",
+      "type": "hero",
+      "prompt": "A stylized healthcare professional in a white lab coat leans in toward a monitor showing an abstract analytical workspace. Colorful cells in a grid pattern glow with conditional highlighting in green and coral-red creating a heat-map visual. Abstract flowing energy lines connect cells suggesting calculations. A teal glowing bar pulses at the top of the screen. The professional is illuminated by the colorful screen glow. Frosted glass whiteboard in background with abstract circles and connecting lines. Warm desk lamp mixing with cool screen glow. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized character with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and teal color palette with warm gold accents. No text, no numbers, no formulas."
+    },
+    {
+      "id": "lesson-4-3-hero",
+      "filename": "lesson-4-3-hero.png",
+      "type": "hero",
+      "prompt": "A stylized healthcare professional in navy scrubs works at a dual-monitor desk in a modern office. The central widescreen monitor shows abstract colorful bar shapes in navy and teal. The secondary monitor displays an abstract document layout with navy header blocks. Glowing teal energy ribbons connect the two monitors suggesting data flowing between them. The professional has one hand on each keyboard. Warm workspace pendant lighting mixing with cool teal screen glow. Dark wood desk surface with organized supplies. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized character with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and teal color palette with warm gold energy highlights. No text, no words, no readable content."
+    },
+    {
+      "id": "unit-5-header",
+      "filename": "unit-5-header.png",
+      "type": "hero",
+      "prompt": "A dramatic healthcare operations center with multiple large curved displays lining the walls showing different colorful abstract visualizations: flowing bar patterns in navy and teal, circular radial compositions in warm gold, dynamic abstract curves with glowing data points, organized grid mosaics of colored cells. A diverse team of five stylized healthcare professionals in mixed attire reviews the displays together, some standing, some seated at a curved command console. Modern futuristic space with blue-tinted LED accent lighting on walls and ceiling mixed with warm pendant lights. Dark polished floors reflect the colorful screen glow. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized characters with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy, teal, and warm gold color palette. No text, no numbers, no readable content."
+    },
+    {
+      "id": "lesson-5-1-hero",
+      "filename": "lesson-5-1-hero.png",
+      "type": "hero",
+      "prompt": "A wall of abstract data visualizations in a healthcare analytics room. Multiple large displays show colorful abstract visuals: vertical bar patterns in varying heights of navy and teal, a circular donut composition in warm gold and coral segments, flowing curved lines in multiple colors. A stylized healthcare analyst in business casual stands before the wall pointing confidently at a key visual element, illuminated by the colorful display glow. Some visualizations on screens, others as large framed printed panels. Warm professional recessed lighting mixing with display glow. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized character with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy and teal color palette with warm gold accents. No text, no numbers, no axis labels, no readable content."
+    },
+    {
+      "id": "lesson-5-2-hero",
+      "filename": "lesson-5-2-hero.png",
+      "type": "hero",
+      "prompt": "A modern healthcare IT room where stylized professionals at workstations interact with a large holographic-style network visualization floating above a central circular table. The visualization shows a large glowing navy blue central node surrounded by a teal aura, with six smaller gold, coral, and teal nodes connected by flowing teal energy lines forming an interconnected web. Each satellite node contains a unique geometric shape. Two stylized healthcare workers in scrubs and business attire stand at the table examining the network. Clean modern room with dark surfaces and ambient blue-teal lighting. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized characters with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. Navy, teal, and warm gold color palette. No text, no labels, no readable content."
+    },
+    {
+      "id": "lesson-5-3-hero",
+      "filename": "lesson-5-3-hero.png",
+      "type": "hero",
+      "prompt": "A confident stylized healthcare professional in business attire works at a large curved ultrawide monitor displaying an organized colorful grid with abstract conditional formatting in green, teal, navy, coral, and gold creating a vibrant mosaic pattern. The professional sits in an ergonomic chair with confident posture showing mastery. In the background: subtle visual references from previous weeks appear as decorative elements including a small stack of formatted papers, a framed visual composition on the wall, and colorful grid thumbnails on a secondary monitor. Warm confident lighting from a large window and desk lamp. 3D rendered digital illustration, smooth clean surfaces, Pixar-quality stylized character with simplified features, modern architectural visualization, warm professional lighting, soft ambient occlusion. All course colors: navy, teal, warm gold, coral. No text, no numbers, no readable content."
+    }
+  ]
+}

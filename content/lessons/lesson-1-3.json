@@ -1,0 +1,327 @@
+{
+  "lessonId": "lesson-1-3",
+  "moduleId": "unit-1",
+  "title": "Web Browsers, Internet Research & Professional Email",
+  "duration": 90,
+  "deliveryMode": "async",
+  "objectives": [
+    "Apply effective internet search techniques to locate healthcare information efficiently (CO-3)",
+    "Evaluate the credibility and reliability of online health information sources (CO-3)",
+    "Compose and send professional emails with attachments using Microsoft Outlook (CO-7)",
+    "Use the Outlook calendar to create appointments and schedule meetings (CO-7)"
+  ],
+  "sourceChunks": [
+    {
+      "source": "https://support.microsoft.com/en-us/microsoft-edge",
+      "sections": [
+        "Microsoft Edge overview",
+        "Browser features",
+        "Privacy and security"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/basic-tasks-in-outlook-192eb102-2ee2-4049-b7f5-aa0eb4231fbb",
+      "sections": [
+        "Reading email",
+        "Creating email",
+        "Calendar basics",
+        "Contacts"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/create-and-send-email-in-outlook-305a4415-38d0-4481-a77f-3e4c8b856857",
+      "sections": [
+        "Composing email",
+        "Adding attachments",
+        "Formatting options",
+        "CC and BCC"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/create-or-schedule-an-appointment-in-outlook-be84396a-0903-4e25-b31c-1c99ce0dacf2",
+      "sections": [
+        "Creating appointments",
+        "Scheduling meetings",
+        "Calendar views",
+        "Reminders"
+      ]
+    },
+    {
+      "source": "https://learn.microsoft.com/en-us/training/modules/get-started-with-outlook/",
+      "sections": [
+        "Outlook basics",
+        "Email management",
+        "Calendar management"
+      ]
+    }
+  ],
+  "content": {
+    "sections": [
+      {
+        "id": "section-1",
+        "type": "text",
+        "title": "Web Browser Fundamentals for Healthcare Professionals",
+        "content": "<p>A <strong>web browser</strong> is the application you use to access websites and web-based applications on the internet. In a healthcare setting, you rely on web browsers constantly &mdash; to access cloud-based EHR systems, look up drug interactions, complete online training modules, check insurance eligibility portals, and stay current with medical guidelines. Understanding how to use a browser effectively is a foundational digital literacy skill.</p><h4>What Is a Web Browser?</h4><p>A web browser is a software application that retrieves and displays web pages from the internet. When you type a web address (URL) into the browser's address bar or click a link, the browser sends a request to a web server, downloads the page content, and renders it on your screen. The most common web browsers include:</p><ul><li><strong>Microsoft Edge</strong> &ndash; The default browser in Windows 11, built on the Chromium engine. Edge is the browser you will most likely encounter on healthcare workstations because it integrates seamlessly with Microsoft 365 and Windows security features.</li><li><strong>Google Chrome</strong> &ndash; The most widely used browser worldwide, known for speed and extensive extension library.</li><li><strong>Mozilla Firefox</strong> &ndash; An open-source browser valued for its privacy features.</li><li><strong>Apple Safari</strong> &ndash; The default browser on Mac and iOS devices.</li></ul><h4>Key Browser Components</h4><p>Regardless of which browser you use, the interface follows a standard layout:</p><ul><li><strong>Address bar (URL bar)</strong> &ndash; Located at the top of the window. Type a web address (e.g., <em>www.cdc.gov</em>) to navigate directly to a site, or type search terms to perform a web search.</li><li><strong>Tabs</strong> &ndash; Each open web page appears as a tab at the top of the browser. You can open multiple tabs simultaneously &mdash; for example, the EHR in one tab, a drug reference site in another, and your email in a third. To open a new tab, press <strong>Ctrl+T</strong>.</li><li><strong>Back and Forward buttons</strong> &ndash; Navigate between pages you have already visited in the current tab.</li><li><strong>Refresh button</strong> &ndash; Reloads the current page. Useful when a web application is not displaying updated information.</li><li><strong>Bookmarks (Favorites) bar</strong> &ndash; A toolbar where you can save shortcuts to frequently visited websites. In a healthcare setting, useful bookmarks might include the EHR login page, insurance verification portals, CDC guidelines, and your organization's intranet.</li><li><strong>Settings menu</strong> &ndash; Usually represented by three dots or lines in the upper-right corner. Provides access to browser settings, history, downloads, and extensions.</li></ul><h4>Microsoft Edge Features for Healthcare</h4><p>As the default Windows browser, Microsoft Edge offers several features particularly useful in healthcare environments:</p><ul><li><strong>Built-in PDF viewer</strong> &ndash; Opens PDF files directly in the browser, which is convenient for viewing lab results, insurance documents, and clinical guidelines without needing a separate application.</li><li><strong>Collections</strong> &ndash; A built-in tool for organizing web content into themed groups. A healthcare professional could create collections for &quot;Continuing Education Resources,&quot; &quot;Drug Interaction References,&quot; or &quot;HIPAA Compliance Updates.&quot;</li><li><strong>Immersive Reader</strong> &ndash; Strips away ads and distractions from web articles, presenting clean, readable text. Helpful when reading lengthy clinical guidelines or research summaries.</li><li><strong>Vertical tabs</strong> &ndash; Displays tabs as a list on the side of the window instead of across the top, making it easier to manage many open tabs.</li><li><strong>Integration with Microsoft 365</strong> &ndash; Edge connects seamlessly with your Microsoft 365 account, providing quick access to recent Office documents, Outlook email, and OneDrive files from the browser's new tab page.</li></ul><blockquote><strong>Healthcare Connection:</strong> A clinical coordinator who routinely accesses the CDC vaccination schedules, CMS regulatory updates, and the organization's online policy manual can bookmark all three sites and arrange them in Edge's Favorites bar for one-click access throughout the workday.</blockquote>",
+        "wordCount": 620
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "title": "Effective Internet Search Techniques",
+        "content": "<p>The internet contains billions of web pages, and knowing how to search efficiently separates a productive healthcare professional from one who wastes valuable time scrolling through irrelevant results. Whether you are looking up a medication's side effects, finding a CMS policy update, or researching best practices for patient intake workflows, strong search skills help you find accurate information quickly.</p><h4>Basic Search Strategies</h4><p>Most people type a few words into a search engine and hope for the best. With a few simple techniques, you can dramatically improve your results:</p><ul><li><strong>Use specific keywords</strong> &ndash; Instead of searching <em>&quot;blood pressure,&quot;</em> search <em>&quot;normal blood pressure range adults 2026 guidelines.&quot;</em> More specific queries return more relevant results.</li><li><strong>Use quotation marks for exact phrases</strong> &ndash; Placing a phrase in quotes forces the search engine to find that exact sequence of words. For example, <em>&quot;hand hygiene compliance rates&quot;</em> returns results about that specific topic rather than pages that happen to contain those words separately.</li><li><strong>Use the minus sign to exclude terms</strong> &ndash; If your results include irrelevant content, add a minus sign before a term to exclude it. For example, <em>HIPAA training -vendor -sales</em> filters out commercial vendor pages.</li><li><strong>Use site: to search within a specific website</strong> &ndash; To search only within a trusted source, use the <em>site:</em> operator. For example, <em>site:cdc.gov influenza vaccination schedule</em> returns only CDC pages about flu vaccination schedules.</li><li><strong>Use filetype: to find specific document types</strong> &ndash; If you need a PDF form or Excel template, add <em>filetype:pdf</em> or <em>filetype:xlsx</em> to your search. For example, <em>OSHA bloodborne pathogens training filetype:pdf</em> finds downloadable PDF training materials.</li></ul><h4>Advanced Search Strategies for Healthcare Research</h4><p>When researching clinical topics or regulatory requirements, additional techniques can refine your results:</p><ul><li><strong>Include the year</strong> &ndash; Healthcare guidelines change frequently. Adding the current year (e.g., <em>2026</em>) helps ensure you find current information rather than outdated guidelines.</li><li><strong>Search authoritative domains</strong> &ndash; Use <em>site:.gov</em> for government sources, <em>site:.edu</em> for academic sources, or <em>site:.org</em> for established organizations. This is especially important for healthcare topics where misinformation is common.</li><li><strong>Use Boolean operators</strong> &ndash; <em>AND</em> narrows results (both terms must appear), <em>OR</em> broadens results (either term can appear). For example, <em>telehealth regulations (Florida OR California) 2026</em> finds telehealth rules for either state.</li><li><strong>Check Google Scholar</strong> &ndash; For evidence-based clinical information, <em>scholar.google.com</em> searches academic and peer-reviewed publications specifically.</li></ul><blockquote><strong>Healthcare Connection:</strong> A health information technician researching updated ICD-10 coding guidelines can use the search <em>site:cms.gov ICD-10 coding updates 2026 filetype:pdf</em> to find official CMS documents in PDF format, bypassing thousands of irrelevant commercial results.</blockquote>",
+        "wordCount": 460
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "title": "Evaluating Online Health Information: The CRAAP Test",
+        "content": "<p>Not all information on the internet is accurate, current, or trustworthy. This is especially critical in healthcare, where acting on unreliable information can compromise patient safety, lead to compliance violations, or result in poor clinical decisions. Healthcare professionals must develop the skill of <strong>critically evaluating</strong> every online source before relying on it.</p><h4>Why Source Evaluation Matters in Healthcare</h4><p>The internet hosts an enormous volume of health information, ranging from peer-reviewed research published by the National Institutes of Health to unverified blog posts and social media claims. A 2023 study published in the <em>Journal of Medical Internet Research</em> found that nearly 40% of health-related content on social media platforms contained inaccurate or misleading information. In a professional healthcare setting, using unverified information could mean:</p><ul><li>Providing patients with incorrect health education</li><li>Following outdated clinical protocols</li><li>Violating regulatory requirements based on superseded guidelines</li><li>Making billing or coding decisions based on inaccurate information</li></ul><h4>The CRAAP Test Framework</h4><p>The <strong>CRAAP Test</strong> is a widely used evaluation framework developed by librarians at California State University, Chico. It provides five criteria for assessing the reliability of any information source. The acronym stands for <strong>Currency, Relevance, Authority, Accuracy,</strong> and <strong>Purpose</strong>.</p><ul><li><strong>Currency</strong> &ndash; <em>When was the information published or last updated?</em> Healthcare information changes rapidly. A medication dosing guideline from 2018 may have been superseded by updated recommendations. Always check the publication date and look for the most recent version. For clinical topics, prefer sources updated within the past 1-2 years.</li><li><strong>Relevance</strong> &ndash; <em>Does the information relate to your specific question or need?</em> A general health article written for consumers may not contain the depth or specificity needed for a professional healthcare task. Evaluate whether the content matches your intended audience and purpose.</li><li><strong>Authority</strong> &ndash; <em>Who wrote or published the information? What are their credentials?</em> Look for content authored by medical professionals, published by recognized institutions (hospitals, universities, government agencies), or appearing in peer-reviewed journals. Check the &quot;About&quot; page of websites to verify organizational credibility.</li><li><strong>Accuracy</strong> &ndash; <em>Is the information supported by evidence? Can it be verified elsewhere?</em> Reliable health information cites its sources, references clinical studies, and aligns with established medical guidelines. If a claim seems unusual, cross-reference it with authoritative sources like the CDC, WHO, or peer-reviewed journals.</li><li><strong>Purpose</strong> &ndash; <em>Why does this information exist? What is the author's intention?</em> Evaluate whether the content is designed to inform, educate, persuade, sell, or entertain. Healthcare information on a pharmaceutical company's website, for example, may be accurate but biased toward promoting their products. Academic and government sources typically have an educational purpose with less commercial bias.</li></ul>",
+        "wordCount": 430
+      },
+      {
+        "id": "table-1",
+        "type": "table",
+        "title": "The CRAAP Test: Evaluating Online Health Information",
+        "sectionId": "section-3",
+        "placement": "after-section",
+        "table": {
+          "headers": [
+            "Criterion",
+            "Key Question",
+            "Green Flags (Trustworthy)",
+            "Red Flags (Unreliable)"
+          ],
+          "rows": [
+            [
+              "Currency",
+              "When was it published or updated?",
+              "Published within the past 1-2 years; date clearly displayed; regular updates noted",
+              "No publication date; content is 5+ years old; references outdated guidelines"
+            ],
+            [
+              "Relevance",
+              "Does it address your specific need?",
+              "Matches your professional context; appropriate depth and detail; intended for healthcare audience",
+              "Too general or too narrow; written for consumers when you need clinical detail; off-topic"
+            ],
+            [
+              "Authority",
+              "Who wrote or published it?",
+              "Author credentials listed (MD, RN, PhD); published by .gov, .edu, or recognized institution; editorial review process",
+              "No author identified; unknown website; no credentials; personal blog or social media"
+            ],
+            [
+              "Accuracy",
+              "Is it supported by evidence?",
+              "Cites peer-reviewed studies; aligns with established guidelines (CDC, WHO); data and statistics sourced",
+              "No citations or references; contains grammatical errors; makes extraordinary claims without evidence"
+            ],
+            [
+              "Purpose",
+              "Why was it created?",
+              "Educational or informational intent; non-commercial; balanced presentation of evidence",
+              "Selling a product or service; strong emotional language; political agenda; one-sided presentation"
+            ]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "table-2",
+        "type": "table",
+        "title": "Reliable vs. Unreliable Health Information Sources",
+        "sectionId": "section-3",
+        "placement": "after-section",
+        "table": {
+          "headers": [
+            "Reliable Sources",
+            "Domain / Access",
+            "Unreliable Sources",
+            "Why They Are Risky"
+          ],
+          "rows": [
+            [
+              "Centers for Disease Control (CDC)",
+              "cdc.gov",
+              "Personal health blogs",
+              "No editorial review; author credentials unverified; may promote unproven remedies"
+            ],
+            [
+              "National Institutes of Health (NIH)",
+              "nih.gov",
+              "Social media health posts",
+              "Algorithms prioritize engagement over accuracy; misinformation spreads rapidly"
+            ],
+            [
+              "World Health Organization (WHO)",
+              "who.int",
+              "Wikipedia (for clinical decisions)",
+              "Anyone can edit; useful for general overview but not reliable for clinical protocols"
+            ],
+            [
+              "PubMed / Peer-reviewed journals",
+              "pubmed.ncbi.nlm.nih.gov",
+              "Online forums and Q&A sites",
+              "Anecdotal information from non-professionals; no quality control"
+            ],
+            [
+              "CMS / Medicare.gov",
+              "cms.gov",
+              "Sponsored search results and ads",
+              "Paid placements designed to sell products or services, not to inform objectively"
+            ],
+            [
+              "Professional associations (AMA, ANA)",
+              ".org domains",
+              "News headlines without full articles",
+              "Headlines often oversimplify or sensationalize; always read the full article and check sources"
+            ]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "title": "Getting Started with Microsoft Outlook: Email Management",
+        "content": "<p>Transitioning from internet research to professional communication, we now turn to <strong>Microsoft Outlook</strong> &mdash; the email, calendar, and contact management application in Microsoft 365. In healthcare, email is a primary communication channel for non-clinical correspondence: coordinating with colleagues, communicating with insurance companies, sending referral information, sharing reports with supervisors, and managing administrative workflows.</p><h4>The Outlook Interface</h4><p>When you open Microsoft Outlook, you will see several key areas:</p><ul><li><strong>Navigation pane (left side)</strong> &ndash; Lists your email folders: Inbox, Sent Items, Drafts, Deleted Items, and any custom folders you create. You can create folders to organize emails by project, department, or topic &mdash; for example, &quot;Insurance Inquiries,&quot; &quot;Staff Scheduling,&quot; or &quot;Training Notifications.&quot;</li><li><strong>Message list (center)</strong> &ndash; Shows the emails in the currently selected folder, with the newest messages at the top. Each entry displays the sender's name, subject line, a preview of the first few lines, and the date/time received.</li><li><strong>Reading pane (right side)</strong> &ndash; Displays the full content of the selected email without opening it in a separate window. This split-view layout lets you browse and read messages quickly.</li><li><strong>Ribbon or command bar (top)</strong> &ndash; Provides buttons for common actions: New Email, Reply, Reply All, Forward, Delete, and more.</li><li><strong>Navigation icons (bottom left)</strong> &ndash; Quick switches between Mail, Calendar, People (contacts), and Tasks views.</li></ul><h4>Reading and Organizing Email</h4><p>When a new email arrives in your Inbox, Outlook displays it in <strong>bold</strong> to indicate it is unread. After reading it, you should decide on an action:</p><ul><li><strong>Reply</strong> immediately if a quick response is needed.</li><li><strong>Flag</strong> the message for follow-up if it requires action but not immediately (select the flag icon next to the message).</li><li><strong>Move</strong> the message to an appropriate folder for organized reference (drag it to a folder in the navigation pane, or right-click and select Move).</li><li><strong>Delete</strong> the message if no further action is needed and it does not need to be retained.</li></ul><p>Developing a habit of processing your inbox regularly &mdash; rather than letting hundreds of unread messages accumulate &mdash; is essential for staying organized in a busy healthcare office. Many professionals use the <strong>&quot;Two-Minute Rule&quot;</strong>: if an email can be handled in two minutes or less, deal with it immediately; otherwise, flag it and schedule time to address it later.</p><h4>Composing and Sending Email</h4><p>To create a new email in Outlook:</p><ol><li>Select <strong>New Email</strong> (or press <strong>Ctrl+N</strong>).</li><li>In the <strong>To</strong> field, type the recipient's email address. Outlook will suggest contacts from your address book as you type.</li><li>Use the <strong>Cc</strong> (Carbon Copy) field to include people who should be informed but are not the primary recipient. Use <strong>Bcc</strong> (Blind Carbon Copy) when recipients should not see each other's email addresses &mdash; for example, when sending a mass notification to patients.</li><li>Type a clear, specific <strong>Subject line</strong>. In healthcare, a good subject line might be: &quot;Patient Referral &ndash; PT10452 &ndash; Cardiology Consult Request&quot; rather than &quot;Question&quot; or &quot;Please read.&quot;</li><li>Compose your message in the <strong>body</strong> area using professional formatting.</li><li>To attach a file, select the <strong>Attach File</strong> button (paperclip icon) and browse for the document on your computer or OneDrive.</li><li>Select <strong>Send</strong> when your message is complete.</li></ol><blockquote><strong>Healthcare Connection:</strong> According to Microsoft's Outlook documentation, the Cc and Bcc fields serve different purposes. In healthcare, Bcc is particularly important when emailing multiple patients (e.g., appointment reminders or clinic announcements), as it protects patient email addresses from being visible to other recipients &mdash; an important HIPAA consideration.</blockquote>",
+        "wordCount": 640
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "title": "Professional Email Etiquette in Healthcare",
+        "content": "<p>Email in a healthcare setting is a professional communication tool, and the messages you send reflect on both you and your organization. Unlike casual text messages or social media posts, professional emails must be clear, courteous, and appropriately formal. Poor email communication can lead to misunderstandings, delayed responses, and a negative impression on colleagues, supervisors, and external partners.</p><h4>Essential Elements of a Professional Healthcare Email</h4><p>Every professional email should include these elements:</p><ul><li><strong>Clear subject line</strong> &ndash; Summarize the email's purpose in 5-10 words. Include relevant identifiers when appropriate (patient ID, date, department). Examples: &quot;Staff Meeting Agenda &ndash; February 20, 2026,&quot; &quot;Insurance Verification Request &ndash; PT10452,&quot; &quot;HIPAA Training Completion Confirmation.&quot;</li><li><strong>Professional greeting</strong> &ndash; Begin with a greeting appropriate to the relationship. For a supervisor or external contact: &quot;Dear Dr. Martinez,&quot; or &quot;Good morning, Ms. Chen.&quot; For a familiar colleague: &quot;Hello, Sarah,&quot; or &quot;Hi, Team.&quot; Never begin a professional email with just the person's name or no greeting at all.</li><li><strong>Concise body</strong> &ndash; State the purpose of the email in the first sentence. Provide necessary details in organized paragraphs or bullet points. Keep the message focused on one topic when possible.</li><li><strong>Clear call to action</strong> &ndash; If you need the recipient to do something, state it explicitly. &quot;Please review the attached schedule and confirm your availability by Friday, February 21&quot; is much clearer than &quot;Let me know what you think.&quot;</li><li><strong>Professional closing</strong> &ndash; End with an appropriate sign-off such as &quot;Thank you,&quot; &quot;Best regards,&quot; or &quot;Sincerely,&quot; followed by your full name and contact information.</li><li><strong>Email signature</strong> &ndash; Include your name, title, department, phone number, and organization. Many healthcare organizations have a standardized email signature format that all employees must use.</li></ul><h4>Common Email Mistakes in Healthcare Settings</h4><p>Avoid these frequently observed errors:</p><ul><li><strong>Vague subject lines</strong> &ndash; &quot;Hi,&quot; &quot;Question,&quot; &quot;Urgent,&quot; or blank subject lines make emails hard to find later and may be flagged as spam.</li><li><strong>Reply All misuse</strong> &ndash; Only use Reply All when every recipient genuinely needs to see your response. Replying &quot;Thanks!&quot; to an all-staff email clutters everyone's inbox.</li><li><strong>Unprofessional tone</strong> &ndash; Avoid slang, text abbreviations (u, ur, thx, lol), excessive exclamation marks, or ALL CAPS (which reads as shouting). Maintain a courteous, professional tone even when frustrated.</li><li><strong>Sending PHI via unencrypted email</strong> &ndash; Protected Health Information should never be sent through regular email unless your organization has an encrypted email system in place. Always follow your organization's HIPAA email policy.</li><li><strong>Forgetting attachments</strong> &ndash; If you mention an attachment in your email, double-check that you actually attached it before selecting Send. Outlook will often prompt you if it detects the word &quot;attached&quot; in your message without a file attached.</li><li><strong>Emotional responses</strong> &ndash; Never send an email when angry or upset. Draft the message, save it, and review it after cooling down. In healthcare's high-stress environment, this simple practice prevents regrettable communications.</li></ul><blockquote><strong>Healthcare Connection:</strong> Imagine a medical assistant who sends a referral email to a specialist's office with the subject line &quot;patient&quot; and no greeting, misspells the specialist's name, and forgets to attach the required documents. This unprofessional communication could delay the patient's care and damage the clinic's professional reputation. Clear, well-structured emails are a fundamental healthcare workplace skill.</blockquote>",
+        "wordCount": 570
+      },
+      {
+        "id": "section-6",
+        "type": "text",
+        "title": "Outlook Calendar: Scheduling and Time Management",
+        "content": "<p>Beyond email, Microsoft Outlook includes a powerful <strong>calendar</strong> feature that healthcare professionals use to manage appointments, schedule meetings, set reminders, and coordinate across departments. In a healthcare setting, effective calendar management supports punctual patient care, efficient staff coordination, and timely completion of administrative tasks.</p><h4>Accessing the Calendar</h4><p>To switch from email to the calendar view, select the <strong>Calendar icon</strong> at the bottom of the navigation pane (it looks like a small calendar). The calendar opens showing your scheduled events. You can switch between several views:</p><ul><li><strong>Day view</strong> &ndash; Shows a single day broken into hourly time slots. Best for seeing detailed daily schedules.</li><li><strong>Work Week view</strong> &ndash; Shows Monday through Friday. The default and most commonly used view in healthcare settings.</li><li><strong>Week view</strong> &ndash; Shows all seven days including weekends. Useful for staff who work weekend shifts.</li><li><strong>Month view</strong> &ndash; Provides a high-level overview of the entire month. Good for planning ahead and identifying busy periods.</li></ul><h4>Creating an Appointment</h4><p>An <strong>appointment</strong> is a scheduled block of time on your calendar that does not involve inviting other people. To create an appointment:</p><ol><li>In the calendar view, <strong>double-click</strong> the desired date and time slot, or select <strong>New Appointment</strong> in the ribbon.</li><li>Enter a <strong>Subject</strong> (e.g., &quot;Complete HIPAA Annual Training Module&quot;).</li><li>Set the <strong>Start time</strong> and <strong>End time</strong>.</li><li>Optionally add a <strong>Location</strong> (e.g., &quot;Conference Room B&quot; or &quot;Online &ndash; Teams Link&quot;).</li><li>Add <strong>Notes</strong> in the body area for any relevant details.</li><li>Set a <strong>Reminder</strong> to alert you before the appointment. The default is 15 minutes, but you can change it to 5 minutes, 30 minutes, 1 hour, 1 day, or any custom interval.</li><li>Select <strong>Save &amp; Close</strong>.</li></ol><h4>Scheduling a Meeting</h4><p>A <strong>meeting</strong> is like an appointment but includes inviting other people. When you create a meeting, Outlook sends email invitations to attendees, who can accept, tentatively accept, or decline. To schedule a meeting:</p><ol><li>Select <strong>New Meeting</strong> in the ribbon (or press <strong>Ctrl+Shift+Q</strong>).</li><li>In the <strong>To</strong> field, add the email addresses of the people you want to invite.</li><li>Enter the <strong>Subject</strong>, <strong>Location</strong>, <strong>Start time</strong>, and <strong>End time</strong>.</li><li>Use the <strong>Scheduling Assistant</strong> to view attendees' availability. Outlook displays each person's free/busy status in a timeline, making it easy to find a time that works for everyone. This is extremely valuable in healthcare organizations where staff have rotating schedules and limited availability.</li><li>Add a message in the body with the meeting agenda or relevant information.</li><li>Select <strong>Send</strong> to deliver the invitation.</li></ol><h4>Recurring Events</h4><p>Many healthcare activities happen on a regular schedule: weekly staff meetings, monthly safety huddles, quarterly compliance trainings, annual performance reviews. Instead of creating these events individually each time, you can set an event as <strong>recurring</strong>:</p><ol><li>Create an appointment or meeting as usual.</li><li>Select <strong>Recurrence</strong> in the ribbon.</li><li>Set the pattern: daily, weekly (select specific days), monthly, or yearly.</li><li>Set the range: no end date, end after a specific number of occurrences, or end by a specific date.</li><li>Select <strong>OK</strong>, then save or send the event.</li></ol><h4>Calendar Best Practices for Healthcare Professionals</h4><p>Effective calendar management in a healthcare setting includes these practices:</p><ul><li><strong>Block time for focused work</strong> &ndash; Schedule &quot;busy&quot; blocks for tasks that require concentration, such as completing patient documentation or processing insurance claims. This prevents colleagues from scheduling meetings during your productive hours.</li><li><strong>Use color categories</strong> &ndash; Outlook allows you to assign color categories to calendar events. You might use blue for patient-related tasks, green for training, yellow for administrative meetings, and red for deadlines. This visual coding makes your schedule easier to scan at a glance.</li><li><strong>Set appropriate reminders</strong> &ndash; Use longer reminders (1 day or more) for events requiring preparation, and shorter reminders (15 minutes) for routine meetings. For critical deadlines like license renewal dates or compliance training due dates, set multiple reminders.</li><li><strong>Share your calendar</strong> &ndash; In Outlook, you can share your calendar with colleagues so they can see your availability. This is standard practice in many healthcare offices and facilitates scheduling across departments.</li><li><strong>Keep your calendar current</strong> &ndash; If a meeting is canceled or rescheduled, update your calendar immediately. An inaccurate calendar is worse than no calendar at all because it provides false information about your availability.</li></ul><blockquote><strong>Healthcare Connection:</strong> A clinic office manager uses the Outlook Scheduling Assistant to coordinate a mandatory infection control training session for 15 staff members who work different shifts. By viewing everyone's free/busy status, the manager quickly identifies two possible time slots where all staff are available, sends the meeting invitation, and receives RSVPs directly in Outlook &mdash; all without a single phone call or paper sign-up sheet.</blockquote>",
+        "wordCount": 830
+      }
+    ],
+    "activities": [
+      {
+        "type": "knowledge-check",
+        "id": "kc-1-3-1",
+        "title": "Internet Search Techniques",
+        "prompt": "A health information technician needs to find the official 2026 ICD-10 coding guidelines published by CMS in PDF format. Which search query would be MOST effective?",
+        "options": [
+          "ICD-10 coding guidelines",
+          "site:cms.gov ICD-10 coding guidelines 2026 filetype:pdf",
+          "how to code ICD-10 for beginners",
+          "ICD-10 updates download free"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The search query site:cms.gov ICD-10 coding guidelines 2026 filetype:pdf uses three advanced techniques: the site: operator restricts results to the official CMS government website, adding 2026 ensures current results, and filetype:pdf finds downloadable PDF documents. This combination dramatically narrows the results to exactly what the technician needs, bypassing thousands of irrelevant commercial results.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-1-3-2",
+        "title": "Evaluating Health Information Sources",
+        "prompt": "A medical assistant finds an article online about a new treatment protocol. The article has no author listed, no publication date, and the website sells supplements related to the treatment. According to the CRAAP Test, which criteria does this source FAIL?",
+        "options": [
+          "Currency and Relevance only",
+          "Authority, Accuracy, and Purpose",
+          "Currency, Authority, and Purpose",
+          "All five CRAAP criteria"
+        ],
+        "correctAnswer": 2,
+        "explanation": "This source fails Currency (no publication date, so timeliness cannot be verified), Authority (no author listed, so credentials cannot be evaluated), and Purpose (the website sells supplements related to the treatment, indicating a commercial bias rather than objective information). Without more details about the content itself, we cannot definitively assess Relevance or Accuracy from the information given, but the three identified failures are sufficient to classify this as an unreliable source.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-1-3-3",
+        "title": "Professional Email Composition",
+        "prompt": "A front-desk coordinator needs to email a specialist's office to request a consultation for a patient. Which subject line follows professional email etiquette for healthcare communication?",
+        "options": [
+          "hi",
+          "URGENT!!! Need appointment!!!",
+          "Consultation Request - PT10452 - Cardiology - Dr. Ramirez",
+          "question about a patient"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The subject line 'Consultation Request - PT10452 - Cardiology - Dr. Ramirez' follows professional email etiquette by clearly stating the purpose (consultation request), including a patient identifier (PT10452 rather than the patient's name for HIPAA compliance), specifying the specialty, and naming the requesting physician. This subject line helps the recipient prioritize and file the email appropriately. The other options are too vague, use excessive punctuation, or lack identifying information.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-1-3-4",
+        "title": "Outlook Calendar Management",
+        "prompt": "An office manager needs to schedule a mandatory monthly safety huddle for the entire clinical staff on the first Tuesday of every month for the rest of the year. What is the MOST efficient way to set this up in Outlook?",
+        "options": [
+          "Create a separate meeting invitation for each month individually",
+          "Send an email asking everyone to mark their own calendars",
+          "Create one meeting with a monthly recurrence pattern and invite all clinical staff",
+          "Post a paper sign-up sheet in the break room"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Creating one meeting with a monthly recurrence pattern is the most efficient approach. Outlook's Recurrence feature lets you set a meeting to repeat on the first Tuesday of each month with a single setup. The meeting invitation is sent once, and all occurrences appear on every attendee's calendar automatically. This eliminates the need to create 10+ individual meetings and ensures consistency. Attendees receive calendar reminders and can respond with their availability for each occurrence.",
+        "placement": "end-of-lesson"
+      }
+    ]
+  },
+  "videoResources": [
+    {
+      "title": "Outlook Tutorial for Beginners",
+      "url": "https://www.youtube.com/watch?v=4e_ghbyXcJ0",
+      "source": "Kevin Stratvert",
+      "duration": "20:00",
+      "placement": "after-section",
+      "sectionId": "section-2"
+    },
+    {
+      "title": "Top 20 Microsoft Outlook Tips and Tricks",
+      "url": "https://www.youtube.com/watch?v=edABo0VnHK8",
+      "source": "Kevin Stratvert",
+      "duration": "15:00",
+      "placement": "after-section",
+      "sectionId": "section-4"
+    }
+  ],
+  "metadata": {
+    "totalWordCount": 4200,
+    "estimatedReadingTime": "18 minutes",
+    "bloomsLevel": "Applying",
+    "citations": [
+      "Microsoft. (2026). Microsoft Edge help and learning. Retrieved from https://support.microsoft.com/en-us/microsoft-edge",
+      "Microsoft. (2026). Basic tasks in Outlook. Retrieved from https://support.microsoft.com/en-us/office/basic-tasks-in-outlook-192eb102-2ee2-4049-b7f5-aa0eb4231fbb",
+      "Microsoft. (2026). Create and send email in Outlook. Retrieved from https://support.microsoft.com/en-us/office/create-and-send-email-in-outlook-305a4415-38d0-4481-a77f-3e4c8b856857",
+      "Microsoft. (2026). Create or schedule an appointment in Outlook. Retrieved from https://support.microsoft.com/en-us/office/create-or-schedule-an-appointment-in-outlook-be84396a-0903-4e25-b31c-1c99ce0dacf2",
+      "Microsoft. (2026). Get started with Outlook. Retrieved from https://learn.microsoft.com/en-us/training/modules/get-started-with-outlook/"
+    ],
+    "healthcareContext": {
+      "scenariosIncluded": [
+        "Clinical coordinator bookmarking CDC vaccination schedules and CMS updates in Edge",
+        "Health information technician searching for official ICD-10 coding guidelines using advanced search operators",
+        "Medical assistant evaluating an online health article using the CRAAP Test",
+        "Front-desk coordinator sending a professional referral email to a specialist office",
+        "Clinic office manager using Scheduling Assistant to coordinate mandatory staff training",
+        "Billing specialist using Bcc to protect patient email addresses in mass communications"
+      ],
+      "applicationsHighlighted": [
+        "Microsoft Edge browser features for healthcare workflows",
+        "Advanced search techniques for finding healthcare regulations and guidelines",
+        "CRAAP Test for evaluating online health information credibility",
+        "Microsoft Outlook email composition and management",
+        "Professional email etiquette and HIPAA email considerations",
+        "Outlook Calendar for appointments, meetings, and recurring events",
+        "Scheduling Assistant for coordinating multi-staff availability"
+      ]
+    }
+  }
+}

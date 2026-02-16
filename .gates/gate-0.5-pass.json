@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "timestamp": "2026-02-16T16:13:00.148Z",
+  "checks": [
+    {
+      "name": "Strategy File",
+      "status": "PASS",
+      "message": "Found strategy with sourceType: generate-from-scratch"
+    },
+    {
+      "name": "Ingestion Requirement",
+      "status": "PASS",
+      "message": "No ingestion required for sourceType: generate-from-scratch"
+    },
+    {
+      "name": "Reviewer Slug",
+      "status": "WARNING",
+      "message": "project-config.json not found — reviewerSlug cannot be verified"
+    }
+  ],
+  "summary": "PASS with 1 warnings"
+}

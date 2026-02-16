@@ -1,0 +1,309 @@
+{
+  "lessonId": "lesson-4-2",
+  "moduleId": "unit-4",
+  "title": "Formulas & Data Analysis",
+  "duration": 90,
+  "deliveryMode": "async",
+  "objectives": [
+    "Construct formulas using arithmetic operators (+, -, *, /) and cell references (CO-6)",
+    "Differentiate between relative, absolute, and mixed cell references (CO-6)",
+    "Apply common functions: SUM, AVERAGE, COUNT, MIN, MAX, IF (CO-6)",
+    "Sort and filter data to identify patterns in healthcare datasets (CO-7)"
+  ],
+  "sourceChunks": [
+    {
+      "source": "https://support.microsoft.com/en-us/office/overview-of-formulas-in-excel-ecfdc708-9162-49e8-b993-c311f47ca173",
+      "sections": [
+        "Overview of formulas",
+        "Operators in formulas",
+        "Order of operations",
+        "Cell references in formulas"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/sum-function-043e1c7d-7726-4e80-8f32-07b23e057f89",
+      "sections": [
+        "SUM function",
+        "Syntax",
+        "Examples"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/average-function-047bac88-d466-426c-a32b-8f33eb960cf6",
+      "sections": [
+        "AVERAGE function",
+        "Syntax",
+        "Examples"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/if-function-69aed7c9-4e8a-4755-a9bc-aa8bbff73be2",
+      "sections": [
+        "IF function",
+        "Syntax",
+        "Nested IF",
+        "Examples"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/sort-data-in-a-range-or-table-62d0b480-9745-4a3f-a0c4-2e97f21d4e55",
+      "sections": [
+        "Sort data",
+        "Sort by one column",
+        "Sort by multiple columns"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e",
+      "sections": [
+        "Filter data",
+        "AutoFilter",
+        "Custom filters",
+        "Clear a filter"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/switch-between-relative-absolute-and-mixed-references-dfec08cd-ae65-4f56-839e-5f0d8d0baca9",
+      "sections": [
+        "Relative references",
+        "Absolute references",
+        "Mixed references",
+        "F4 shortcut"
+      ]
+    }
+  ],
+  "content": {
+    "sections": [
+      {
+        "id": "section-1",
+        "type": "text",
+        "title": "Formula Basics: Operators and Order of Operations",
+        "content": "<p>The true power of Excel lies not in storing data, but in <strong>calculating</strong> with it. A <strong>formula</strong> is an instruction that tells Excel to perform a calculation using values, cell references, and operators. Every formula in Excel begins with an <strong>equals sign (=)</strong>. When Excel sees the equals sign, it knows that what follows is a calculation to evaluate, not just text or a number to display.</p><h4>Arithmetic Operators</h4><p>Excel uses standard arithmetic operators to perform calculations:</p><ul><li><strong>+ (Addition)</strong> &ndash; Adds values. Example: <em>=B2+C2</em> adds the values in cells B2 and C2.</li><li><strong>- (Subtraction)</strong> &ndash; Subtracts one value from another. Example: <em>=D2-E2</em> calculates the difference between two values.</li><li><strong>* (Multiplication)</strong> &ndash; Multiplies values. Example: <em>=F2*G2</em> multiplies the values in cells F2 and G2.</li><li><strong>/ (Division)</strong> &ndash; Divides one value by another. Example: <em>=H2/I2</em> divides the value in H2 by the value in I2.</li><li><strong>^ (Exponentiation)</strong> &ndash; Raises a number to a power. Example: <em>=J2^2</em> squares the value in J2.</li></ul><h4>Order of Operations (PEMDAS)</h4><p>When a formula contains multiple operators, Excel follows the mathematical <strong>order of operations</strong>, sometimes remembered by the acronym <strong>PEMDAS</strong>:</p><ol><li><strong>P</strong>arentheses &ndash; Operations inside parentheses are calculated first.</li><li><strong>E</strong>xponents &ndash; Powers and roots are calculated next.</li><li><strong>M</strong>ultiplication and <strong>D</strong>ivision &ndash; Calculated left to right.</li><li><strong>A</strong>ddition and <strong>S</strong>ubtraction &ndash; Calculated left to right.</li></ol><p>This matters in healthcare calculations. Consider a formula to calculate a patient's <strong>Body Mass Index (BMI)</strong>: BMI = weight (kg) / height (m) squared. In Excel, if weight is in cell B2 and height in meters is in cell C2, the formula would be <em>=B2/C2^2</em>. Excel first calculates C2^2 (height squared), then divides B2 by that result. If you wrote <em>=B2/C2*C2</em> without understanding order of operations, Excel would divide B2 by C2 first, then multiply by C2, giving an incorrect result. To be explicit, you can use parentheses: <em>=B2/(C2^2)</em>.</p><h4>Building Your First Formula</h4><p>To enter a formula:</p><ol><li>Select the cell where you want the result to appear.</li><li>Type the <strong>equals sign (=)</strong>.</li><li>Type the formula using cell references and operators (e.g., <em>=B2+C2</em>).</li><li>Press <strong>Enter</strong> to confirm. Excel displays the calculated result in the cell.</li></ol><p>Instead of typing cell references, you can <strong>select cells</strong> while building a formula. After typing the equals sign, select cell B2 (Excel inserts <em>B2</em> into the formula), type the operator (+), then select cell C2. This point-and-select method reduces errors, especially in large worksheets where it is easy to mistype a cell address.</p><h4>Comparison Operators</h4><p>Excel also supports comparison operators that return TRUE or FALSE:</p><ul><li><strong>=</strong> (Equal to) &ndash; <em>=A2=B2</em> returns TRUE if the values match.</li><li><strong>&lt;&gt;</strong> (Not equal to) &ndash; Returns TRUE if values differ.</li><li><strong>&gt;</strong> (Greater than) and <strong>&lt;</strong> (Less than)</li><li><strong>&gt;=</strong> (Greater than or equal to) and <strong>&lt;=</strong> (Less than or equal to)</li></ul><p>These operators are critical for the <strong>IF function</strong> you will learn later in this lesson, where you need Excel to make decisions based on whether values meet certain criteria, such as whether a blood pressure reading exceeds a clinical threshold.</p><blockquote><strong>Healthcare Connection:</strong> A pharmacy technician needs to calculate the total cost of a prescription: the per-unit price in cell B2 multiplied by the quantity in cell C2, minus the insurance discount in cell D2. The formula <em>=B2*C2-D2</em> follows the correct order of operations: multiplication first (B2*C2), then subtraction of the discount (D2). Using parentheses for clarity &mdash; <em>=(B2*C2)-D2</em> &mdash; makes the formula easier for a colleague to understand.</blockquote>",
+        "wordCount": 700
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "title": "Relative, Absolute, and Mixed Cell References",
+        "content": "<p>Understanding how Excel handles <strong>cell references</strong> when you copy formulas is one of the most important concepts in spreadsheet design. According to Microsoft's documentation, there are three types of cell references: <strong>relative</strong>, <strong>absolute</strong>, and <strong>mixed</strong>. Each behaves differently when a formula is copied from one cell to another.</p><h4>Relative References (Default)</h4><p>A <strong>relative reference</strong> like <em>A1</em> tells Excel to look at a cell in a <em>relative position</em> from the formula cell. When you copy a formula containing a relative reference, the reference automatically adjusts based on the new location. For example:</p><ul><li>Cell C2 contains the formula <em>=A2+B2</em>.</li><li>When you copy this formula down to cell C3, Excel automatically adjusts it to <em>=A3+B3</em>.</li><li>Copy it to C4, and it becomes <em>=A4+B4</em>.</li></ul><p>This behavior is exactly what you want in most situations. If column A contains patient systolic blood pressure and column B contains diastolic blood pressure, a formula in column C that calculates the difference (<em>=A2-B2</em>) should adjust for each row as you copy it down. Relative references make this possible without rewriting the formula for each patient.</p><h4>Absolute References</h4><p>An <strong>absolute reference</strong> uses dollar signs to lock a cell address so it does <em>not</em> change when the formula is copied. The syntax is <em>$A$1</em>. The dollar sign before the column letter locks the column, and the dollar sign before the row number locks the row.</p><p>When do you need absolute references? Whenever a formula refers to a <strong>constant value</strong> that should not change regardless of where the formula is copied. For example:</p><ul><li>Cell F1 contains a tax rate of 8.5% that applies to all items in a supply order.</li><li>Cell F2 contains the formula <em>=E2*$F$1</em>, multiplying the item cost in E2 by the tax rate in F1.</li><li>When you copy this formula to F3, F4, F5, etc., the E2 reference adjusts (E3, E4, E5), but <em>$F$1</em> stays locked on cell F1.</li></ul><p>Without the dollar signs, copying the formula would change F1 to F2, F3, and so on &mdash; pointing to empty cells and producing errors.</p><h4>Mixed References</h4><p>A <strong>mixed reference</strong> locks either the row or the column, but not both:</p><ul><li><em>$A1</em> &ndash; The column (A) is locked; the row adjusts when copied.</li><li><em>A$1</em> &ndash; The row (1) is locked; the column adjusts when copied.</li></ul><p>Mixed references are used in more advanced formulas, such as lookup tables or matrices where you need one dimension to stay fixed while the other changes.</p><h4>The F4 Shortcut</h4><p>Microsoft's documentation highlights a valuable keyboard shortcut: while editing a formula, place the cursor on a cell reference and press <strong>F4</strong> to cycle through reference types:</p><ol><li>First press: <em>$A$1</em> (absolute)</li><li>Second press: <em>A$1</em> (mixed &mdash; row locked)</li><li>Third press: <em>$A1</em> (mixed &mdash; column locked)</li><li>Fourth press: <em>A1</em> (relative, back to default)</li></ol><p>This shortcut is far faster than manually typing dollar signs and is essential for building accurate formulas efficiently.</p><blockquote><strong>Healthcare Connection:</strong> A medical office manager is calculating the total cost of supplies for multiple departments. Column E lists the item cost before tax, and cell G1 contains the sales tax rate (7.5%). The formula in F2 is <em>=E2*$G$1</em>. Using an absolute reference for the tax rate cell ensures that when the formula is copied down for all 50 items, every row correctly multiplies its item cost by the same tax rate in G1. If the tax rate changes, updating cell G1 once automatically recalculates all 50 rows.</blockquote>",
+        "wordCount": 650
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "title": "Essential Excel Functions: SUM, AVERAGE, COUNT, MIN, MAX",
+        "content": "<p>While formulas using arithmetic operators are powerful, Excel's built-in <strong>functions</strong> simplify common calculations dramatically. A function is a predefined formula that performs a specific calculation. According to Microsoft's documentation, Excel contains hundreds of functions, but a handful are used constantly in healthcare data management. Every function follows the same basic syntax:</p><p><strong>=FUNCTIONNAME(argument1, argument2, ...)</strong></p><p>The <strong>arguments</strong> inside the parentheses tell the function which cells or values to use. Let's examine the five most essential functions for healthcare data analysis.</p><h4>SUM: Adding Values</h4><p>The <strong>SUM</strong> function adds all numbers in a specified range. Its syntax is:</p><p><em>=SUM(number1, [number2], ...)</em></p><p>The most common usage is to sum a continuous range: <em>=SUM(B2:B50)</em> adds all values from B2 through B50. You can also sum multiple ranges or individual cells: <em>=SUM(B2:B50, D2:D50)</em> or <em>=SUM(B2, B5, B10)</em>.</p><p>Healthcare example: Calculate the total number of patient visits across all weekdays. If cells B2 through B6 contain the daily visit counts for Monday through Friday, <em>=SUM(B2:B6)</em> returns the weekly total.</p><h4>AVERAGE: Calculating the Mean</h4><p>The <strong>AVERAGE</strong> function calculates the arithmetic mean of a range of numbers:</p><p><em>=AVERAGE(number1, [number2], ...)</em></p><p>Healthcare example: Calculate the average patient wait time. If column C contains wait times in minutes for 30 patients, <em>=AVERAGE(C2:C31)</em> returns the average wait time. This metric is commonly tracked by clinic managers to monitor operational efficiency and patient satisfaction.</p><h4>COUNT and COUNTA: Counting Cells</h4><p>The <strong>COUNT</strong> function counts the number of cells in a range that contain <em>numeric</em> values:</p><p><em>=COUNT(value1, [value2], ...)</em></p><p>The <strong>COUNTA</strong> function counts all non-empty cells, regardless of whether they contain numbers or text:</p><p><em>=COUNTA(value1, [value2], ...)</em></p><p>Healthcare example: Count how many patients have recorded blood pressure readings this month. If column D contains systolic BP readings but some cells are blank (patients who were not seen), <em>=COUNT(D2:D100)</em> returns only the count of cells with numeric entries. Use <em>=COUNTA(A2:A100)</em> to count the number of patient name entries (text values) in the roster.</p><h4>MIN and MAX: Finding Extremes</h4><p>The <strong>MIN</strong> function returns the smallest value in a range, and <strong>MAX</strong> returns the largest:</p><p><em>=MIN(number1, [number2], ...)</em><br/><em>=MAX(number1, [number2], ...)</em></p><p>Healthcare example: Identify the shortest and longest patient wait times in a dataset. If column C contains wait times, <em>=MIN(C2:C31)</em> returns the shortest wait (best-case scenario) and <em>=MAX(C2:C31)</em> returns the longest (worst-case scenario). Clinic managers use these values alongside the average to understand the full range of the patient experience.</p><h4>AutoSum: The Fastest Way to Calculate</h4><p><strong>AutoSum</strong> is a toolbar shortcut that inserts the SUM function automatically. Select a cell directly below or to the right of a column or row of numbers, then select the <strong>AutoSum</strong> button (the Greek sigma symbol &Sigma; on the Home tab). Excel guesses the range and inserts <em>=SUM(...)</em>. Select the AutoSum drop-down arrow to choose AVERAGE, COUNT, MIN, or MAX instead.</p><p>You can also use the keyboard shortcut <strong>Alt+=</strong> (press Alt and the equals sign simultaneously) to trigger AutoSum. This shortcut is particularly fast when you need to add totals to many columns in a healthcare report.</p><blockquote><strong>Healthcare Connection:</strong> A clinic's front desk manager tracks daily patient wait times in an Excel spreadsheet. At the end of the month, they use <em>=AVERAGE(C2:C31)</em> to report the average wait time (target: under 15 minutes), <em>=MAX(C2:C31)</em> to identify the worst wait (used for process improvement), <em>=COUNT(C2:C31)</em> to confirm the number of data points, and <em>=SUM(B2:B31)</em> to total all patient visits. These four functions transform raw data into actionable metrics for clinic leadership.</blockquote>",
+        "wordCount": 700
+      },
+      {
+        "id": "table-1",
+        "type": "table",
+        "title": "Common Excel Functions with Syntax and Healthcare Examples",
+        "sectionId": "section-3",
+        "placement": "after-section",
+        "table": {
+          "headers": [
+            "Function",
+            "Syntax",
+            "What It Does",
+            "Healthcare Example"
+          ],
+          "rows": [
+            [
+              "SUM",
+              "=SUM(range)",
+              "Adds all numbers in the specified range",
+              "=SUM(B2:B31) totals monthly patient visits across 30 days"
+            ],
+            [
+              "AVERAGE",
+              "=AVERAGE(range)",
+              "Calculates the arithmetic mean of a range",
+              "=AVERAGE(C2:C31) finds the average patient wait time in minutes"
+            ],
+            [
+              "COUNT",
+              "=COUNT(range)",
+              "Counts cells containing numeric values",
+              "=COUNT(D2:D100) counts how many patients have recorded BP readings"
+            ],
+            [
+              "COUNTA",
+              "=COUNTA(range)",
+              "Counts all non-empty cells (numbers and text)",
+              "=COUNTA(A2:A100) counts patient name entries in the roster"
+            ],
+            [
+              "MIN",
+              "=MIN(range)",
+              "Returns the smallest value in a range",
+              "=MIN(C2:C31) identifies the shortest patient wait time"
+            ],
+            [
+              "MAX",
+              "=MAX(range)",
+              "Returns the largest value in a range",
+              "=MAX(C2:C31) identifies the longest patient wait time"
+            ],
+            [
+              "IF",
+              "=IF(test, true_value, false_value)",
+              "Returns one value if a condition is TRUE, another if FALSE",
+              "=IF(D2>140,\"HIGH\",\"Normal\") flags elevated systolic BP readings"
+            ],
+            [
+              "AutoSum",
+              "Alt+= or Sigma button",
+              "Shortcut that auto-inserts SUM (or AVERAGE, COUNT, MIN, MAX)",
+              "Select below a column of copay amounts and press Alt+= to total instantly"
+            ]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "title": "The IF Function: Conditional Logic for Healthcare Decisions",
+        "content": "<p>The <strong>IF function</strong> is one of the most powerful and widely used functions in Excel because it enables your spreadsheet to make <strong>decisions</strong>. According to Microsoft's official documentation, the IF function checks whether a condition is true or false, then returns one value if the condition is TRUE and a different value if it is FALSE.</p><h4>IF Function Syntax</h4><p>The syntax of the IF function is:</p><p><em>=IF(logical_test, value_if_true, value_if_false)</em></p><ul><li><strong>logical_test</strong> &ndash; The condition to evaluate. This is typically a comparison using operators like &gt;, &lt;, =, &gt;=, &lt;=, or &lt;&gt;.</li><li><strong>value_if_true</strong> &ndash; The value or action returned if the condition is TRUE.</li><li><strong>value_if_false</strong> &ndash; The value or action returned if the condition is FALSE.</li></ul><h4>Step-by-Step: Building a Blood Pressure Alert with IF</h4><p>Let's walk through building an IF formula for a practical healthcare scenario. You have a patient vitals spreadsheet where column D contains systolic blood pressure readings. You want column E to display <em>\"HIGH\"</em> if the systolic BP is 140 or above (indicating hypertension stage 2 risk) and <em>\"Normal\"</em> if it is below 140.</p><ol><li><strong>Select cell E2</strong> (the first cell in the alert column, next to the first patient's systolic reading in D2).</li><li><strong>Type the equals sign</strong>: <em>=</em></li><li><strong>Type the function name</strong>: <em>IF(</em></li><li><strong>Enter the logical test</strong>: <em>D2&gt;=140</em> &mdash; this checks whether the systolic reading in D2 is 140 or higher.</li><li><strong>Type a comma</strong> and enter the value if true: <em>\"HIGH\"</em> &mdash; text values must be enclosed in quotation marks.</li><li><strong>Type another comma</strong> and enter the value if false: <em>\"Normal\"</em></li><li><strong>Close the parenthesis</strong>: <em>)</em></li><li><strong>Press Enter</strong>. The complete formula is: <em>=IF(D2&gt;=140,\"HIGH\",\"Normal\")</em></li></ol><p>If cell D2 contains 155, cell E2 displays <strong>HIGH</strong>. If D2 contains 118, E2 displays <strong>Normal</strong>. Copy this formula down the entire column, and every patient's systolic reading is automatically evaluated.</p><h4>Using Numbers as IF Results</h4><p>The value_if_true and value_if_false arguments do not have to be text. They can be numbers, cell references, or even other formulas. For example:</p><ul><li><em>=IF(C2&gt;60, C2*0.10, 0)</em> &ndash; If a patient's outstanding balance (C2) exceeds $60, calculate a 10% late fee; otherwise, the late fee is $0.</li><li><em>=IF(B2=\"Yes\", 1, 0)</em> &ndash; If a patient's consent form column (B2) says \"Yes,\" assign 1 (complete); otherwise, 0 (incomplete). Summing this column gives you a total count of completed consent forms.</li></ul><h4>Nested IF Functions</h4><p>You can place one IF function inside another to handle <strong>multiple conditions</strong>. This is called <strong>nesting</strong>. For example, to categorize blood pressure readings into three levels:</p><p><em>=IF(D2&gt;=140,\"HIGH\",IF(D2&gt;=120,\"Elevated\",\"Normal\"))</em></p><p>This formula first checks if D2 is 140 or above (HIGH). If not, it checks if D2 is 120 or above (Elevated). If neither condition is met, it returns \"Normal.\" You can nest up to 64 IF functions, but for readability, try to limit nesting to two or three levels.</p><h4>Common IF Function Errors</h4><ul><li><strong>Missing quotation marks around text</strong> &ndash; If you write <em>=IF(D2&gt;=140,HIGH,Normal)</em> without quotes around HIGH and Normal, Excel will look for cell ranges named HIGH and Normal, and likely return an error.</li><li><strong>Missing comma between arguments</strong> &ndash; Each of the three arguments must be separated by a comma.</li><li><strong>#VALUE! error</strong> &ndash; Often caused by comparing a text cell to a number, or vice versa. Ensure the data types match the logical test.</li></ul><blockquote><strong>Healthcare Connection:</strong> The IF function is invaluable for clinical alert systems. A nurse reviewing a patient vitals spreadsheet can use <em>=IF(G2&lt;95,\"LOW O2 - ALERT\",\"OK\")</em> in the SpO2 column to flag patients with oxygen saturation below 95%. Combined with conditional formatting (from Lesson 4-1), the IF function creates a simple but effective monitoring tool that draws immediate attention to patients who may need intervention.</blockquote>",
+        "wordCount": 760
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "title": "Sorting Data for Healthcare Insights",
+        "content": "<p>Once your spreadsheet contains data and formulas, you need tools to <strong>organize and explore</strong> that data. <strong>Sorting</strong> rearranges your data rows based on the values in one or more columns, making it easier to identify patterns, find specific records, and prepare data for reports. According to Microsoft's documentation, Excel offers both quick sorting and multi-level sorting.</p><h4>Single-Column Sort</h4><p>The simplest sort rearranges data based on one column:</p><ol><li>Select any cell in the column you want to sort by.</li><li>Go to <strong>Home &gt; Sort &amp; Filter</strong> or <strong>Data &gt; Sort</strong>.</li><li>Choose <strong>Sort A to Z</strong> (ascending) or <strong>Sort Z to A</strong> (descending).</li></ol><p>For text, ascending means alphabetical order (A to Z); for numbers, ascending means smallest to largest; for dates, ascending means oldest to newest.</p><p>Healthcare example: Sort a patient roster by last name (A to Z) to find a specific patient quickly, or sort by date of visit (newest to oldest) to see the most recent patients first.</p><h4>Multi-Column Sort</h4><p>Multi-column sorting lets you sort by a primary column, then by a secondary column within ties. For example, you might sort patients first by department, then alphabetically by last name within each department.</p><ol><li>Select any cell in your data range.</li><li>Go to <strong>Data &gt; Sort</strong> to open the Sort dialog box.</li><li>Set the first sort level: <strong>Sort by</strong> Department, <strong>Order</strong> A to Z.</li><li>Select <strong>Add Level</strong> to add a second sort: <strong>Then by</strong> Last Name, <strong>Order</strong> A to Z.</li><li>Select <strong>OK</strong>.</li></ol><p>Excel sorts all rows by department first (Cardiology, Emergency, Pediatrics, etc.), then alphabetically by last name within each department.</p><h4>Sorting Best Practices for Healthcare Data</h4><ul><li><strong>Ensure your data has headers</strong> &ndash; Check the \"My data has headers\" box in the Sort dialog so Excel does not sort your header row into the data.</li><li><strong>No blank rows or columns</strong> &ndash; Blank rows can cause Excel to sort only a portion of your data, separating related records.</li><li><strong>Sort before printing</strong> &ndash; Sort data in a logical order (alphabetical, chronological, or by priority) before printing reports for clinic staff.</li></ul><blockquote><strong>Healthcare Connection:</strong> A clinic manager reviewing patient wait times sorts the data by wait time in descending order to identify the longest waits. Then, using a multi-column sort, they sort by appointment type (routine vs. urgent) and then by wait time within each type. This analysis reveals whether urgent patients are being prioritized appropriately or whether all patients experience similar delays.</blockquote>",
+        "wordCount": 410
+      },
+      {
+        "id": "section-6",
+        "type": "text",
+        "title": "Filtering Data and Data Validation",
+        "content": "<p>While sorting rearranges <em>all</em> your data, <strong>filtering</strong> temporarily hides rows that do not meet specific criteria, letting you focus on a subset of your data. According to Microsoft's documentation, Excel's <strong>AutoFilter</strong> feature is the primary tool for filtering data.</p><h4>Using AutoFilter</h4><p>To enable AutoFilter:</p><ol><li>Select any cell within your data range.</li><li>Go to <strong>Data &gt; Filter</strong> (or <strong>Home &gt; Sort &amp; Filter &gt; Filter</strong>).</li><li>Drop-down arrows appear in each header cell.</li></ol><p>Select a drop-down arrow to see filtering options:</p><ul><li><strong>Checkboxes</strong> &ndash; Check or uncheck specific values. Example: In a Department column, uncheck all except \"Cardiology\" to see only cardiology patients.</li><li><strong>Text Filters</strong> &ndash; Filter text columns by \"Contains,\" \"Begins With,\" \"Equals,\" etc. Example: Filter patient names that begin with \"S\" to quickly locate a record.</li><li><strong>Number Filters</strong> &ndash; Filter numeric columns by \"Greater Than,\" \"Less Than,\" \"Between,\" \"Top 10,\" etc. Example: Filter systolic BP for readings greater than 140 to identify patients needing follow-up.</li><li><strong>Date Filters</strong> &ndash; Filter date columns by \"Today,\" \"This Week,\" \"This Month,\" \"Before,\" \"After,\" etc. Example: Filter visit dates to show only patients seen this month.</li></ul><h4>Custom Filters</h4><p>For more specific criteria, select <strong>Number Filters &gt; Custom Filter</strong> (or Text Filters / Date Filters). The Custom AutoFilter dialog lets you combine two conditions with <strong>AND</strong> or <strong>OR</strong> logic. Example:</p><ul><li>Show patients where systolic BP is greater than 140 <strong>AND</strong> less than 180 (hypertension stage 2 range).</li><li>Show patients where department equals \"Emergency\" <strong>OR</strong> \"Urgent Care.\"</li></ul><h4>Clearing and Removing Filters</h4><p>A filtered column's drop-down arrow changes to a <strong>funnel icon</strong>, reminding you that a filter is active. To clear a filter from one column, select the funnel icon and choose <strong>Clear Filter From [Column Name]</strong>. To remove all filters from the entire worksheet, go to <strong>Data &gt; Filter</strong> to toggle AutoFilter off.</p><p><strong>Important:</strong> Filtering hides rows but does <em>not</em> delete them. All hidden data remains in the worksheet. However, be careful when entering data while a filter is active &mdash; new entries may be hidden by the current filter criteria.</p><h4>Data Validation Basics</h4><p><strong>Data validation</strong> restricts the type of data that can be entered into specific cells, reducing errors at the point of entry. This is particularly important in healthcare, where accurate data entry can impact patient care and billing. To apply data validation:</p><ol><li>Select the cells where you want to restrict entry.</li><li>Go to <strong>Data &gt; Data Validation</strong>.</li><li>In the <strong>Settings</strong> tab, choose a validation type: Whole Number, Decimal, Date, Time, Text Length, or List.</li><li>Set the criteria (e.g., Whole Number between 50 and 250 for systolic BP readings).</li><li>Optionally, add an <strong>Input Message</strong> (a tooltip that guides the user on what to enter) and an <strong>Error Alert</strong> (a message displayed when invalid data is entered).</li></ol><p>Healthcare example: Create a drop-down list for the \"Visit Type\" column using List validation. Enter the allowed values (Routine, Urgent, Follow-Up, New Patient) separated by commas. Users can only select from these predefined options, ensuring consistency and eliminating typos.</p><h4>Named Ranges for Clarity</h4><p>A <strong>named range</strong> assigns a descriptive name to a cell or range of cells, making formulas easier to read. Instead of <em>=SUM(C2:C31)</em>, you can name the range C2:C31 as <em>WaitTimes</em> and write <em>=SUM(WaitTimes)</em>. To create a named range:</p><ol><li>Select the range of cells.</li><li>Select in the <strong>Name Box</strong> (left of the formula bar).</li><li>Type a descriptive name (no spaces; use underscores) and press Enter.</li></ol><p>Named ranges make formulas self-documenting: <em>=AVERAGE(PatientWaitTimes)</em> is immediately understandable, while <em>=AVERAGE(C2:C31)</em> requires checking which column C represents.</p><blockquote><strong>Healthcare Connection:</strong> A medical records coordinator needs to find all patients seen in the Emergency department during January 2026 with a systolic blood pressure above 140. Using AutoFilter, they filter the Department column for \"Emergency,\" the Date column for January 2026, and the Systolic BP column for values greater than 140. Within seconds, the spreadsheet displays only the matching records &mdash; a task that would take much longer scrolling through hundreds of rows manually. Data validation on the Department column ensures every entry is one of the approved department names, preventing filtering errors caused by inconsistent data entry like \"ER\" versus \"Emergency\" versus \"Emerg.\"</blockquote>",
+        "wordCount": 810
+      }
+    ],
+    "activities": [
+      {
+        "type": "knowledge-check",
+        "id": "kc-4-2-1",
+        "title": "Absolute vs. Relative References",
+        "prompt": "A medical office manager has a supply order spreadsheet with item costs in column C and a single sales tax rate in cell F1. The formula in D2 is =C2*F1. When copied to D3, it becomes =C3*F2, which produces an error because F2 is empty. What should the manager change in the original formula to prevent this error?",
+        "options": [
+          "Change F1 to $F$1 to create an absolute reference",
+          "Change C2 to $C$2 to create an absolute reference",
+          "Change both references to absolute references",
+          "Wrap the formula in a SUM function"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The tax rate in cell F1 is a constant value that should not change when the formula is copied down. Using an absolute reference ($F$1) locks the reference so it always points to the tax rate cell. The item cost reference (C2) should remain relative so it adjusts to C3, C4, etc. for each row's item cost.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-4-2-2",
+        "title": "Choosing the Right Function",
+        "prompt": "A clinic manager wants to determine how many patients out of 50 have recorded blood pressure readings this month. Some cells in the blood pressure column contain numbers, but cells for patients not yet seen are blank. Which function should the manager use?",
+        "options": [
+          "SUM to add up all the readings",
+          "COUNTA to count all non-empty cells",
+          "COUNT to count cells with numeric values",
+          "AVERAGE to find the mean of the readings"
+        ],
+        "correctAnswer": 2,
+        "explanation": "COUNT specifically counts cells that contain numeric values, ignoring blank cells and text. Since the blood pressure column contains numbers for patients with readings and blank cells for patients not yet seen, COUNT returns the correct number of recorded readings. COUNTA would also count text entries, SUM adds values rather than counting, and AVERAGE calculates the mean.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-4-2-3",
+        "title": "Building an IF Function",
+        "prompt": "A nurse needs an Excel formula that displays 'FEVER' if a patient's temperature in cell G2 is 100.4 or higher, and 'Normal' otherwise. Which formula is correct?",
+        "options": [
+          "=IF(G2>=100.4,\"FEVER\",\"Normal\")",
+          "=IF(G2>100.4,FEVER,Normal)",
+          "=IF(\"FEVER\",G2>=100.4,\"Normal\")",
+          "=SUM(IF(G2>=100.4,\"FEVER\",\"Normal\"))"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The correct IF syntax is =IF(logical_test, value_if_true, value_if_false). The logical test G2>=100.4 checks whether the temperature is 100.4 or higher. Text values like \"FEVER\" and \"Normal\" must be enclosed in quotation marks. Option B is missing quotation marks, Option C has the arguments in the wrong order, and Option D unnecessarily wraps the IF in a SUM function.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-4-2-4",
+        "title": "Sorting and Filtering Healthcare Data",
+        "prompt": "A clinic manager has a spreadsheet with 500 patient visit records. She needs to find all patients in the Cardiology department who had a wait time over 30 minutes during January 2026. What is the MOST efficient approach using Excel's data tools?",
+        "options": [
+          "Sort the data by department A-to-Z, then manually scroll through the Cardiology rows to find wait times over 30 minutes",
+          "Use AutoFilter to filter the Department column for \"Cardiology,\" the Date column for January 2026, and the Wait Time column for values greater than 30",
+          "Use the SUM function to add all Cardiology wait times and divide by the number of patients",
+          "Create a separate worksheet and manually copy all matching records into it"
+        ],
+        "correctAnswer": 1,
+        "explanation": "AutoFilter is the most efficient tool for this task because it allows you to apply multiple criteria simultaneously — filtering by department, date range, and numeric threshold — and instantly displays only the matching records. Sorting alone only reorders the data without hiding non-matching rows, requiring manual scanning. SUM calculates a total rather than identifying individual records. Manually copying records is time-consuming and error-prone with 500 rows.",
+        "placement": "end-of-lesson"
+      }
+    ]
+  },
+  "videoResources": [
+    {
+      "title": "Excel Formulas and Functions — Full Course",
+      "url": "https://www.youtube.com/watch?v=Y8xhrUa3KH4",
+      "source": "Kevin Stratvert",
+      "duration": "120:00",
+      "placement": "after-section",
+      "sectionId": "section-2"
+    },
+    {
+      "title": "Excel Tutorial for Beginners",
+      "url": "https://www.youtube.com/watch?v=e7xGuGqgp-Q",
+      "source": "Kevin Stratvert",
+      "duration": "120:00",
+      "placement": "after-section",
+      "sectionId": "section-4"
+    }
+  ],
+  "metadata": {
+    "totalWordCount": 4030,
+    "estimatedReadingTime": "18 minutes",
+    "bloomsLevel": "Applying",
+    "citations": [
+      "Microsoft. (2026). Overview of formulas in Excel. Retrieved from https://support.microsoft.com/en-us/office/overview-of-formulas-in-excel-ecfdc708-9162-49e8-b993-c311f47ca173",
+      "Microsoft. (2026). SUM function. Retrieved from https://support.microsoft.com/en-us/office/sum-function-043e1c7d-7726-4e80-8f32-07b23e057f89",
+      "Microsoft. (2026). AVERAGE function. Retrieved from https://support.microsoft.com/en-us/office/average-function-047bac88-d466-426c-a32b-8f33eb960cf6",
+      "Microsoft. (2026). IF function. Retrieved from https://support.microsoft.com/en-us/office/if-function-69aed7c9-4e8a-4755-a9bc-aa8bbff73be2",
+      "Microsoft. (2026). Sort data in a range or table. Retrieved from https://support.microsoft.com/en-us/office/sort-data-in-a-range-or-table-62d0b480-9745-4a3f-a0c4-2e97f21d4e55",
+      "Microsoft. (2026). Filter data in a range or table. Retrieved from https://support.microsoft.com/en-us/office/filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e",
+      "Microsoft. (2026). Switch between relative, absolute, and mixed references. Retrieved from https://support.microsoft.com/en-us/office/switch-between-relative-absolute-and-mixed-references-dfec08cd-ae65-4f56-839e-5f0d8d0baca9"
+    ],
+    "healthcareContext": {
+      "scenariosIncluded": [
+        "Calculating patient BMI using formulas with order of operations",
+        "Pharmacy technician calculating prescription costs with operators",
+        "Using absolute references for a fixed tax rate in supply ordering",
+        "Calculating average patient wait times with AVERAGE function",
+        "IF function for blood pressure alerts (systolic >= 140 flagged as HIGH)",
+        "IF function for SpO2 monitoring (below 95% triggers alert)",
+        "Nested IF for classifying blood pressure into Normal, Elevated, and HIGH categories",
+        "Sorting patient lists by department and last name",
+        "Filtering emergency department patients with elevated BP in a specific date range",
+        "Data validation drop-downs for visit type consistency"
+      ],
+      "applicationsHighlighted": [
+        "Formula construction for healthcare calculations (BMI, costs, dosages)",
+        "Relative vs. absolute references in repeated calculations",
+        "SUM, AVERAGE, COUNT, MIN, MAX for clinical data analysis",
+        "IF function as a clinical alert mechanism for abnormal vitals",
+        "Sorting and filtering for healthcare data exploration",
+        "Data validation for accurate and consistent data entry",
+        "Named ranges for self-documenting healthcare formulas"
+      ]
+    }
+  }
+}

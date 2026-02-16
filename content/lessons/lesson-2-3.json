@@ -1,0 +1,320 @@
+{
+  "lessonId": "lesson-2-3",
+  "moduleId": "unit-2",
+  "title": "Professional Document Tools",
+  "duration": 90,
+  "deliveryMode": "async",
+  "objectives": [
+    "Apply built-in styles and themes to create consistent, professional documents (CO-4)",
+    "Utilize and customize Word templates for standardized healthcare forms and correspondence (CO-4)",
+    "Create and modify headers, footers, page numbers, and document properties (CO-4)"
+  ],
+  "sourceChunks": [
+    {
+      "source": "https://support.microsoft.com/en-us/office/apply-styles-in-word-f8b96097-4d25-4fac-8200-6139c8093109",
+      "sections": [
+        "Apply a style",
+        "Modify a style",
+        "Create a new style",
+        "Styles pane"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/change-a-theme-and-make-it-the-default-in-word-c846f997-968e-4dac-b585-a28a8a1b2b76",
+      "sections": [
+        "Apply a theme",
+        "Customize theme colors",
+        "Customize theme fonts",
+        "Set default theme"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/create-a-template-86a1d089-5ae2-4d53-9042-1191bce57deb",
+      "sections": [
+        "Create a template",
+        "Edit a template",
+        "Use a template"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/insert-a-table-of-contents-882e8564-0edb-435e-84b5-1d8552571df4",
+      "sections": [
+        "Create a table of contents",
+        "Update a table of contents",
+        "Format a table of contents"
+      ]
+    },
+    {
+      "source": "https://learn.microsoft.com/en-us/training/modules/create-manage-long-documents-word/",
+      "sections": [
+        "Styles and formatting",
+        "Templates",
+        "Table of contents",
+        "Document properties"
+      ]
+    }
+  ],
+  "content": {
+    "sections": [
+      {
+        "id": "section-1",
+        "type": "text",
+        "title": "Understanding Styles: The Foundation of Professional Documents",
+        "content": "<p>In the previous two lessons, you learned to create Word documents, enter and edit text, and apply manual formatting such as fonts, sizes, colors, and alignment. While manual formatting works well for short documents, it quickly becomes tedious and inconsistent for longer documents or documents that must follow organizational standards. This is where <strong>Styles</strong> become essential.</p><h4>What Are Styles?</h4><p>A <strong>style</strong> is a predefined set of formatting instructions saved under a single name. When you apply a style to text, all the formatting associated with that style is applied at once. For example, the built-in \"Heading 1\" style might format text as Calibri Light, 16pt, Bold, Dark Blue, with 12pt spacing before the paragraph. Instead of manually setting each of these attributes every time you create a heading, you simply select the text and select \"Heading 1\" — and all the formatting is applied instantly.</p><p>Word comes with dozens of built-in styles, organized in the <strong>Styles gallery</strong> on the Home tab. The most commonly used styles include:</p><ul><li><strong>Normal</strong> — The default body text style. Applied to regular paragraph text.</li><li><strong>Heading 1</strong> — The top-level heading style. Used for major section titles.</li><li><strong>Heading 2</strong> — A second-level heading for subsections within a Heading 1 section.</li><li><strong>Heading 3</strong> — A third-level heading for further subdivisions.</li><li><strong>Title</strong> — A large, prominent style for the document title.</li><li><strong>Subtitle</strong> — A complementary style for a subtitle or tagline below the title.</li><li><strong>Quote / Intense Quote</strong> — Formatted for block quotations or callout text.</li><li><strong>List Paragraph</strong> — The default style for bulleted and numbered lists.</li></ul><h4>Why Styles Matter in Healthcare</h4><p>In healthcare organizations, <strong>consistency</strong> is not optional — it is a professional and often regulatory requirement. When every policy document, patient form, and internal memo uses the same heading styles, font choices, and spacing, the result is a cohesive organizational identity that conveys professionalism and reliability. Styles make this consistency achievable even when multiple people contribute to documents over time.</p><p>Styles also provide structural benefits beyond appearance:</p><ul><li><strong>Navigation Pane</strong> — When you use heading styles, Word can display a clickable document outline in the Navigation Pane (View > Navigation Pane), allowing you to jump instantly to any section. This is invaluable for long healthcare documents like procedure manuals and compliance handbooks.</li><li><strong>Table of Contents</strong> — Word generates automatic Tables of Contents based on heading styles. We will explore this later in this lesson.</li><li><strong>Accessibility</strong> — Screen readers used by visually impaired individuals rely on heading styles to navigate documents. Without properly applied heading styles, assistive technology cannot distinguish headings from body text, making the document inaccessible.</li></ul><h4>Applying Styles</h4><p>To apply a style, select the text (or select anywhere in the paragraph), then select the desired style in the <strong>Styles gallery</strong> on the Home tab. To see more styles, select the <strong>More</strong> button (the small downward arrow) at the right end of the gallery, or open the <strong>Styles pane</strong> by selecting the small arrow at the bottom-right corner of the Styles group.</p><h4>Modifying and Creating Custom Styles</h4><p>Built-in styles are a great starting point, but you may need to customize them to match your organization's branding or documentation standards. To modify an existing style:</p><ol><li>Right-click the style name in the Styles gallery or Styles pane.</li><li>Select <strong>Modify</strong>.</li><li>In the Modify Style dialog box, change the font, size, color, spacing, alignment, or any other attribute.</li><li>Choose whether the modification applies to <strong>Only in this document</strong> or <strong>New documents based on this template</strong>.</li><li>Select <strong>OK</strong>.</li></ol><p>To create an entirely new style, select the <strong>New Style</strong> button at the bottom of the Styles pane, give it a descriptive name (e.g., \"Clinic Policy Heading\" or \"Patient Instructions Body\"), configure all the formatting, and save it. Custom styles are a powerful way to enforce healthcare document standards across your organization.</p>",
+        "wordCount": 680
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "title": "Themes: Coordinated Design at the Document Level",
+        "content": "<p>While styles control the formatting of individual text elements, <strong>themes</strong> control the overall visual design of the entire document. A theme is a coordinated set of <strong>colors</strong>, <strong>fonts</strong>, and <strong>effects</strong> that work together to give your document a unified, professional appearance.</p><h4>What a Theme Includes</h4><p>Every Word theme has three components:</p><ul><li><strong>Theme Colors</strong> — A palette of 12 coordinated colors used throughout the document for text, headings, accents, hyperlinks, and backgrounds. When you change the theme colors, all elements that reference theme colors update automatically.</li><li><strong>Theme Fonts</strong> — Two font selections: one for headings and one for body text. Changing the theme fonts updates all text that uses heading and body styles.</li><li><strong>Theme Effects</strong> — Visual effects for shapes, charts, and SmartArt, including line styles, fill patterns, and shadow effects.</li></ul><h4>Applying and Customizing Themes</h4><p>To apply a theme, go to the <strong>Design</strong> tab and select <strong>Themes</strong>. You will see a gallery of built-in themes with names like Office, Facet, Integral, Ion, Organic, Retrospect, and Slice. Hover over any theme to see a live preview of how it will change your document's appearance. Select to apply it.</p><p>You can also customize individual theme components:</p><ul><li><strong>Design > Colors</strong> — Change the color palette without changing fonts or effects</li><li><strong>Design > Fonts</strong> — Change the heading and body fonts without changing colors or effects</li><li><strong>Design > Effects</strong> — Change shape and graphic effects</li></ul><p>To save a customized combination as a new theme, select <strong>Themes > Save Current Theme</strong>. This is particularly useful in healthcare organizations where you want every document to use the same organizational colors and fonts. You create the custom theme once, and anyone in the office can apply it to their documents.</p><h4>Themes vs. Styles: What Is the Difference?</h4><p>The relationship between themes and styles can be confusing at first, but the distinction is straightforward once you understand it. Think of it this way:</p><ul><li><strong>Themes</strong> set the overall palette — the available colors, fonts, and effects for the entire document.</li><li><strong>Styles</strong> apply specific combinations of those theme elements to individual text elements.</li></ul><p>When you change a theme, all styles that reference theme colors and fonts update automatically. This means you can completely redesign a document's appearance by switching themes — without changing any styles manually. This is incredibly efficient for healthcare organizations that may need to produce the same content with different branding (for example, a parent health system and its subsidiary clinics).</p>",
+        "wordCount": 420
+      },
+      {
+        "id": "table-1",
+        "type": "table",
+        "title": "Styles vs. Themes vs. Templates: A Comparison",
+        "sectionId": "section-2",
+        "placement": "after-section",
+        "table": {
+          "headers": [
+            "Feature",
+            "Styles",
+            "Themes",
+            "Templates"
+          ],
+          "rows": [
+            [
+              "What it controls",
+              "Formatting of individual text elements (headings, body, quotes, lists)",
+              "Overall document color palette, font pair, and graphic effects",
+              "Complete document layout including styles, themes, content placeholders, and page design"
+            ],
+            [
+              "Where to find it",
+              "Home tab > Styles gallery and Styles pane",
+              "Design tab > Themes, Colors, Fonts, Effects",
+              "File > New > template gallery or search"
+            ],
+            [
+              "Scope",
+              "Applied to selected text or paragraphs",
+              "Applied to the entire document at once",
+              "Applied when creating a new document; sets the starting point for styles and themes"
+            ],
+            [
+              "Can be customized?",
+              "Yes — modify existing or create new styles",
+              "Yes — customize colors, fonts, effects, and save as new theme",
+              "Yes — modify a template and save it for reuse"
+            ],
+            [
+              "Healthcare example",
+              "\"Policy Heading\" style: Arial 14pt Bold Navy, used for all section headings in policy documents",
+              "\"UMA Healthcare\" theme: Navy/blue color palette with Inter headings and Calibri body text",
+              "\"Patient Intake Form\" template: pre-designed form with logo, fields, instructions, and consistent formatting"
+            ],
+            [
+              "Key benefit",
+              "Ensures consistent formatting of text elements throughout a document",
+              "Provides a unified visual identity that updates all styles simultaneously",
+              "Provides a reusable starting point that eliminates repetitive document setup"
+            ],
+            [
+              "Best used when",
+              "Formatting text in any document for consistency and accessibility",
+              "Applying organizational branding to an existing document",
+              "Creating new documents that follow a standardized layout (forms, letters, reports)"
+            ]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "title": "Templates: Reusable Document Blueprints",
+        "content": "<p>A <strong>template</strong> is a pre-designed document that serves as a starting point for new documents. Templates combine styles, themes, page layout settings, content placeholders, and sometimes pre-written text into a single reusable file. When you create a new document from a template, Word generates a <em>copy</em> — the original template remains unchanged and ready for the next use.</p><h4>Built-In and Online Templates</h4><p>Word provides a rich library of templates accessible from <strong>File > New</strong>. The template gallery includes featured templates and a search bar for finding specific types. Common template categories include:</p><ul><li><strong>Letters</strong> — Business letters, cover letters, and personal correspondence</li><li><strong>Resumes</strong> — Professional resume and CV layouts</li><li><strong>Reports</strong> — Business reports, project reports, and academic papers</li><li><strong>Flyers</strong> — Event flyers, promotional materials, and announcements</li><li><strong>Newsletters</strong> — Multi-column newsletter layouts with image placeholders</li><li><strong>Fax Cover Sheets</strong> — Still commonly used in healthcare for transmitting records</li><li><strong>Forms</strong> — Registration forms, feedback forms, and surveys</li><li><strong>Agendas and Meeting Notes</strong> — Structured layouts for meetings and committees</li></ul><p>You can also search for templates online by typing keywords into the search bar — for example, \"medical,\" \"healthcare,\" \"clinic,\" or \"patient form.\" Word connects to Microsoft's online template library and displays results that you can preview and download.</p><h4>Finding and Using Healthcare Templates</h4><p>Healthcare professionals frequently need standardized documents for recurring tasks. Templates eliminate the need to recreate these documents from scratch every time. Here are some templates particularly useful in healthcare settings:</p><ul><li><strong>Patient intake forms</strong> — Collect patient demographics, insurance information, medical history, and consent</li><li><strong>Appointment reminder letters</strong> — Standard letters sent to patients confirming upcoming appointments</li><li><strong>Referral letters</strong> — Professional letters referring patients to specialists or other facilities</li><li><strong>Medical office memos</strong> — Internal communications about policies, procedures, or announcements</li><li><strong>Health education flyers</strong> — Patient-facing materials about conditions, procedures, or wellness topics</li><li><strong>Meeting agendas</strong> — Structured agendas for staff meetings, quality improvement committees, or safety huddles</li></ul><blockquote><strong>Healthcare Scenario:</strong> You are a medical office assistant at Lakeside Community Health Center. The office manager asks you to create a patient intake form for a new specialty clinic that is opening next month. Instead of building the form from scratch, you go to File > New, search for \"patient intake form,\" and find several professionally designed templates. You select one that closely matches your needs, customize the fields to include your clinic's specific requirements (insurance verification, HIPAA acknowledgment, emergency contact), apply the clinic's theme colors and logo, and save it as a new template for the specialty clinic to use going forward.</blockquote><h4>Creating Your Own Templates</h4><p>When your organization has specific document requirements that are not met by built-in templates, you can create your own:</p><ol><li>Create a new document and design it exactly as you want the template to appear — include styles, themes, logos, headers, footers, placeholder text, and any standard content.</li><li>Go to <strong>File > Save As</strong>.</li><li>In the \"Save as type\" dropdown, select <strong>Word Template (*.dotx)</strong>.</li><li>Give the template a descriptive name and save it. By default, templates are saved to the <strong>Custom Office Templates</strong> folder in your Documents directory.</li><li>The template now appears in the <strong>Personal</strong> section of File > New, ready for anyone on your computer to use.</li></ol><p>In healthcare offices with shared network drives, custom templates can be stored on the network so that all staff members have access to the same standardized forms and documents. This ensures consistency across the entire organization.</p>",
+        "wordCount": 620
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "title": "Building Blocks and Quick Parts",
+        "content": "<p><strong>Building blocks</strong> are reusable pieces of content that you can insert into any document with just a few clicks. Think of them as pre-made \"chunks\" of a document — a formatted header, a disclaimer paragraph, a logo block, or a pre-built table — that you use frequently and want to insert without recreating them each time.</p><h4>Types of Building Blocks</h4><p>Word includes several categories of building blocks, all accessible from the <strong>Insert</strong> tab:</p><ul><li><strong>Quick Parts</strong> — Custom content blocks that you create and save for reuse. This is the most flexible category and the one you will use most often. Access them from <strong>Insert > Quick Parts</strong>.</li><li><strong>AutoText</strong> — A type of Quick Part specifically designed for frequently typed text. For example, you could save your clinic's full address, a standard disclaimer paragraph, or a HIPAA notice as AutoText and insert it with a few keystrokes.</li><li><strong>Cover Pages</strong> — Pre-designed first pages for reports and formal documents. Access from <strong>Insert > Cover Page</strong>.</li><li><strong>Text Boxes</strong> — Pre-formatted text containers with various designs. Access from <strong>Insert > Text Box</strong>.</li><li><strong>Headers and Footers</strong> — Pre-designed header and footer layouts. Access from <strong>Insert > Header</strong> or <strong>Insert > Footer</strong>.</li><li><strong>Page Numbers</strong> — Various page number formats and positions. Access from <strong>Insert > Page Number</strong>.</li><li><strong>Equations</strong> — Pre-built mathematical equations and symbols.</li></ul><h4>Creating Custom Quick Parts</h4><p>To create a custom Quick Part:</p><ol><li>Type and format the content you want to reuse (e.g., a clinic disclaimer paragraph, a formatted address block, or a signature block).</li><li>Select the content.</li><li>Go to <strong>Insert > Quick Parts > Save Selection to Quick Part Gallery</strong>.</li><li>Give it a descriptive name (e.g., \"Clinic Disclaimer\" or \"HIPAA Notice\").</li><li>Choose a category (create a new one like \"Healthcare\" if desired).</li><li>Select <strong>OK</strong>.</li></ol><p>Now, whenever you need to insert that content, go to <strong>Insert > Quick Parts</strong> and select the saved item. It appears in your document instantly, fully formatted.</p><blockquote><strong>Healthcare Example:</strong> Many healthcare documents require a standard HIPAA privacy notice or confidentiality disclaimer at the bottom. Rather than typing and formatting this paragraph every time, you save it as a Quick Part called \"HIPAA Disclaimer.\" Now, in any document, you can insert the complete, properly formatted disclaimer in two clicks. This saves time and ensures the exact approved language is used every time — a critical compliance requirement.</blockquote>",
+        "wordCount": 400
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "title": "Table of Contents and Document Properties",
+        "content": "<p>Long healthcare documents such as policy manuals, employee handbooks, procedure guides, and quality improvement reports require a <strong>Table of Contents (TOC)</strong> to help readers find information quickly. Word can generate a TOC automatically based on the heading styles you have applied throughout your document.</p><h4>Creating an Automatic Table of Contents</h4><p>To create a TOC, follow these steps:</p><ol><li><strong>Apply heading styles throughout your document.</strong> Use Heading 1 for major sections, Heading 2 for subsections, and Heading 3 for further subdivisions. This is why using styles consistently is so important — the TOC relies on them entirely.</li><li><strong>Position your cursor</strong> where you want the TOC to appear (typically at the beginning of the document, after the title page).</li><li>Go to <strong>References > Table of Contents</strong>.</li><li>Choose from the <strong>built-in TOC formats</strong> (Automatic Table 1 or Automatic Table 2), or select <strong>Custom Table of Contents</strong> for more control over formatting, levels displayed, and tab leaders.</li><li>Word generates the TOC instantly, complete with section titles and page numbers.</li></ol><h4>Updating the Table of Contents</h4><p>As you add, remove, or rearrange content in your document, the TOC will need to be updated. To update it, select anywhere inside the TOC and either press <strong>F9</strong> or select <strong>Update Table</strong> at the top of the TOC. Word gives you two update options:</p><ul><li><strong>Update page numbers only</strong> — Use this when you have only added or removed text, and the page numbers have shifted but the headings remain the same.</li><li><strong>Update entire table</strong> — Use this when you have added, changed, or deleted headings. This rebuilds the TOC from scratch.</li></ul><p>Always update the TOC as the last step before printing or distributing a document. An inaccurate TOC with wrong page numbers undermines the professionalism of the document.</p><h4>Document Properties and Metadata</h4><p><strong>Document properties</strong> (also called metadata) are descriptive details stored within the file that are not visible in the printed document but provide important information about the file. Common document properties include:</p><ul><li><strong>Title</strong> — The document's official title</li><li><strong>Author</strong> — The person who created or last edited the document</li><li><strong>Subject</strong> — A brief description of the document's topic</li><li><strong>Keywords/Tags</strong> — Searchable terms associated with the document</li><li><strong>Category</strong> — The document type or classification</li><li><strong>Comments</strong> — Notes about the document (e.g., \"Draft — pending legal review\")</li><li><strong>Company</strong> — The organization name</li></ul><p>To view and edit document properties, go to <strong>File > Info</strong>. The right side of the Info page displays the document properties. Select any property field to edit it. You can also access the full Properties dialog by selecting <strong>Properties > Advanced Properties</strong>.</p><p>In healthcare environments, document properties are important for several reasons:</p><ul><li><strong>Document management</strong> — Properties help you search for and organize files in Windows File Explorer and SharePoint</li><li><strong>Version tracking</strong> — The \"Comments\" field can note the document version, approval status, or review history</li><li><strong>Compliance</strong> — Some regulatory frameworks require documents to include specific metadata (author, creation date, approval status)</li><li><strong>Privacy</strong> — Be aware that document properties may contain personal information (author name, organization) that you might want to remove before sharing externally. Word's <strong>Document Inspector</strong> (File > Info > Check for Issues > Inspect Document) can find and remove hidden metadata.</li></ul>",
+        "wordCount": 590
+      },
+      {
+        "id": "table-2",
+        "type": "table",
+        "title": "Healthcare Document Templates: Common Types and Uses",
+        "sectionId": "section-3",
+        "placement": "after-section",
+        "table": {
+          "headers": [
+            "Template Type",
+            "Description",
+            "Key Elements",
+            "Healthcare Application"
+          ],
+          "rows": [
+            [
+              "Patient Intake Form",
+              "Collects patient demographics, insurance, and medical history",
+              "Form fields, checkboxes, signature lines, HIPAA notice",
+              "New patient registration at clinics, hospitals, and specialty practices"
+            ],
+            [
+              "Referral Letter",
+              "Professional letter referring a patient to another provider",
+              "Letterhead, patient info block, clinical summary, provider signature",
+              "Primary care to specialist referrals, inter-facility transfers"
+            ],
+            [
+              "Office Memo",
+              "Internal communication to staff about policies or announcements",
+              "To/From/Date/Subject header, body text, distribution list",
+              "Policy updates, schedule changes, compliance reminders"
+            ],
+            [
+              "Patient Education Handout",
+              "Informational document given to patients about a condition or procedure",
+              "Title, body text, bulleted lists, images, clinic contact info",
+              "Post-visit instructions, medication guides, wellness tips"
+            ],
+            [
+              "Meeting Agenda",
+              "Structured outline for a meeting or committee session",
+              "Meeting title, date/time, attendees, agenda items with times",
+              "Staff meetings, quality improvement committees, safety huddles"
+            ],
+            [
+              "Health Event Flyer",
+              "Promotional document for health events or campaigns",
+              "Eye-catching title, event details, images, call to action",
+              "Blood drives, flu shot clinics, health fairs, wellness workshops"
+            ]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-6",
+        "type": "text",
+        "title": "Putting It All Together: Creating a Professional Healthcare Policy Document",
+        "content": "<p>To conclude this lesson and this week's study of Microsoft Word, let us walk through a comprehensive scenario that brings together styles, themes, templates, building blocks, and document properties — all the professional tools you have learned.</p><blockquote><strong>Scenario:</strong> You are a healthcare administrator at Mountain View Medical Group. The compliance officer has asked you to create a new \"Infection Control Policy\" document that will be distributed to all staff. The document must be 8-10 pages, professionally formatted, consistently styled, include a table of contents, and carry the organization's branding. Here is how you would approach this task using the tools you learned today.</blockquote><h4>Step-by-Step Process</h4><ol><li><strong>Start with a template or blank document.</strong> Search for \"policy\" in the template gallery. If you find a suitable template, use it as a starting point. If not, start with a blank document and apply your organization's custom theme.</li><li><strong>Apply the organizational theme.</strong> Go to Design > Themes and select the custom Mountain View Medical Group theme (navy and teal colors, Inter headings, Calibri body text). This immediately establishes the professional color palette and font choices.</li><li><strong>Set up styles for the document.</strong> Ensure Heading 1, Heading 2, and Heading 3 styles are formatted to match your organizational standards (e.g., Heading 1 = Navy, 18pt, Bold; Heading 2 = Blue, 14pt, Bold; Heading 3 = Teal, 12pt, Bold Italic). Modify the Normal style if needed (e.g., Calibri 11pt, 1.15 spacing).</li><li><strong>Create the document structure using styles.</strong> Type your section headings — Purpose, Scope, Definitions, Policy Statement, Procedures, Responsibilities, Compliance, References — and apply Heading 1 to each. Add subsection headings with Heading 2. The Navigation Pane now shows a complete outline you can use to jump between sections.</li><li><strong>Add headers and footers.</strong> Insert the clinic logo and name in the header. Add \"Confidential — Internal Use Only\" and automatic page numbers in the footer.</li><li><strong>Insert building blocks.</strong> Use your saved HIPAA Disclaimer Quick Part in the compliance section. Insert a pre-built cover page from the Insert tab. Add a standard \"Document Revision History\" table from your saved Quick Parts.</li><li><strong>Generate the Table of Contents.</strong> Position your cursor after the cover page and insert an Automatic Table of Contents from References > Table of Contents. Because you applied heading styles consistently, the TOC generates perfectly.</li><li><strong>Set document properties.</strong> Go to File > Info and set the Title (\"Infection Control Policy\"), Author, Subject (\"Infection Prevention and Control\"), Keywords (\"infection control, policy, compliance, OSHA\"), and add a comment noting \"Version 1.0 — Pending compliance review.\"</li><li><strong>Final review.</strong> Run Spelling and Grammar check. Review in Print Preview. Update the Table of Contents one final time (F9). Save as .docx for editing and .pdf for distribution.</li></ol><p>This workflow demonstrates how professional document tools transform a potentially overwhelming task into a systematic, efficient process. Instead of spending hours manually formatting each heading, adjusting colors, and positioning elements, you let styles, themes, templates, and building blocks do the heavy lifting — allowing you to focus on what matters most: the <strong>content</strong>.</p><p>As you progress in your healthcare career, these skills will serve you in countless situations — from simple office memos to complex policy manuals, patient education materials, committee reports, and grant applications. The tools you have learned this week in Microsoft Word form the foundation of professional document creation that will set you apart as a competent, detail-oriented healthcare professional.</p>",
+        "wordCount": 620
+      }
+    ],
+    "activities": [
+      {
+        "type": "knowledge-check",
+        "id": "kc-2-3-1",
+        "title": "Understanding Styles",
+        "prompt": "A healthcare organization wants all policy documents to have consistent formatting, generate automatic Tables of Contents, and be navigable by screen readers for accessibility compliance. Which Word feature is MOST essential to achieve all three of these goals?",
+        "options": [
+          "Themes",
+          "Styles",
+          "Templates",
+          "Building Blocks"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Styles are the most essential feature for achieving all three goals. Styles ensure consistent formatting of headings and body text throughout the document. Word's automatic Table of Contents is generated based on heading styles (Heading 1, Heading 2, etc.). Screen readers rely on heading styles to navigate document structure, making styles critical for accessibility. Themes control the color palette and fonts, templates provide starting layouts, and building blocks offer reusable content — but only styles directly enable all three requirements simultaneously.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-2-3-2",
+        "title": "Themes vs. Styles vs. Templates",
+        "prompt": "A medical office creates the same patient intake form every time a new specialty clinic opens. The form always has the same layout, logo, fields, and formatting. Which Word feature is the BEST tool for this recurring need?",
+        "options": [
+          "Apply a new theme each time the form is needed",
+          "Use the Format Painter to copy formatting from an old form",
+          "Save the form as a Word template (.dotx) and create new forms from it",
+          "Modify the default Normal style to match the form's formatting"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A Word template (.dotx) is the best solution for documents that are created repeatedly with the same layout, formatting, and standard content. Saving the patient intake form as a template means that every time a new clinic opens, staff can go to File > New, select the template, and have a perfectly formatted form ready to customize. The original template remains unchanged. A theme only controls colors and fonts; the Format Painter is manual and time-consuming; and modifying the Normal style would affect all documents, not just the intake form.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-2-3-3",
+        "title": "Table of Contents and Document Properties",
+        "prompt": "After adding three new sections to a 25-page clinic policy manual, you notice the Table of Contents still shows the old page numbers. What should you do?",
+        "options": [
+          "Delete the Table of Contents and create a new one from scratch",
+          "Manually type the correct page numbers into the Table of Contents",
+          "Select inside the Table of Contents and press F9 (or select Update Table), then select 'Update entire table'",
+          "Change the heading styles to force the Table of Contents to refresh"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The correct approach is to select inside the Table of Contents and press F9 (or select the 'Update Table' button that appears above the TOC), then select 'Update entire table.' This tells Word to rebuild the TOC, picking up any new headings, changed headings, and updated page numbers. You should select 'Update entire table' rather than 'Update page numbers only' because you added new sections (new headings). There is no need to delete and recreate the TOC — the update function handles everything automatically.",
+        "placement": "end-of-lesson"
+      }
+    ]
+  },
+  "videoResources": [
+    {
+      "title": "How to Add Branded Templates to Word, Excel, and PowerPoint",
+      "url": "https://www.youtube.com/watch?v=zepTA6Axb38",
+      "source": "Kevin Stratvert",
+      "duration": "10:00",
+      "placement": "after-section",
+      "sectionId": "section-2"
+    },
+    {
+      "title": "Microsoft OneDrive Complete Tutorial for Beginners",
+      "url": "https://www.youtube.com/watch?v=njJr751_tP4",
+      "source": "Kevin Stratvert",
+      "duration": "21:00",
+      "placement": "after-section",
+      "sectionId": "section-4"
+    }
+  ],
+  "metadata": {
+    "totalWordCount": 3530,
+    "estimatedReadingTime": "15 minutes",
+    "bloomsLevel": "Creating",
+    "citations": [
+      "Microsoft. (2026). Apply styles in Word. Retrieved from https://support.microsoft.com/en-us/office/apply-styles-in-word-f8b96097-4d25-4fac-8200-6139c8093109",
+      "Microsoft. (2026). Change a theme and make it the default in Word. Retrieved from https://support.microsoft.com/en-us/office/change-a-theme-and-make-it-the-default-in-word-c846f997-968e-4dac-b585-a28a8a1b2b76",
+      "Microsoft. (2026). Create a template. Retrieved from https://support.microsoft.com/en-us/office/create-a-template-86a1d089-5ae2-4d53-9042-1191bce57deb",
+      "Microsoft. (2026). Insert a table of contents. Retrieved from https://support.microsoft.com/en-us/office/insert-a-table-of-contents-882e8564-0edb-435e-84b5-1d8552571df4",
+      "Microsoft Learn. (2026). Create and manage long documents with Word. Retrieved from https://learn.microsoft.com/en-us/training/modules/create-manage-long-documents-word/"
+    ],
+    "healthcareContext": {
+      "scenariosIncluded": [
+        "Creating a patient intake form from a Word template for a new specialty clinic",
+        "Applying organizational styles to a multi-page clinic policy document",
+        "Building a comprehensive Infection Control Policy document using all professional tools",
+        "Saving a HIPAA disclaimer as a Quick Part for reuse across all compliance documents"
+      ],
+      "applicationsHighlighted": [
+        "Styles for consistent healthcare document formatting and accessibility compliance",
+        "Themes for organizational branding across all clinic documents",
+        "Templates for standardized healthcare forms (intake, referral, memos)",
+        "Table of Contents for navigating long policy manuals and procedure guides",
+        "Document properties for compliance tracking, version management, and privacy",
+        "Quick Parts for reusable HIPAA notices and standard text blocks"
+      ]
+    }
+  }
+}

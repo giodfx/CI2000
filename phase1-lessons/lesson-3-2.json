@@ -1,0 +1,237 @@
+{
+  "lessonId": "lesson-3-2",
+  "moduleId": "unit-3",
+  "title": "Multimedia & Visual Communication",
+  "duration": 90,
+  "deliveryMode": "async",
+  "objectives": [
+    "Insert and configure multimedia elements including images, audio, and video (CO-5)",
+    "Apply slide transitions and object animations purposefully (CO-5)",
+    "Create SmartArt graphics and charts to visualize healthcare information (CO-5)",
+    "Record narration and create video presentations in PowerPoint (CO-5)"
+  ],
+  "sourceChunks": [
+    {
+      "source": "https://support.microsoft.com/en-us/office/add-and-delete-audio-in-your-powerpoint-presentation-c3b2a9fd-2547-41d9-9182-3dfaa58f1316",
+      "sections": ["Add audio to a slide", "Record audio", "Audio playback options"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/insert-a-video-from-your-pc-in-powerpoint-8340ec69-4cee-4fe1-ab96-4849154bc6db",
+      "sections": ["Insert a video", "Trim a video", "Set playback options"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/animate-text-or-objects-in-powerpoint-305a1c94-83b1-4778-8df5-fcf7a9b7b7c6",
+      "sections": ["Add animations", "Animation types", "Animation Pane", "Reorder animations"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/add-transitions-between-slides-in-powerpoint-7e4dc652-e30b-4522-8794-ff643264e7d0",
+      "sections": ["Add a transition", "Set transition timing", "Apply to all slides"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/create-a-smartart-graphic-from-scratch-fac94c93-500b-4a0a-97af-124b6c0ec3a1",
+      "sections": ["Choose a SmartArt layout", "Add text to SmartArt", "Change SmartArt styles"]
+    },
+    {
+      "source": "https://learn.microsoft.com/en-us/training/modules/add-visual-appeal-to-powerpoint/",
+      "sections": ["Add visual appeal to PowerPoint", "Working with media and graphics"]
+    }
+  ],
+  "content": {
+    "sections": [
+      {
+        "id": "section-1",
+        "type": "text",
+        "title": "Advanced Image Editing in PowerPoint",
+        "content": "<p>In Lesson 3-1, you learned how to insert and position images on slides. Now you will explore PowerPoint&rsquo;s built-in photo editing tools that let you refine images without leaving the application. These tools are especially valuable in healthcare presentations where visual clarity is critical &mdash; a poorly lit photograph of a medical device or a distractingly colored background image can undermine an otherwise excellent training slide.</p><h4>Corrections: Brightness, Contrast, and Sharpness</h4><p>Select an image and navigate to the <strong>Picture Format tab &gt; Corrections</strong>. PowerPoint displays a grid of thumbnail previews showing various brightness and contrast combinations. Hover over each to preview the effect live on your slide, then select to apply. You can also select <strong>Picture Corrections Options</strong> at the bottom of the menu for fine-grained slider controls. In healthcare presentations, you might need to brighten a photo taken in a dimly lit clinical environment or increase contrast on a screenshot of an EHR interface to make text more legible.</p><h4>Color Adjustments and Recoloring</h4><p>The <strong>Color</strong> option in the Picture Format tab offers three categories of adjustments:</p><ul><li><strong>Color Saturation</strong> &ndash; Increase or decrease the intensity of colors in the image. Reducing saturation can create a muted, professional tone; increasing it makes colors more vivid.</li><li><strong>Color Tone</strong> &ndash; Shift the overall warmth (orange tint) or coolness (blue tint) of the image. Adjusting tone can help match an image to your presentation&rsquo;s color palette.</li><li><strong>Recolor</strong> &ndash; Apply a monochromatic color overlay to the entire image. This is useful for creating a consistent visual style &mdash; for example, recoloring several images in your organization&rsquo;s brand blue to create a cohesive look across a set of training slides.</li></ul><h4>Cropping and Crop to Shape</h4><p>The <strong>Crop</strong> tool removes unwanted portions of an image. Select the image, select <strong>Crop</strong> on the Picture Format tab, and drag the black handles inward to frame only the area you want to keep. For creative effects, use <strong>Crop to Shape</strong> to cut the image into a circle, oval, rounded rectangle, or other shape. In a healthcare staff directory slide, cropping headshot photos into circles creates a clean, modern look.</p><h4>Remove Background</h4><p>PowerPoint&rsquo;s <strong>Remove Background</strong> tool (Picture Format tab) automatically detects the subject of a photograph and removes the background, leaving a transparent area. While not as precise as professional photo editing software, it works well for simple images. In healthcare contexts, you might use this to remove the background from a product image of a medical device so you can place it on a colored slide background without a distracting rectangular photo border.</p><h4>Compressing Images</h4><p>Large, high-resolution images can inflate your file size, making the presentation slow to open and difficult to email. Use <strong>Picture Format &gt; Compress Pictures</strong> to reduce image file size. Choose a target resolution based on your intended use: <em>HD (330 ppi)</em> for screen viewing, <em>Print (220 ppi)</em> for printed handouts, or <em>Email (96 ppi)</em> for the smallest file size. In healthcare settings where presentations are often shared via email or uploaded to a learning management system (LMS), compression is essential.</p><blockquote><strong>Healthcare Connection:</strong> A nurse educator is preparing a training on proper wound care. She inserts clinical photographs, increases their brightness and contrast for clarity, crops them to focus on the relevant area, and compresses the images so the file can be uploaded to the clinic&rsquo;s shared drive without exceeding the 25 MB email attachment limit.</blockquote>",
+        "wordCount": 580
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "title": "SmartArt Graphics: Visualizing Healthcare Processes",
+        "content": "<p><strong>SmartArt</strong> is one of PowerPoint&rsquo;s most powerful features for transforming text-based information into professional visual diagrams. Instead of describing a process in bullet points, you can display it as a visual flowchart, hierarchy, or cycle diagram that audiences grasp at a glance. For healthcare professionals, SmartArt is invaluable for illustrating clinical workflows, organizational structures, patient care pathways, and decision trees.</p><h4>Inserting SmartArt</h4><p>To create a SmartArt graphic, navigate to <strong>Insert &gt; SmartArt</strong>. The <strong>Choose a SmartArt Graphic</strong> dialog box organizes available layouts into categories. Select a category from the left panel, browse the layouts in the center, and read a description on the right before selecting <strong>OK</strong> to insert it.</p><h4>SmartArt Categories</h4><p>Each SmartArt category is designed for a specific type of information:</p><ul><li><strong>List</strong> &ndash; Displays non-sequential information or grouped items. Use for listing department responsibilities, patient rights, or clinic services.</li><li><strong>Process</strong> &ndash; Shows steps in a sequential workflow. Ideal for patient check-in procedures, medication administration steps, or lab specimen handling protocols.</li><li><strong>Cycle</strong> &ndash; Illustrates a repeating process. Use for quality improvement cycles (Plan-Do-Study-Act), infection control review processes, or recurring scheduling patterns.</li><li><strong>Hierarchy</strong> &ndash; Displays organizational charts or ranked relationships. Perfect for clinic organizational charts, triage priority levels, or chain-of-command structures.</li><li><strong>Relationship</strong> &ndash; Shows connections between concepts. Use for illustrating how departments interact, how data flows between systems, or how patient care involves multiple stakeholders.</li><li><strong>Matrix</strong> &ndash; Displays components in quadrants. Useful for risk assessment matrices or priority grids used in healthcare quality improvement.</li><li><strong>Pyramid</strong> &ndash; Shows proportional or hierarchical relationships. Applicable for illustrating Maslow&rsquo;s hierarchy of needs in patient-centered care or triage classification levels.</li><li><strong>Picture</strong> &ndash; Incorporates images into the diagram structure. Use when photos enhance understanding, such as showing equipment at each stage of a procedure.</li></ul><h4>Adding and Editing Text in SmartArt</h4><p>After inserting a SmartArt graphic, a <strong>Text Pane</strong> appears to the left (toggle it with the small arrow on the left edge of the SmartArt). Type your content in the Text Pane &mdash; each line of text corresponds to a shape in the diagram. Press <strong>Enter</strong> to add a new shape, <strong>Tab</strong> to indent (creating a sub-item), and <strong>Shift+Tab</strong> to promote an item to a higher level. You can also select directly inside any shape on the diagram and type.</p><h4>Formatting SmartArt</h4><p>When a SmartArt graphic is selected, two contextual tabs appear on the Ribbon:</p><ul><li><strong>SmartArt Design tab</strong> &ndash; Change the overall layout, add or remove shapes, promote/demote items, switch to a different SmartArt type, apply color themes, and choose from SmartArt Styles (flat, 3D, polished, etc.).</li><li><strong>Format tab</strong> &ndash; Customize individual shapes within the SmartArt: change fill colors, outlines, effects, text formatting, and size.</li></ul><p>When selecting SmartArt colors, the <strong>Change Colors</strong> button offers palettes that coordinate with your presentation&rsquo;s theme. For a healthcare presentation using a blue-and-teal color scheme, choose a palette from the &ldquo;Colorful&rdquo; or &ldquo;Accent&rdquo; groups that aligns with your organization&rsquo;s branding.</p><blockquote><strong>Healthcare Connection:</strong> A clinic manager uses a <em>Process</em> SmartArt to illustrate the patient check-in workflow: <strong>Patient Arrives</strong> &rarr; <strong>Sign In at Kiosk</strong> &rarr; <strong>Insurance Verification</strong> &rarr; <strong>Vitals Taken</strong> &rarr; <strong>Provider Exam</strong> &rarr; <strong>Checkout &amp; Follow-Up</strong>. Each step is a distinct shape in the diagram, making the workflow immediately clear to new staff during orientation training.</blockquote>",
+        "wordCount": 610
+      },
+      {
+        "id": "table-1",
+        "type": "table",
+        "title": "SmartArt Graphic Types and Healthcare Applications",
+        "sectionId": "section-2",
+        "placement": "after-section",
+        "table": {
+          "headers": ["SmartArt Category", "What It Shows", "Healthcare Use Examples"],
+          "rows": [
+            ["List", "Non-sequential items or grouped information", "Clinic services offered, patient bill of rights, employee onboarding checklist"],
+            ["Process", "Sequential steps in a workflow", "Patient check-in procedure, medication administration 5 Rights, specimen collection steps"],
+            ["Cycle", "A repeating or circular process", "Quality improvement (PDSA cycle), annual compliance review, infection surveillance rotation"],
+            ["Hierarchy", "Organizational or ranked relationships", "Clinic organizational chart, triage priority levels (ESI 1-5), approval chain for referrals"],
+            ["Relationship", "Connections between concepts", "Interdepartmental collaboration, patient care team roles, EHR data flow between systems"],
+            ["Matrix", "Components in quadrant arrangement", "Risk assessment grid, priority matrix for quality improvement initiatives"],
+            ["Pyramid", "Proportional or hierarchical layers", "Triage levels, Maslow's hierarchy in patient-centered care, healthcare career progression"],
+            ["Picture", "Diagram with integrated images", "Equipment at each procedure step, staff photos in organizational chart, facility tour guide"]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "title": "Audio and Video: Adding Multimedia to Presentations",
+        "content": "<p>Multimedia elements &mdash; audio clips, narration recordings, and video &mdash; transform a static slide deck into a rich, engaging learning experience. In healthcare training, multimedia is particularly effective: a video demonstration of a hand-hygiene technique or a narrated walkthrough of an EHR workflow communicates information that text and images alone cannot fully capture.</p><h4>Inserting Audio</h4><p>Navigate to <strong>Insert &gt; Audio</strong> to access two audio sources:</p><ul><li><strong>Audio on My PC</strong> &ndash; Insert a pre-existing audio file (MP3, WAV, WMA, MIDI, or AAC). In a healthcare context, you might insert a short audio clip of a patient scenario to set the scene for a case study discussion.</li><li><strong>Record Audio</strong> &ndash; Record your voice directly through PowerPoint using your computer&rsquo;s microphone. A small recording dialog box appears where you name the clip, select <strong>Record</strong>, speak, and select <strong>Stop</strong>. The recording is embedded directly on the current slide.</li></ul><p>After inserting audio, a speaker icon appears on the slide. Select it to reveal the <strong>Audio Format</strong> and <strong>Playback</strong> tabs. Key playback options include:</p><ul><li><strong>Start</strong> &ndash; Choose <em>Automatically</em> (plays when the slide appears), <em>On Click</em> (plays when the speaker icon is clicked), or <em>In Click Sequence</em> (plays as part of the animation sequence).</li><li><strong>Play Across Slides</strong> &ndash; Check this box if the audio should continue playing through multiple slides, useful for background music during a slide show.</li><li><strong>Hide During Show</strong> &ndash; Hides the speaker icon so the audience does not see it during the presentation.</li><li><strong>Loop Until Stopped</strong> &ndash; Repeats the audio continuously. Useful for looping ambient sound in a kiosk-style waiting room display.</li><li><strong>Trim Audio</strong> &ndash; Drag the green (start) and red (end) markers on the audio waveform to trim the clip to the desired length.</li></ul><h4>Recording Narration for an Entire Presentation</h4><p>For self-paced e-learning modules, you can narrate your entire presentation by going to <strong>Slide Show &gt; Record Slide Show</strong>. This feature records your voice alongside slide timings, allowing the presentation to play automatically with your narration. This is invaluable for creating patient education videos that can be played on a loop in a clinic waiting room or embedded in an online patient portal.</p><h4>Inserting Video</h4><p>Video adds a powerful dimension to healthcare training. Navigate to <strong>Insert &gt; Video</strong> for two options:</p><ul><li><strong>This Device</strong> &ndash; Insert a video file stored on your computer. PowerPoint supports MP4, WMV, and AVI formats, with MP4 being the most universally compatible.</li><li><strong>Online Video</strong> &ndash; Embed a video from a web source by pasting a URL or embed code. Note that online videos require an internet connection during playback.</li></ul><p>After inserting a video, the <strong>Video Format</strong> and <strong>Playback</strong> tabs provide controls for:</p><ul><li><strong>Trim Video</strong> &ndash; Set start and end points to show only a relevant portion of a longer recording.</li><li><strong>Poster Frame</strong> &ndash; Set the image displayed before the video plays. Choose a specific frame from the video or insert a custom image.</li><li><strong>Start options</strong> &ndash; Automatically or On Click, similar to audio settings.</li><li><strong>Video styles, borders, and effects</strong> &ndash; Apply visual formatting to the video frame to match your presentation&rsquo;s design.</li></ul><blockquote><strong>Healthcare Connection:</strong> A patient safety coordinator creates a training on proper sharps disposal. She inserts a 90-second MP4 video showing the correct technique, trims it to remove the first 5 seconds of dead time, sets it to play automatically when the slide appears, and adds a poster frame showing the sharps container so trainees know what to expect before the video begins.</blockquote>",
+        "wordCount": 630
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "title": "Slide Transitions: Creating Smooth Visual Flow",
+        "content": "<p>A <strong>transition</strong> is the visual effect that occurs when one slide replaces another during a slide show. Transitions guide the audience&rsquo;s eye, signal topic changes, and create a polished viewing experience. However, overusing dramatic transitions can distract the audience and undermine your message &mdash; especially in professional healthcare presentations where clarity is paramount.</p><h4>Applying Transitions</h4><p>Select a slide (or multiple slides using Ctrl+Click), then navigate to the <strong>Transitions tab</strong>. The transition gallery displays effects organized into three categories:</p><ul><li><strong>Subtle</strong> &ndash; Simple, understated effects like Fade, Push, Wipe, and Morph. These are appropriate for most professional and healthcare presentations because they do not draw attention away from the content.</li><li><strong>Exciting</strong> &ndash; More dramatic effects like Vortex, Shred, Origami, and Fracture. Use these sparingly and only when the visual effect reinforces the message &mdash; for example, a Shred transition might work on a &ldquo;Breaking Down Barriers to Care&rdquo; slide.</li><li><strong>Dynamic Content</strong> &ndash; Effects that move individual objects on the slide rather than the entire slide, such as Pan, Conveyor, and Rotate. These can be effective for presentations that emphasize data flow or process progression.</li></ul><p>Select any transition to preview it immediately on the selected slide. A small star icon appears next to the slide thumbnail in the panel, indicating that a transition has been applied.</p><h4>Transition Options and Timing</h4><p>After selecting a transition, configure its settings in the <strong>Timing group</strong> on the Transitions tab:</p><ul><li><strong>Sound</strong> &ndash; Add an optional sound effect (click, chime, drumroll, etc.) that plays with the transition. In healthcare presentations, sound effects are generally inappropriate and distracting; use them only for special emphasis in informal or gamified training scenarios.</li><li><strong>Duration</strong> &ndash; Control how long the transition takes, measured in seconds. A duration of 0.50 to 1.00 seconds is typical for professional presentations. Too fast feels abrupt; too slow feels sluggish.</li><li><strong>Advance Slide &ndash; On Mouse Click</strong> &ndash; The slide advances when the presenter clicks the mouse or presses a key. This is the default for presenter-led sessions.</li><li><strong>Advance Slide &ndash; After (seconds)</strong> &ndash; The slide advances automatically after a specified time interval. This is essential for self-running presentations, such as a patient education slide show on a waiting room screen.</li></ul><h4>Applying Transitions Consistently</h4><p>For a professional look, use the <strong>same transition</strong> throughout most of your presentation. Apply a transition to one slide, then select <strong>Apply To All</strong> to extend it to every slide. Reserve a different transition for specific moments that warrant visual emphasis &mdash; such as a section change or a key reveal. Consistency signals professionalism, while random transition changes signal a lack of attention to detail.</p><h4>The Morph Transition</h4><p>The <strong>Morph</strong> transition is a powerful, modern effect available in Microsoft 365. It automatically animates the movement of objects from one slide to the next &mdash; if an image is in the top-left corner on Slide 1 and the center on Slide 2, Morph smoothly moves it between positions. This creates elegant motion effects without manually configuring animations. In a healthcare training, Morph can illustrate a patient&rsquo;s journey through a facility by moving an icon from the reception area to the exam room to the lab across consecutive slides.</p><blockquote><strong>Healthcare Connection:</strong> A health information manager creates a self-running presentation about HIPAA compliance for new employees. She applies a consistent <em>Fade</em> transition to all slides with a 0.70-second duration and sets each slide to advance automatically after 15 seconds, ensuring the presentation loops smoothly in the HR training room.</blockquote>",
+        "wordCount": 600
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "title": "Object Animations: Controlling Content Reveal",
+        "content": "<p>While transitions control the movement <em>between</em> slides, <strong>animations</strong> control the movement of individual objects <em>within</em> a slide. Animations allow you to reveal bullet points one at a time, draw attention to a key image, or build a diagram piece by piece &mdash; directing the audience&rsquo;s focus exactly where you want it. In healthcare training, purposeful animations can reinforce learning by revealing information progressively, preventing cognitive overload.</p><h4>Animation Types</h4><p>PowerPoint provides four categories of animation effects, each serving a different purpose:</p><ul><li><strong>Entrance animations</strong> &ndash; Control how an object appears on the slide. Examples include Appear, Fade In, Fly In, Float In, and Zoom. Use entrance animations to introduce new content, such as revealing each step of a medication administration checklist one at a time.</li><li><strong>Emphasis animations</strong> &ndash; Highlight an object already visible on the slide. Examples include Pulse, Spin, Grow/Shrink, and Teeter. Use emphasis to draw attention to a critical piece of information, such as pulsing a warning icon next to a drug interaction alert.</li><li><strong>Exit animations</strong> &ndash; Control how an object disappears from the slide. Examples include Fade Out, Fly Out, Float Out, and Shrink &amp; Turn. Use exit animations to remove previous content before introducing new content, such as clearing one set of patient data before displaying the next case study.</li><li><strong>Motion Path animations</strong> &ndash; Move an object along a custom or preset path across the slide. Preset paths include lines, arcs, turns, and loops. Custom motion paths let you draw a freeform path. In healthcare presentations, motion paths can illustrate the flow of blood through the circulatory system or the path a patient takes through a facility.</li></ul><h4>Applying Animations</h4><p>To animate an object, select it and navigate to the <strong>Animations tab</strong>. Select an animation from the gallery to apply it. The object receives a small numbered tag indicating its position in the animation sequence for that slide. Key settings in the Animations tab include:</p><ul><li><strong>Effect Options</strong> &ndash; Modify the animation direction (e.g., Fly In from left, right, top, or bottom) or variation (e.g., Fade In by paragraph versus all at once).</li><li><strong>Trigger</strong> &ndash; Determine when the animation plays: <em>On Click</em> (presenter clicks to trigger), <em>With Previous</em> (plays simultaneously with the preceding animation), or <em>After Previous</em> (plays automatically after the preceding animation finishes).</li><li><strong>Duration</strong> &ndash; How long the animation takes to complete, in seconds. Shorter durations (0.25&ndash;0.50 seconds) feel snappy; longer durations (1.00&ndash;2.00 seconds) feel more gradual.</li><li><strong>Delay</strong> &ndash; An optional pause before the animation starts, useful for staggering multiple animations.</li></ul><h4>The Animation Pane</h4><p>For slides with multiple animated objects, the <strong>Animation Pane</strong> (Animations tab &gt; Animation Pane) is essential. It displays a chronological list of every animation on the current slide, showing each object&rsquo;s name, animation type, trigger, and timing. From the Animation Pane, you can:</p><ul><li>Reorder animations by dragging them up or down in the list.</li><li>Adjust timing relationships between animations (On Click, With Previous, After Previous).</li><li>Fine-tune durations and delays for precise control.</li><li>Preview the full animation sequence by selecting <strong>Play From</strong>.</li></ul><h4>Best Practices for Healthcare Animations</h4><p>Animations should <strong>serve a purpose</strong>, not decorate. Follow these guidelines for professional healthcare presentations:</p><ul><li><strong>Reveal content progressively</strong> &ndash; Animate bullet points to appear one at a time using <em>Appear</em> or <em>Fade In</em>. This keeps the audience focused on the current point rather than reading ahead.</li><li><strong>Use entrance animations most often</strong> &ndash; They control content flow naturally. Reserve emphasis and exit animations for special situations.</li><li><strong>Avoid distracting effects</strong> &ndash; Effects like Bounce, Swivel, and Spin can feel unprofessional in clinical training contexts. Stick to Appear, Fade, and Fly In for a polished look.</li><li><strong>Limit animations per slide</strong> &ndash; If every object on a slide is animated differently, the audience focuses on the effects rather than the content. Use the same animation type for similar objects.</li><li><strong>Test with your audience in mind</strong> &ndash; Consider viewers with visual sensitivities or vestibular disorders. Rapid motion or flashing effects can cause discomfort. Subtle, smooth animations are always the safest choice.</li></ul><blockquote><strong>Healthcare Connection:</strong> A clinical educator builds a training slide on the &ldquo;Five Rights of Medication Administration&rdquo; (Right Patient, Right Drug, Right Dose, Right Route, Right Time). She uses a <em>Fade In</em> entrance animation triggered <em>On Click</em> for each bullet point, allowing her to discuss each Right thoroughly before revealing the next. The Animation Pane confirms the five animations play in the correct order.</blockquote>",
+        "wordCount": 740
+      },
+      {
+        "id": "table-2",
+        "type": "table",
+        "title": "Animation Types and Appropriate Healthcare Uses",
+        "sectionId": "section-5",
+        "placement": "after-section",
+        "table": {
+          "headers": ["Animation Type", "What It Does", "Examples", "Appropriate Healthcare Use"],
+          "rows": [
+            ["Entrance", "Controls how an object appears on the slide", "Appear, Fade In, Fly In, Float In, Zoom", "Revealing checklist items one at a time, introducing new concepts progressively, building diagrams step by step"],
+            ["Emphasis", "Highlights an object already on the slide", "Pulse, Grow/Shrink, Spin, Bold Reveal, Color Change", "Drawing attention to a critical safety warning, highlighting a key statistic, emphasizing a changed value in a data table"],
+            ["Exit", "Controls how an object leaves the slide", "Fade Out, Fly Out, Float Out, Shrink & Turn", "Removing a previous case study before revealing the next, clearing completed checklist items, transitioning between scenarios"],
+            ["Motion Path", "Moves an object along a defined path", "Lines, Arcs, Turns, Loops, Custom Path", "Illustrating patient flow through a facility, showing blood flow paths, demonstrating the route of a referral through departments"]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-6",
+        "type": "text",
+        "title": "Creating Video Presentations and Accessibility",
+        "content": "<p>PowerPoint can do more than support live presentations &mdash; it can produce standalone video files and self-running presentations that reach audiences beyond the conference room. These features are increasingly important in healthcare, where training must reach staff across multiple shifts, remote workers, and even patients at home.</p><h4>Recording a Slide Show</h4><p>The <strong>Record Slide Show</strong> feature (Slide Show tab &gt; Record Slide Show) captures your narration, slide timings, and optional webcam video as you present through each slide. PowerPoint records your voice through the microphone and your face through the webcam (if enabled), embedding both into the presentation file. After recording, each slide plays automatically with your narration when the file is opened in Slide Show mode.</p><p>Recording tips for healthcare professionals:</p><ul><li>Use a quiet room and an external microphone for clear audio.</li><li>Speak at a moderate pace &mdash; healthcare terminology can be unfamiliar to new staff, so allow extra time for complex terms.</li><li>Pause briefly between slides to create natural transitions.</li><li>If you make a mistake on a slide, you can re-record just that slide without redoing the entire presentation.</li></ul><h4>Exporting as Video</h4><p>To share your narrated presentation as a standalone video, navigate to <strong>File &gt; Export &gt; Create a Video</strong>. Choose a video quality:</p><ul><li><strong>Ultra HD (4K)</strong> &ndash; Highest quality, largest file. Best for presentations displayed on large screens.</li><li><strong>Full HD (1080p)</strong> &ndash; Excellent quality, recommended for most healthcare training videos.</li><li><strong>HD (720p)</strong> &ndash; Good quality, smaller file. Suitable for LMS uploads or email distribution.</li><li><strong>Standard (480p)</strong> &ndash; Lowest quality, smallest file. Acceptable for small-screen viewing or bandwidth-limited situations.</li></ul><p>Choose whether to use recorded timings and narrations, then select <strong>Create Video</strong>. PowerPoint exports the file as an MP4 video. This video can be uploaded to a learning management system, shared on a clinic&rsquo;s intranet, embedded in a patient portal, or played on waiting room screens.</p><h4>Accessibility: Making Multimedia Inclusive</h4><p>Healthcare organizations serve diverse populations, including individuals with disabilities. Accessible presentations ensure that <em>everyone</em> can benefit from your content. PowerPoint provides several accessibility features you should use consistently:</p><ul><li><strong>Alt text for images</strong> &ndash; Select any image, right-click, choose <strong>Edit Alt Text</strong>, and type a concise description of what the image shows. Screen readers use alt text to describe images to users with visual impairments. For a photo of a nurse washing hands, good alt text would be: &ldquo;Healthcare worker performing hand hygiene at a clinical sink using soap and water.&rdquo;</li><li><strong>Alt text for SmartArt and charts</strong> &ndash; SmartArt graphics and charts also need alt text describing the information they convey, not just their visual appearance.</li><li><strong>Slide reading order</strong> &ndash; Navigate to <strong>Home &gt; Arrange &gt; Selection Pane</strong> to view and reorder objects on each slide. Screen readers read objects from bottom to top in the Selection Pane, so arrange items in the logical reading order (title first, then content, then images).</li><li><strong>Captions for audio and video</strong> &ndash; Add closed captions to embedded video using the <strong>Playback tab &gt; Insert Captions</strong> feature (supports WebVTT caption files). For narrated presentations, provide a transcript or use PowerPoint&rsquo;s built-in <strong>Subtitles</strong> feature during live presentations (Slide Show tab &gt; Always Use Subtitles).</li><li><strong>Accessibility Checker</strong> &ndash; Run <strong>Review &gt; Check Accessibility</strong> to scan your presentation for common issues. The checker flags missing alt text, low-contrast text, slides without titles, and other accessibility problems, providing specific recommendations for each.</li></ul><blockquote><strong>Healthcare Connection:</strong> A health information manager creates a HIPAA training video by recording narration over a 20-slide presentation and exporting it as a 1080p MP4 video. She adds alt text to every image, sets the correct reading order on each slide, and runs the Accessibility Checker before exporting. The final video is uploaded to the clinic&rsquo;s LMS, where employees can complete the training on their own schedule &mdash; across all shifts and locations.</blockquote>",
+        "wordCount": 670
+      }
+    ],
+    "activities": [
+      {
+        "type": "knowledge-check",
+        "id": "kc-3-2-1",
+        "title": "SmartArt Selection for Healthcare Workflows",
+        "prompt": "A clinic manager wants to create a visual diagram showing the sequential steps a patient follows from arrival to checkout: Arrive, Check In, Verify Insurance, Take Vitals, See Provider, Check Out. Which SmartArt category is BEST suited for this diagram?",
+        "options": [
+          "Hierarchy",
+          "Process",
+          "Relationship",
+          "Matrix"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Process category is specifically designed for showing sequential steps in a workflow. A Process SmartArt arranges items in a directional flow (typically left to right or top to bottom), which is perfect for illustrating a patient's step-by-step journey from arrival through checkout. Hierarchy shows ranked relationships, Relationship shows connections between concepts, and Matrix displays items in quadrants.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-3-2-2",
+        "title": "Animation Best Practices",
+        "prompt": "A clinical educator is creating a training presentation and wants bullet points to appear one at a time so she can discuss each point before the next one is visible. Which animation approach is MOST appropriate?",
+        "options": [
+          "Apply a Bounce entrance animation to each bullet triggered After Previous with no delay",
+          "Apply a Spin emphasis animation to highlight each bullet as it appears",
+          "Apply a Fade In entrance animation to each bullet triggered On Click",
+          "Apply random different animations to each bullet for visual variety"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A Fade In entrance animation triggered On Click is the most professional and effective approach. It provides a smooth, non-distracting appearance for each bullet, and the On Click trigger gives the presenter full control over when each point is revealed. Bounce is too casual for clinical training, Spin emphasis does not control when items appear, and random animations look unprofessional and distract from the content.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-3-2-3",
+        "title": "Presentation Accessibility",
+        "prompt": "A health educator has finished creating a training presentation with images, SmartArt, and an embedded video. Before distributing it to clinic staff, which accessibility step should she complete FIRST?",
+        "options": [
+          "Add colorful borders to all images to make them stand out",
+          "Run the Accessibility Checker (Review > Check Accessibility) to identify and fix issues",
+          "Add as many animations as possible to make the presentation engaging",
+          "Convert all text to WordArt for visual appeal"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Running the Accessibility Checker (Review > Check Accessibility) is the essential first step before distributing a presentation. It automatically scans for missing alt text on images and SmartArt, slides without titles, incorrect reading order, and other accessibility barriers. The checker provides specific recommendations for fixing each issue, ensuring the presentation is usable by staff members with disabilities. Colorful borders, excessive animations, and WordArt do not improve accessibility and may actually hinder it.",
+        "placement": "end-of-lesson"
+      }
+    ]
+  },
+  "videoResources": [
+    {
+      "title": "Create a SmartArt Graphic from Scratch",
+      "url": "https://support.microsoft.com/en-us/office/create-a-smartart-graphic-from-scratch-fac94c93-500b-4a0a-97af-124b6c0ec3a1",
+      "duration": "3:00",
+      "placement": "after-section",
+      "sectionId": "section-2"
+    },
+    {
+      "title": "Animate Text or Objects in PowerPoint",
+      "url": "https://support.microsoft.com/en-us/office/animate-text-or-objects-in-powerpoint-305a1c94-83b1-4778-8df5-fcf7a9b7b7c6",
+      "duration": "4:00",
+      "placement": "after-section",
+      "sectionId": "section-5"
+    },
+    {
+      "title": "Add Visual Appeal to PowerPoint - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/add-visual-appeal-to-powerpoint/",
+      "duration": "5:00",
+      "placement": "after-section",
+      "sectionId": "section-6"
+    }
+  ],
+  "metadata": {
+    "totalWordCount": 3830,
+    "estimatedReadingTime": "17 minutes",
+    "bloomsLevel": "Applying",
+    "citations": [
+      "Microsoft. (2026). Add and delete audio in your PowerPoint presentation. Retrieved from https://support.microsoft.com/en-us/office/add-and-delete-audio-in-your-powerpoint-presentation-c3b2a9fd-2547-41d9-9182-3dfaa58f1316",
+      "Microsoft. (2026). Insert a video from your PC in PowerPoint. Retrieved from https://support.microsoft.com/en-us/office/insert-a-video-from-your-pc-in-powerpoint-8340ec69-4cee-4fe1-ab96-4849154bc6db",
+      "Microsoft. (2026). Animate text or objects in PowerPoint. Retrieved from https://support.microsoft.com/en-us/office/animate-text-or-objects-in-powerpoint-305a1c94-83b1-4778-8df5-fcf7a9b7b7c6",
+      "Microsoft. (2026). Add transitions between slides in PowerPoint. Retrieved from https://support.microsoft.com/en-us/office/add-transitions-between-slides-in-powerpoint-7e4dc652-e30b-4522-8794-ff643264e7d0",
+      "Microsoft. (2026). Create a SmartArt graphic from scratch. Retrieved from https://support.microsoft.com/en-us/office/create-a-smartart-graphic-from-scratch-fac94c93-500b-4a0a-97af-124b6c0ec3a1",
+      "Microsoft. (2026). Add visual appeal to PowerPoint. Microsoft Learn. Retrieved from https://learn.microsoft.com/en-us/training/modules/add-visual-appeal-to-powerpoint/"
+    ],
+    "healthcareContext": {
+      "scenariosIncluded": [
+        "Nurse educator preparing wound care training with clinical photographs",
+        "Clinic manager illustrating patient check-in workflow with Process SmartArt",
+        "Patient safety coordinator creating sharps disposal training with embedded video",
+        "Health information manager creating self-running HIPAA compliance training loop",
+        "Clinical educator building Five Rights of Medication Administration with progressive reveal animations",
+        "Health information manager exporting narrated HIPAA training as MP4 for LMS distribution"
+      ],
+      "applicationsHighlighted": [
+        "Image corrections (brightness, contrast, sharpness) for clinical photos",
+        "SmartArt Process diagrams for patient workflows",
+        "Audio insertion and narration recording",
+        "Video insertion and trimming for training demonstrations",
+        "Slide transitions (Fade, Morph) for professional flow",
+        "Entrance, Emphasis, Exit, and Motion Path animations",
+        "Animation Pane for sequencing complex animations",
+        "Record Slide Show and Export as Video (MP4)",
+        "Accessibility Checker, alt text, reading order, and captions"
+      ]
+    }
+  }
+}

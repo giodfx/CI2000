@@ -1,0 +1,208 @@
+{
+  "lessonId": "lesson-1-1",
+  "moduleId": "unit-1",
+  "title": "Computing Foundations & Productivity Software",
+  "duration": 90,
+  "deliveryMode": "async",
+  "objectives": [
+    "Identify major software categories and provide healthcare-specific examples of each (CO-1)",
+    "Differentiate between hardware and software components in a healthcare computing environment (CO-1)",
+    "Describe how the Microsoft 365 suite supports common healthcare administrative tasks (CO-1, CO-7)"
+  ],
+  "sourceChunks": [
+    {
+      "source": "https://support.microsoft.com/en-us/office/what-is-microsoft-365-847caf12-2589-452c-8aca-1c009797678b",
+      "sections": ["What is Microsoft 365", "Apps included in Microsoft 365"]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/microsoft-365",
+      "sections": ["Microsoft 365 overview", "Productivity tools"]
+    },
+    {
+      "source": "https://www.microsoft.com/en-us/microsoft-365/business/compare-all-plans",
+      "sections": ["Plan comparison", "Feature overview"]
+    },
+    {
+      "source": "https://learn.microsoft.com/en-us/training/modules/get-started-with-microsoft-365/",
+      "sections": ["Introduction to Microsoft 365", "Cloud-based productivity"]
+    }
+  ],
+  "content": {
+    "sections": [
+      {
+        "id": "section-1",
+        "type": "text",
+        "title": "Understanding Hardware and Software in Healthcare",
+        "content": "<p>Every time you check in at a medical office, update a patient record, or print a prescription label, you are relying on a computer system made up of two fundamental parts: <strong>hardware</strong> and <strong>software</strong>. Understanding the difference between these components is the first step toward becoming a confident, tech-savvy healthcare professional. In today's digitally driven healthcare landscape, nearly every role &mdash; from front-desk reception to clinical documentation to billing &mdash; depends on computer technology. The better you understand how these systems work, the more effectively you can troubleshoot problems, communicate with IT support, and adapt to new technologies as they are introduced in your workplace.</p><h4>Hardware: The Physical Components</h4><p><strong>Hardware</strong> refers to any physical device you can see and touch. In a healthcare setting, common hardware includes:</p><ul><li><strong>Desktop computers and laptops</strong> used at reception desks, nursing stations, and billing offices</li><li><strong>Monitors and touchscreens</strong> that display patient records and scheduling systems</li><li><strong>Keyboards, mice, and barcode scanners</strong> used for data entry and medication tracking</li><li><strong>Printers and label makers</strong> for prescriptions, wristbands, and lab specimen labels</li><li><strong>Network routers, switches, and Wi-Fi access points</strong> that connect devices throughout a clinic</li><li><strong>Servers</strong> that store electronic health records (EHR) and practice management data</li><li><strong>Tablets and mobile devices</strong> used by clinicians during patient rounds</li><li><strong>External storage devices</strong> such as USB flash drives and external hard drives (though their use in healthcare is increasingly restricted due to security policies)</li></ul><p>Think of hardware as the <em>body</em> of the computer. Without it, there is nothing to run programs on. However, hardware by itself is just an expensive collection of circuits and metal. It needs software to come alive.</p><p>Hardware components are further classified into <strong>input devices</strong> (keyboard, mouse, scanner, microphone &mdash; anything that sends data <em>into</em> the computer), <strong>output devices</strong> (monitor, printer, speakers &mdash; anything that presents data <em>from</em> the computer), <strong>processing components</strong> (the CPU, or Central Processing Unit, which performs calculations and executes instructions), and <strong>storage devices</strong> (hard drives, solid-state drives, and cloud storage where data is saved). Understanding these categories helps you describe problems accurately when requesting IT support. For instance, telling the help desk &quot;my output device is not working &mdash; the printer will not print&quot; is more informative than &quot;the computer is broken.&quot;</p><h4>Software: The Instructions</h4><p><strong>Software</strong> is the set of instructions that tells hardware what to do. You cannot physically hold software; it exists as code stored on a hard drive or in the cloud. When a front-desk coordinator opens the scheduling application on their computer, the software translates their clicks into actions: searching for an available time slot, saving the appointment, and sending a confirmation to the patient.</p><p>Software is broadly divided into two major categories:</p><ol><li><strong>System software</strong> &ndash; The foundational layer that manages hardware and provides a platform for other programs. The most common example is an <em>operating system</em> such as Microsoft Windows, macOS, or Linux. System software starts when you power on the computer and runs in the background, handling tasks like memory management, file storage, and security updates. Without an operating system, application programs would have no way to communicate with the hardware.</li><li><strong>Application software</strong> &ndash; Programs designed to help users accomplish specific tasks. Examples range from web browsers and email clients to specialized healthcare applications like Epic, Cerner, or Athenahealth. When a medical coder opens their coding software to assign diagnosis codes, they are using application software that sits on top of the operating system.</li></ol><p>A helpful analogy: think of the operating system as the <em>foundation and walls</em> of a building, and application software as the <em>furniture and equipment</em> inside. The building must be constructed first (the OS must be installed) before you can move in the furniture (install applications). Just as different rooms serve different purposes, different applications serve different work tasks.</p><p>In a healthcare environment, you interact with both types constantly. The operating system keeps the computer running smoothly, while application software lets you complete your actual work &mdash; scheduling patients, documenting visits, processing insurance claims, and more.</p><blockquote><strong>Healthcare Connection:</strong> When a nurse logs into a workstation-on-wheels (WOW) at a patient's bedside, Windows (system software) authenticates the login and manages the display, while the EHR application (application software) retrieves and displays the patient's chart. The keyboard and barcode scanner are input hardware, the monitor is output hardware, and the CPU inside the cart processes all the instructions.</blockquote>",
+        "wordCount": 660
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "title": "Software Categories and Healthcare Examples",
+        "content": "<p>Now that you understand the hardware-software distinction, let's examine the major <strong>software categories</strong> you will encounter in healthcare workplaces. Recognizing these categories helps you identify the right tool for each task and communicate clearly with IT support when issues arise.</p><h4>System Software</h4><p>System software serves as the intermediary between you and the hardware. The <strong>operating system (OS)</strong> is the most important example. Microsoft Windows dominates the healthcare desktop market because of its broad compatibility with EHR systems, medical billing software, and peripheral devices like barcode scanners and label printers. Other system software includes <strong>device drivers</strong> (small programs that let the OS communicate with specific hardware like a printer or scanner), <strong>utility programs</strong> (tools for disk cleanup, virus scanning, and system diagnostics), and <strong>firmware</strong> (permanent software embedded in devices like MRI machines or infusion pumps).</p><h4>Application Software</h4><p>Application software can be further divided into several subcategories relevant to healthcare:</p><ul><li><strong>Productivity software</strong> &ndash; Programs for creating documents, spreadsheets, presentations, and managing email. Microsoft 365 is the standard in most healthcare organizations.</li><li><strong>Healthcare-specific software</strong> &ndash; Electronic Health Record (EHR) systems such as Epic and Cerner, practice management systems, e-prescribing tools, and medical imaging viewers (PACS).</li><li><strong>Communication software</strong> &ndash; Microsoft Teams, Outlook, and telehealth platforms like Zoom for Healthcare or Microsoft Teams for Telehealth that enable collaboration between clinical staff.</li><li><strong>Database and analytics software</strong> &ndash; Tools for tracking patient outcomes, managing inventory, and generating compliance reports.</li><li><strong>Security software</strong> &ndash; Antivirus programs, encryption tools, and access management systems critical for protecting patient data under HIPAA regulations.</li></ul><h4>Cloud-Based Software</h4><p>A growing number of healthcare applications are moving to the <strong>cloud</strong>. Cloud-based software runs on remote servers accessed through a web browser or lightweight application rather than being installed directly on your computer. Microsoft 365 is a prime example: your Word documents, Excel spreadsheets, and Outlook emails can all be accessed from any device with an internet connection. Cloud computing offers several advantages for healthcare organizations:</p><ul><li><strong>Accessibility</strong> &ndash; Staff can access files and applications from any location, supporting telehealth, remote billing, and multi-site clinics.</li><li><strong>Automatic updates</strong> &ndash; The software provider handles patches and upgrades, reducing the burden on in-house IT teams.</li><li><strong>Scalability</strong> &ndash; Organizations can add users and storage without purchasing new servers.</li><li><strong>Disaster recovery</strong> &ndash; Cloud-stored data is backed up automatically, protecting against hardware failures or natural disasters.</li></ul><p>However, cloud computing also raises important questions about <strong>data security and HIPAA compliance</strong>. Healthcare organizations must ensure that cloud providers sign a Business Associate Agreement (BAA) and meet strict standards for encrypting and protecting Protected Health Information (PHI). Microsoft 365 meets these requirements for healthcare customers and offers HIPAA-compliant plans.</p><blockquote><strong>Healthcare Connection:</strong> A medical billing specialist working from home can securely access the clinic's billing spreadsheets in Excel Online and send HIPAA-compliant emails through Outlook, all without installing software on their personal computer &mdash; thanks to cloud-based Microsoft 365.</blockquote>",
+        "wordCount": 490
+      },
+      {
+        "id": "table-1",
+        "type": "table",
+        "title": "Software Categories in Healthcare",
+        "sectionId": "section-2",
+        "placement": "after-section",
+        "table": {
+          "headers": ["Category", "What It Does", "Healthcare Examples"],
+          "rows": [
+            ["System Software (Operating System)", "Manages hardware, provides platform for applications, handles security and file management", "Microsoft Windows 11 on clinic workstations; Windows Server for EHR hosting"],
+            ["System Software (Utilities)", "Performs maintenance tasks like disk cleanup, backup, and antivirus scanning", "Windows Defender for endpoint protection; Windows Backup for patient data recovery"],
+            ["Application Software (Productivity)", "Creates documents, spreadsheets, presentations, and manages email and calendars", "Microsoft Word for patient letters; Excel for inventory tracking; PowerPoint for staff training"],
+            ["Application Software (Healthcare-Specific)", "Supports clinical workflows, patient records, billing, and medical imaging", "Epic and Cerner (EHR); Athenahealth (practice management); e-prescribing systems"],
+            ["Application Software (Communication)", "Enables messaging, video conferencing, and team collaboration", "Microsoft Teams for care coordination; Outlook for referral correspondence; Zoom for telehealth"],
+            ["Cloud-Based Software", "Runs on remote servers accessed via browser; automatic updates and backup", "Microsoft 365 Online; cloud-hosted EHR systems; Azure-based analytics dashboards"]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "title": "Introduction to Microsoft 365 for Healthcare Professionals",
+        "content": "<p><strong>Microsoft 365</strong> (formerly Office 365) is a cloud-based productivity suite that bundles the familiar Office applications &mdash; Word, Excel, PowerPoint, Outlook, and more &mdash; with cloud storage, collaboration tools, and security features. For healthcare professionals, Microsoft 365 has become an essential part of daily operations, from drafting patient correspondence to analyzing clinic performance data.</p><h4>What Is Included in Microsoft 365?</h4><p>Microsoft 365 subscriptions include both desktop applications and web-based versions. According to Microsoft's official documentation, the suite comprises:</p><ul><li><strong>Microsoft Word</strong> &ndash; Word processing for creating letters, reports, policies, and procedure manuals.</li><li><strong>Microsoft Excel</strong> &ndash; Spreadsheet application for data analysis, budgeting, scheduling, and inventory management.</li><li><strong>Microsoft PowerPoint</strong> &ndash; Presentation software for staff training, patient education materials, and departmental reports.</li><li><strong>Microsoft Outlook</strong> &ndash; Email, calendar, and contact management for professional communication and appointment scheduling.</li><li><strong>Microsoft Teams</strong> &ndash; Chat, video meetings, and file sharing for real-time collaboration among healthcare teams.</li><li><strong>Microsoft OneDrive</strong> &ndash; Cloud storage for individual files, accessible from any device.</li><li><strong>Microsoft SharePoint</strong> &ndash; Intranet and document management for organization-wide policies, training materials, and shared resources.</li><li><strong>Microsoft OneNote</strong> &ndash; Digital notebook for meeting notes, checklists, and clinical reference materials.</li></ul><h4>Desktop vs. Web vs. Mobile</h4><p>One of the key advantages of Microsoft 365 is its flexibility. Each application is available in three forms:</p><ol><li><strong>Desktop application</strong> &ndash; Full-featured version installed on your Windows PC or Mac. Best for complex tasks like formatting lengthy reports or building advanced Excel formulas.</li><li><strong>Web application</strong> &ndash; Accessed through a browser at <em>office.com</em>. Ideal for quick edits, reviewing documents on shared computers, or working from a device where the desktop app is not installed.</li><li><strong>Mobile application</strong> &ndash; Streamlined versions for iOS and Android. Useful for reviewing email, approving documents, or checking schedules while on the go in a clinical setting.</li></ol><p>All three versions sync automatically through OneDrive, so changes made on one device appear instantly on all others. This is particularly valuable in healthcare, where a supervisor might start a staffing spreadsheet on their office desktop, review it on a tablet during rounds, and finalize it from home that evening.</p><h4>Cloud Storage and Collaboration</h4><p>Microsoft 365 stores files in <strong>OneDrive</strong> (personal) and <strong>SharePoint</strong> (organizational). This cloud-first approach means your files are:</p><ul><li><strong>Backed up automatically</strong> &ndash; No risk of losing work if your computer crashes.</li><li><strong>Accessible anywhere</strong> &ndash; Log in from any device to access your files.</li><li><strong>Shareable with controls</strong> &ndash; Share a document with a colleague and choose whether they can view only or edit. Track changes and comments make collaborative editing seamless.</li><li><strong>Version-controlled</strong> &ndash; Microsoft 365 keeps a version history, so you can restore an earlier version of a document if needed.</li></ul><p>In a healthcare context, these features support workflows like collaboratively updating a clinic's standard operating procedures, sharing training materials across multiple office locations, or maintaining a centralized policy library on SharePoint.</p><h4>Security and Compliance in Microsoft 365</h4><p>For healthcare organizations, security is not optional &mdash; it is a legal requirement under the Health Insurance Portability and Accountability Act (HIPAA). Microsoft 365 addresses this with several built-in security features that protect patient information:</p><ul><li><strong>Data encryption</strong> &ndash; Files stored in OneDrive and SharePoint are encrypted both in transit (while being sent over the internet) and at rest (while stored on Microsoft's servers).</li><li><strong>Multi-factor authentication (MFA)</strong> &ndash; Requires a second verification step (such as a code sent to your phone) in addition to your password, making unauthorized access significantly harder.</li><li><strong>Data Loss Prevention (DLP)</strong> &ndash; Policies that detect and block the accidental sharing of sensitive information like Social Security numbers or medical record numbers outside the organization.</li><li><strong>Audit logs</strong> &ndash; Detailed records of who accessed which files and when, supporting compliance investigations and regulatory audits.</li></ul><p>Microsoft offers a Business Associate Agreement (BAA) for healthcare customers, which is required under HIPAA before any cloud service can handle Protected Health Information (PHI). This makes Microsoft 365 a trusted platform for healthcare organizations of all sizes, from small private practices to large hospital systems.</p>",
+        "wordCount": 700
+      },
+      {
+        "id": "table-2",
+        "type": "table",
+        "title": "Microsoft 365 Applications and Healthcare Uses",
+        "sectionId": "section-3",
+        "placement": "after-section",
+        "table": {
+          "headers": ["Application", "Primary Function", "Healthcare Use Cases"],
+          "rows": [
+            ["Microsoft Word", "Document creation and editing", "Patient consent forms, referral letters, clinic policies, procedure manuals, HIPAA notices"],
+            ["Microsoft Excel", "Spreadsheets and data analysis", "Supply inventory tracking, staff scheduling, patient volume reports, budget analysis, quality metrics"],
+            ["Microsoft PowerPoint", "Presentations", "New employee orientation, in-service training, patient education handouts, department meetings"],
+            ["Microsoft Outlook", "Email, calendar, and contacts", "Appointment scheduling, referral correspondence, meeting invitations, task management"],
+            ["Microsoft Teams", "Chat, meetings, and collaboration", "Care team coordination, telehealth visits, shift handoff communication, file sharing"],
+            ["Microsoft OneDrive", "Personal cloud storage", "Storing individual work files, accessing documents from multiple clinic locations, mobile access"],
+            ["Microsoft SharePoint", "Organization-wide document management", "Policy library, training manuals, compliance documentation, shared department resources"],
+            ["Microsoft OneNote", "Digital notebook", "Meeting notes, clinical reference collections, onboarding checklists, continuing education notes"]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "title": "Choosing the Right Tool: A Healthcare Scenario Approach",
+        "content": "<p>Knowing what each Microsoft 365 application does is only half the battle. The real skill is recognizing <strong>which tool fits which task</strong>. In a fast-paced healthcare environment, choosing the wrong tool wastes time and can lead to errors. Let's walk through common healthcare workplace scenarios and identify the best Microsoft 365 application for each.</p><h4>Scenario 1: Creating a Patient Welcome Packet</h4><p>Your clinic manager asks you to create a professional welcome packet for new patients. The packet needs to include a welcome letter, office policies, a map to the clinic, and a list of what to bring to the first appointment. The best tool for this job is <strong>Microsoft Word</strong>. Word excels at creating multi-page documents with formatted text, headers, bullet lists, and inserted images. You can use templates to maintain consistent branding across all clinic documents and save the finished packet as a PDF for easy distribution.</p><h4>Scenario 2: Tracking Monthly Supply Orders</h4><p>The office manager needs to track medical supply orders across 12 months, comparing spending to budget and identifying trends. <strong>Microsoft Excel</strong> is the ideal choice. Excel's grid-based layout is perfect for organizing numerical data in rows and columns. You can use formulas to calculate totals, averages, and variances, and create charts to visualize spending trends. Conditional formatting can automatically highlight months where spending exceeded the budget, making it easy to spot problems at a glance.</p><h4>Scenario 3: Presenting Quarterly Quality Metrics</h4><p>The quality improvement coordinator needs to present patient satisfaction scores and wait-time data to the clinic's leadership team at the quarterly meeting. <strong>Microsoft PowerPoint</strong> is the best choice for this presentation. PowerPoint allows you to create visually engaging slides with charts, graphs, and images that communicate data clearly to an audience. You can embed Excel charts directly into slides for a seamless workflow.</p><h4>Scenario 4: Coordinating a Multi-Site Vaccination Campaign</h4><p>Your healthcare organization is rolling out a flu vaccination campaign across five clinic locations. Staff at each site need to communicate in real time, share updated vaccine inventory counts, and coordinate scheduling. <strong>Microsoft Teams</strong> is the solution. Teams provides a central hub where all five sites can participate in group chats, share files in a common channel, hold video check-ins, and even integrate shared Excel spreadsheets for live inventory tracking.</p><h4>Scenario 5: Scheduling and Professional Communication</h4><p>A medical assistant needs to schedule a follow-up appointment for a patient with a specialist at an affiliated practice, then send a professional referral email with attached medical records. <strong>Microsoft Outlook</strong> handles both tasks. The calendar feature allows the assistant to check availability and send meeting invitations, while the email function provides a professional platform for attaching documents and maintaining a record of the correspondence.</p><h4>Scenario 6: Building a Clinic Knowledge Base</h4><p>The clinic director wants a central, organized location where all staff can access the employee handbook, HIPAA policies, safety protocols, new hire orientation materials, and frequently asked questions. <strong>Microsoft SharePoint</strong> is the ideal solution. SharePoint acts as the organization's intranet, allowing administrators to create structured pages with categories, search functionality, and permission controls. Staff can browse for documents by department or topic, and updates are reflected instantly for everyone. Unlike email attachments that quickly become outdated, a SharePoint site always shows the latest version of every document.</p><h4>Scenario 7: Taking Notes During a Clinical In-Service</h4><p>A medical assistant attends a continuing education in-service on infection prevention protocols. They want to capture key points, insert photos of demonstration techniques shared during the presentation, and organize the notes alongside materials from previous in-services. <strong>Microsoft OneNote</strong> is designed for exactly this type of freeform note-taking. OneNote notebooks can be organized into sections and pages, support typed text alongside inserted images, and sync across devices so the notes are available later at the workstation or on a mobile device.</p><h4>Making the Right Choice</h4><p>The key to choosing the right application is to ask yourself three questions:</p><ol><li><strong>What type of output do I need?</strong> (document, spreadsheet, presentation, email, conversation, knowledge base, freeform notes)</li><li><strong>Who needs to see or use it?</strong> (just me, my team, the whole organization, external recipients)</li><li><strong>Does it need real-time collaboration?</strong> (simultaneous editing, live chat, video meetings)</li></ol><blockquote><strong>Healthcare Connection:</strong> In a busy medical office, choosing the right tool saves time and reduces errors. Imagine trying to track inventory in a Word document or sending a full presentation when a quick Teams message would suffice. Matching the tool to the task is a core digital literacy skill for healthcare professionals. As you progress through this course, you will build hands-on skills with Word, Excel, PowerPoint, and Outlook &mdash; the four applications you will use most frequently in any healthcare administrative role.</blockquote>",
+        "wordCount": 810
+      }
+    ],
+    "activities": [
+      {
+        "type": "knowledge-check",
+        "id": "kc-1-1-1",
+        "title": "Hardware vs. Software Identification",
+        "prompt": "A nurse logs into a workstation-on-wheels at the patient's bedside and opens the Electronic Health Record system to review a medication list. Which of the following is an example of SOFTWARE in this scenario?",
+        "options": [
+          "The Electronic Health Record application displaying the medication list",
+          "The touchscreen monitor mounted on the cart",
+          "The barcode scanner attached to the workstation",
+          "The wheels and frame of the mobile cart"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The EHR application is software because it is a set of instructions (a program) that runs on the computer to display and manage patient data. The monitor, barcode scanner, and cart are all physical hardware components you can see and touch.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-1-1-2",
+        "title": "Software Categories in Healthcare",
+        "prompt": "The IT department at a medical clinic installs a security patch that fixes a vulnerability in Windows 11 on all office computers. This security patch is an update to which type of software?",
+        "options": [
+          "Application software",
+          "System software",
+          "Productivity software",
+          "Cloud-based software"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Windows 11 is an operating system, which is the primary example of system software. System software manages hardware resources and provides the platform on which application software runs. A Windows security patch is therefore an update to system software.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-1-1-3",
+        "title": "Choosing the Right Microsoft 365 Tool",
+        "prompt": "A clinic office manager needs to track medical supply expenses across 12 months, calculate totals, and create a chart showing spending trends. Which Microsoft 365 application is BEST suited for this task?",
+        "options": [
+          "Microsoft Word",
+          "Microsoft PowerPoint",
+          "Microsoft Excel",
+          "Microsoft OneNote"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Microsoft Excel is designed for working with numerical data in rows and columns, performing calculations with formulas, and creating charts to visualize trends. While Word is for documents, PowerPoint is for presentations, and OneNote is for freeform notes, Excel is the productivity tool built specifically for data analysis tasks like tracking and charting expenses.",
+        "placement": "end-of-lesson"
+      }
+    ]
+  },
+  "videoResources": [
+    {
+      "title": "What is Microsoft 365? A Quick Overview",
+      "url": "https://support.microsoft.com/en-us/office/what-is-microsoft-365-847caf12-2589-452c-8aca-1c009797678b",
+      "duration": "3:00",
+      "placement": "after-section",
+      "sectionId": "section-3"
+    },
+    {
+      "title": "Getting Started with Microsoft 365",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-microsoft-365/",
+      "duration": "5:00",
+      "placement": "after-section",
+      "sectionId": "section-4"
+    }
+  ],
+  "metadata": {
+    "totalWordCount": 3600,
+    "estimatedReadingTime": "15 minutes",
+    "bloomsLevel": "Understanding",
+    "citations": [
+      "Microsoft. (2026). What is Microsoft 365? Retrieved from https://support.microsoft.com/en-us/office/what-is-microsoft-365-847caf12-2589-452c-8aca-1c009797678b",
+      "Microsoft. (2026). Microsoft 365 for business. Retrieved from https://support.microsoft.com/en-us/microsoft-365",
+      "Microsoft. (2026). Compare Microsoft 365 business plans. Retrieved from https://www.microsoft.com/en-us/microsoft-365/business/compare-all-plans",
+      "Microsoft. (2026). Get started with Microsoft 365. Retrieved from https://learn.microsoft.com/en-us/training/modules/get-started-with-microsoft-365/"
+    ],
+    "healthcareContext": {
+      "scenariosIncluded": [
+        "Nurse logging into workstation-on-wheels to access EHR",
+        "Medical billing specialist working from home using cloud-based Microsoft 365",
+        "Creating a patient welcome packet in Word",
+        "Tracking monthly medical supply orders in Excel",
+        "Presenting quarterly quality metrics in PowerPoint",
+        "Coordinating multi-site vaccination campaign in Teams",
+        "Scheduling specialist referral and sending professional email in Outlook",
+        "Building a clinic SharePoint knowledge base for policies and training materials",
+        "Using OneNote for clinical in-service notes and reference organization"
+      ],
+      "applicationsHighlighted": [
+        "EHR systems (Epic, Cerner, Athenahealth)",
+        "Microsoft Word for patient correspondence and policies",
+        "Microsoft Excel for inventory and budget tracking",
+        "Microsoft PowerPoint for staff training and reporting",
+        "Microsoft Outlook for scheduling and referral communication",
+        "Microsoft Teams for care team coordination",
+        "OneDrive and SharePoint for secure document storage"
+      ]
+    }
+  }
+}

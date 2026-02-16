@@ -1,0 +1,904 @@
+{
+  "id": "blueprint-uma-ci2000",
+  "projectId": "uma-ci2000",
+  "createdAt": "2026-02-16T00:00:00.000Z",
+  "version": "1.0",
+
+  "projectMeta": {
+    "trainingType": "skills-development",
+    "contentFormat": "standard",
+    "primaryLanguage": "en",
+    "localizationRequired": false,
+    "targetLanguages": [],
+    "accreditation": "ABHES",
+    "courseNumbers": ["CI2000", "CI1154", "CI1175"]
+  },
+
+  "targetAudience": [
+    "Allied healthcare students requiring foundational computer literacy for clinical and administrative roles",
+    "Beginner-level learners with little to no prior experience with Microsoft Office or Windows",
+    "Adult learners and career changers entering healthcare fields (Medical Assistants, HIM, Pharmacy Technicians, Healthcare Management)",
+    "Students for whom CI2000 may be their ONLY computer course in their program"
+  ],
+
+  "courseStructure": {
+    "id": "course-uma-ci2000",
+    "title": "CI2000 - Computer Fundamentals",
+    "subtitle": "Desktop Computing & Microsoft Office for Healthcare Professionals",
+    "description": "This course provides students with foundational computer skills essential for allied healthcare careers. Through scenario-based activities set in healthcare workplace contexts, students explore Windows, web browsers, Microsoft Word, PowerPoint, and Excel, culminating in healthcare database concepts. Each week builds toward career-ready competence with Microsoft Office tools used daily in medical offices, clinics, and health systems.",
+    "totalDuration": "45 clock hours + 90 out-of-class hours (5 weeks)",
+    "pointsTotal": 1000,
+
+    "learningOutcomes": [
+      "CO-1: Explore key computer software terms and concepts.",
+      "CO-2: Investigate Microsoft Windows features.",
+      "CO-3: Illustrate knowledge of web browsers.",
+      "CO-4: Create documents using MS Word.",
+      "CO-5: Create presentations using MS PowerPoint.",
+      "CO-6: Develop spreadsheet using MS Excel.",
+      "CO-7: Describe how healthcare information technology works within the context of the health care provider community."
+    ],
+
+    "modules": [
+      {
+        "id": "unit-1",
+        "title": "Computing Foundations & Professional Communication",
+        "subtitle": "Week 1: Software Concepts, Windows, Web Browsers & Outlook",
+        "description": "Students build a foundational understanding of computer software categories, navigate the Windows operating system, practice effective web browsing and internet research, and begin using Microsoft Outlook for professional healthcare communication. This week establishes the baseline digital literacy every healthcare professional needs.",
+        "weekNumber": 1,
+        "duration": "~34 hours (9 clock + 25 out-of-class)",
+        "weeklyPoints": 200,
+
+        "learningObjectives": [
+          "CO-1: Summarize the purpose and categories of productivity software used in healthcare",
+          "CO-2: Recognize and navigate key features of the Windows operating system",
+          "CO-3: Engage in basic and advanced search techniques on the Internet",
+          "CO-7: Create professional email communications using Microsoft Outlook",
+          "CO-7: Leverage the Outlook calendar tool for appointment scheduling and time management"
+        ],
+
+        "lessons": [
+          {
+            "id": "lesson-1-1",
+            "title": "Computing Foundations & Productivity Software",
+            "subtitle": "Understanding the tools healthcare professionals use every day",
+            "description": "Students explore the categories of computer software—system software, application software, and productivity suites—with a focus on how each type supports healthcare workflows. Topics include hardware vs. software, operating system basics, and an overview of the Microsoft Office suite that will be covered throughout the course.",
+            "estimatedMinutes": 90,
+            "sourceReference": "Week 1 - Technology for Success Chapters 2, 4",
+
+            "learningObjectives": [
+              "Identify the major categories of software (system, application, productivity) and provide healthcare examples of each (CO-1)",
+              "Differentiate between hardware and software components of a computer system (CO-1)",
+              "Describe how productivity software tools (Word, Excel, PowerPoint, Outlook) support daily healthcare administrative tasks (CO-1, CO-7)"
+            ],
+
+            "keyTopics": [
+              "System software vs. application software",
+              "Categories of productivity software",
+              "The Microsoft Office suite overview",
+              "How healthcare organizations use computer software",
+              "Introduction to cloud computing and file storage",
+              "Software licensing and updates in organizational settings"
+            ],
+
+            "assessment": {
+              "type": "interactive",
+              "title": "Interactive 1A: Computing Foundations",
+              "points": 30,
+              "description": "Interactive activity testing knowledge of software categories, hardware/software distinctions, and healthcare software applications"
+            },
+
+            "suggestedActivities": [
+              "Matching exercise: categorize software examples as system, application, or productivity",
+              "Healthcare scenario: identify which Office application to use for different clinic tasks",
+              "Knowledge check: hardware vs. software identification"
+            ]
+          },
+          {
+            "id": "lesson-1-2",
+            "title": "Microsoft Windows & File Management",
+            "subtitle": "Navigating your digital workspace",
+            "description": "Students learn to navigate the Windows operating system interface, manage files and folders using File Explorer, and apply organizational strategies critical for maintaining healthcare records and documents. Emphasis on file naming conventions, folder hierarchies, and the importance of organized digital workspaces in medical office settings.",
+            "estimatedMinutes": 90,
+            "sourceReference": "Week 1 - Operating Systems Modules 1-3",
+
+            "learningObjectives": [
+              "Navigate the Windows desktop, taskbar, Start menu, and system settings (CO-2)",
+              "Create, rename, copy, move, and delete files and folders using File Explorer (CO-2)",
+              "Apply file naming conventions and folder organization strategies appropriate for healthcare documentation (CO-2)"
+            ],
+
+            "keyTopics": [
+              "Windows desktop: taskbar, Start menu, system tray, notifications",
+              "File Explorer navigation: drives, folders, paths",
+              "File operations: create, rename, copy, move, delete",
+              "File naming conventions for healthcare (patient IDs, dates, document types)",
+              "File types and extensions (.docx, .xlsx, .pptx, .pdf)",
+              "Search functionality within Windows",
+              "Recycle Bin and file recovery",
+              "Basic system settings and personalization"
+            ],
+
+            "assessment": {
+              "type": "interactive",
+              "title": "Interactive 1B: Windows & File Management",
+              "points": 30,
+              "description": "Interactive activity on Windows navigation, file management operations, and organization principles"
+            },
+
+            "suggestedActivities": [
+              "Guided practice: create a healthcare office folder structure (Patient Records > 2026 > January, etc.)",
+              "Scenario: organize a messy desktop of medical documents into proper folders",
+              "Knowledge check: file types and their associated applications"
+            ]
+          },
+          {
+            "id": "lesson-1-3",
+            "title": "Web Browsers, Internet Research & Professional Email",
+            "subtitle": "Finding reliable information and communicating professionally",
+            "description": "Students develop effective internet search skills with emphasis on evaluating healthcare information sources for reliability. Students then transition to Microsoft Outlook, learning to compose professional emails, manage contacts, and use the calendar for scheduling—essential skills for healthcare administrative roles.",
+            "estimatedMinutes": 120,
+            "sourceReference": "Week 1 - Outlook Modules 1-2",
+
+            "learningObjectives": [
+              "Demonstrate effective internet search techniques to locate healthcare-related information (CO-3)",
+              "Evaluate the credibility and reliability of online health information sources (CO-3)",
+              "Compose professional emails with appropriate formatting, tone, and attachments using Outlook (CO-7)",
+              "Utilize Outlook calendar for scheduling appointments and managing time (CO-7)"
+            ],
+
+            "keyTopics": [
+              "Web browser basics: navigation, tabs, bookmarks, history",
+              "Search engine techniques: keywords, Boolean operators, advanced search",
+              "Evaluating online sources: authority, accuracy, currency, purpose",
+              "Healthcare-specific research: NIH, CDC, WHO, peer-reviewed sources",
+              "Microsoft Outlook: inbox management, composing emails",
+              "Professional email etiquette in healthcare contexts",
+              "Email attachments and document sharing",
+              "Outlook calendar: creating appointments, invitations, recurring events",
+              "Contact management in Outlook"
+            ],
+
+            "assessment": {
+              "type": "interactive",
+              "title": "Interactive 1C: Web Research & Professional Email",
+              "points": 30,
+              "description": "Interactive activity on search techniques, source evaluation, and professional email composition"
+            },
+
+            "suggestedActivities": [
+              "Research scenario: find reliable information about a healthcare condition using proper search techniques",
+              "Source evaluation exercise: rate 5 websites for credibility using CRAAP test criteria",
+              "Email composition: write a professional email to a supervisor about a patient scheduling change",
+              "Calendar practice: set up a weekly clinic schedule with recurring appointments"
+            ]
+          }
+        ],
+
+        "weeklyDiscussion": {
+          "title": "Technology is Everywhere!",
+          "points": 60,
+          "description": "Students discuss how technology impacts their daily lives and healthcare careers, sharing observations about software and systems they encounter."
+        },
+
+        "weeklyAssignment": {
+          "title": "Blood Drive Email and Appointment",
+          "points": 50,
+          "description": "Students compose a professional email using Outlook and create calendar appointments related to a healthcare workplace scenario."
+        }
+      },
+
+      {
+        "id": "unit-2",
+        "title": "Document Creation with Microsoft Word",
+        "subtitle": "Week 2: Creating, Formatting & Polishing Professional Healthcare Documents",
+        "description": "Students learn Microsoft Word from the ground up—creating documents, applying formatting, inserting graphics and tables, and using templates and styles for professional healthcare documentation. By week's end, students can produce polished documents suitable for medical office environments including patient forms, flyers, and professional correspondence.",
+        "weekNumber": 2,
+        "duration": "~28.5 hours (9 clock + 19.5 out-of-class)",
+        "weeklyPoints": 200,
+
+        "learningObjectives": [
+          "CO-2: Organize digital files and folders for healthcare document management",
+          "CO-4: Create new Word documents and enter, select, and edit text",
+          "CO-4: Apply character, paragraph, and page formatting for professional documents",
+          "CO-4: Insert and format tables, graphics, and other visual elements",
+          "CO-4: Utilize templates, styles, and themes to create standardized healthcare documents"
+        ],
+
+        "lessons": [
+          {
+            "id": "lesson-2-1",
+            "title": "Creating Documents in Word",
+            "subtitle": "Your first steps in professional document creation",
+            "description": "Students learn the fundamentals of Microsoft Word: creating new documents, entering and selecting text, basic editing operations (cut, copy, paste, undo), saving in multiple formats, and printing. The healthcare context introduces document creation scenarios common in medical offices such as memo writing and basic correspondence.",
+            "estimatedMinutes": 90,
+            "sourceReference": "Week 2 Unit 1 - Word Module 1, Creating Documents with Word; Folder and File Management",
+
+            "learningObjectives": [
+              "Create new Word documents from blank templates and saved templates (CO-4)",
+              "Enter, select, edit, and navigate text using keyboard and mouse techniques (CO-4)",
+              "Save documents in multiple formats (.docx, .pdf) for different healthcare purposes (CO-4)",
+              "Apply digital file and folder management to organize Word documents (CO-2)"
+            ],
+
+            "keyTopics": [
+              "The Word interface: Ribbon, Quick Access Toolbar, status bar",
+              "Creating new documents: blank and from templates",
+              "Text entry, selection techniques (click, double-click, Ctrl+A)",
+              "Basic editing: cut, copy, paste, undo, redo",
+              "Save vs. Save As, file formats (.docx, .pdf, .rtf)",
+              "Print and print preview",
+              "Folder and file management for Word documents"
+            ],
+
+            "assessment": {
+              "type": "interactive",
+              "title": "Interactive 2A: Creating Documents in Word",
+              "points": 30,
+              "description": "Interactive activity on creating, editing, and saving Word documents"
+            },
+
+            "suggestedActivities": [
+              "Create a professional memo for a medical office announcement",
+              "Practice selection techniques on a healthcare document",
+              "Save the same document in three formats and explain when each is appropriate"
+            ]
+          },
+          {
+            "id": "lesson-2-2",
+            "title": "Editing & Formatting Documents",
+            "subtitle": "Making documents professional and readable",
+            "description": "Students advance their Word skills with character formatting (fonts, sizes, bold, italic), paragraph formatting (alignment, spacing, indentation), and document elements (tables, graphics, headers/footers). Healthcare applications include formatting patient information sheets, inserting medical images into documents, and creating tabular data layouts.",
+            "estimatedMinutes": 120,
+            "sourceReference": "Week 2 Unit 2 - Word Modules 2-4 (Editing, Formatting, Tables)",
+
+            "learningObjectives": [
+              "Apply character formatting (font, size, color, bold, italic, underline) to enhance document readability (CO-4)",
+              "Configure paragraph formatting (alignment, line spacing, indentation, bullets, numbering) for professional layout (CO-4)",
+              "Insert and format tables to organize structured healthcare data (CO-4)",
+              "Insert, position, and resize graphics and images within documents (CO-4)",
+              "Utilize Find and Replace, spell check, and other editing tools (CO-4)"
+            ],
+
+            "keyTopics": [
+              "Character formatting: font family, size, color, effects",
+              "Paragraph formatting: alignment, spacing, indentation",
+              "Bullets and numbered lists",
+              "Inserting and formatting tables (rows, columns, borders, shading)",
+              "Inserting images, shapes, and text boxes",
+              "Headers and footers",
+              "Page setup: margins, orientation, page breaks",
+              "Find and Replace functionality",
+              "Spelling and grammar check",
+              "Format Painter for efficient formatting"
+            ],
+
+            "assessment": {
+              "type": "interactive",
+              "title": "Interactive 2B: Modifying Text and Graphics",
+              "points": 30,
+              "description": "Interactive activity on formatting text, paragraphs, tables, and graphics in Word"
+            },
+
+            "suggestedActivities": [
+              "Format a patient information handout with headings, body text, and a bulleted medication list",
+              "Create a table of clinic hours with formatted headers and alternating row colors",
+              "Insert and position a clinic logo and format it within a letterhead"
+            ]
+          },
+          {
+            "id": "lesson-2-3",
+            "title": "Professional Document Tools",
+            "subtitle": "Templates, styles, and polished output",
+            "description": "Students learn to use Word's advanced organizational tools—styles, themes, building blocks, and templates—to create consistent, professional healthcare documents efficiently. Topics include using pre-built templates for common healthcare forms, creating a professional look with styles, and producing documents that meet organizational standards.",
+            "estimatedMinutes": 90,
+            "sourceReference": "Week 2 Unit 3 - Word Module 5 (Styles, Themes, Building Blocks)",
+
+            "learningObjectives": [
+              "Apply built-in styles and themes to create consistent, professional documents (CO-4)",
+              "Utilize and customize Word templates for standardized healthcare forms and correspondence (CO-4)",
+              "Create and modify headers, footers, page numbers, and document properties (CO-4)"
+            ],
+
+            "keyTopics": [
+              "Styles: applying, modifying, and creating custom styles",
+              "Themes: applying and customizing document themes",
+              "Building blocks: Quick Parts, AutoText, cover pages",
+              "Templates: using built-in templates, finding online templates",
+              "Creating consistent multi-page healthcare documents",
+              "Table of contents and document navigation",
+              "Document properties and metadata"
+            ],
+
+            "assessment": {
+              "type": "interactive",
+              "title": "Interactive 2C: Using Tools in Word",
+              "points": 30,
+              "description": "Interactive activity on styles, themes, templates, and advanced Word tools"
+            },
+
+            "suggestedActivities": [
+              "Apply a professional style set to a multi-page healthcare policy document",
+              "Create a patient intake form using a Word template",
+              "Design a clinic flyer using themes, building blocks, and graphics"
+            ]
+          }
+        ],
+
+        "weeklyDiscussion": {
+          "title": "Week 2 Discussion",
+          "points": 60,
+          "description": "Students discuss their experiences with Word and share how they might use document creation skills in their healthcare careers."
+        },
+
+        "weeklyAssignment": {
+          "title": "Advertising the Blood Drive",
+          "points": 50,
+          "description": "Students create a professional flyer or document using Word formatting skills, templates, and graphics to promote a healthcare event."
+        }
+      },
+
+      {
+        "id": "unit-3",
+        "title": "Presentations with Microsoft PowerPoint",
+        "subtitle": "Week 3: Creating, Enhancing & Delivering Healthcare Presentations",
+        "description": "Students learn to create effective presentations using Microsoft PowerPoint—from basic slide creation through multimedia integration to best practices for professional delivery. Healthcare contexts include patient education presentations, staff training slides, and health awareness campaigns.",
+        "weekNumber": 3,
+        "duration": "~28.5 hours (9 clock + 19.5 out-of-class)",
+        "weeklyPoints": 200,
+
+        "learningObjectives": [
+          "CO-5: Create a new presentation using templates, themes, and slide layouts",
+          "CO-5: Insert and format text, images, shapes, and multimedia on slides",
+          "CO-5: Apply transitions, animations, and design principles for effective presentations",
+          "CO-5: Describe PowerPoint fundamentals and best practices for healthcare communication",
+          "CO-5: Prepare and deliver professional presentations using speaker tools"
+        ],
+
+        "lessons": [
+          {
+            "id": "lesson-3-1",
+            "title": "PowerPoint Fundamentals",
+            "subtitle": "Building your first professional presentation",
+            "description": "Students learn PowerPoint basics: creating presentations from templates and blank slides, working with slide layouts, entering and formatting text, applying themes and color schemes, inserting images and shapes, and reordering slides. Healthcare context focuses on creating a patient education presentation.",
+            "estimatedMinutes": 90,
+            "sourceReference": "Week 3 Unit 1 - PowerPoint Modules 1-2 (Creating, Modifying)",
+
+            "learningObjectives": [
+              "Create a new presentation using blank slides and templates (CO-5)",
+              "Apply slide layouts, themes, and color variants for consistent design (CO-5)",
+              "Enter, format, and arrange text on slides using text boxes and placeholders (CO-5)",
+              "Insert, position, and resize images, shapes, and clip art (CO-5)",
+              "Rearrange, duplicate, and delete slides to refine presentation flow (CO-5)"
+            ],
+
+            "keyTopics": [
+              "PowerPoint interface: Ribbon, Slide pane, Notes pane, views",
+              "Creating presentations: blank, templates, themes",
+              "Slide layouts: title, content, two-column, blank, comparison",
+              "Text entry and formatting on slides",
+              "Applying and customizing themes",
+              "Inserting images from files and online sources",
+              "Inserting and formatting shapes",
+              "Slide Sorter view and rearranging slides",
+              "Speaker Notes for presentation preparation"
+            ],
+
+            "assessment": {
+              "type": "interactive",
+              "title": "Interactive 3A: Introduction to PowerPoint",
+              "points": 30,
+              "description": "Interactive activity on creating slides, applying themes, and basic presentation building"
+            },
+
+            "suggestedActivities": [
+              "Create a 5-slide patient education presentation on hand hygiene using a professional template",
+              "Practice applying different themes and evaluate which best fits a healthcare audience",
+              "Build a presentation outline using Outline view before designing slides"
+            ]
+          },
+          {
+            "id": "lesson-3-2",
+            "title": "Multimedia & Visual Communication",
+            "subtitle": "Enhancing presentations with media and effects",
+            "description": "Students learn to enhance presentations with multimedia elements: inserting and editing photos, adding audio and video clips, applying animations and transitions, and creating visual aids for healthcare education. Focus on effective visual communication principles that make health information clear and engaging.",
+            "estimatedMinutes": 90,
+            "sourceReference": "Week 3 Unit 2 - PowerPoint Modules 3, 7 (Objects, Graphics/Media)",
+
+            "learningObjectives": [
+              "Insert and configure multimedia elements including images, audio, and video (CO-5)",
+              "Apply slide transitions and object animations purposefully (CO-5)",
+              "Create SmartArt graphics and charts to visualize healthcare information (CO-5)",
+              "Record narration and create video presentations in PowerPoint (CO-5)"
+            ],
+
+            "keyTopics": [
+              "Inserting and editing photos (crop, effects, corrections)",
+              "SmartArt graphics for processes, hierarchies, and relationships",
+              "Inserting audio clips and recording narration",
+              "Inserting and trimming video clips",
+              "Slide transitions: types, timing, sound",
+              "Object animations: entrance, emphasis, exit, motion paths",
+              "Animation Pane and sequencing",
+              "Creating a video from a PowerPoint presentation",
+              "Accessibility: alt text for images, slide reading order"
+            ],
+
+            "assessment": {
+              "type": "interactive",
+              "title": "Interactive 3B: Modifying Text and Multimedia",
+              "points": 30,
+              "description": "Interactive activity on multimedia insertion, animations, and visual communication"
+            },
+
+            "suggestedActivities": [
+              "Add SmartArt showing a patient check-in workflow",
+              "Apply purposeful animations to reveal bullet points in a training presentation",
+              "Insert a short instructional video clip and configure playback options"
+            ]
+          },
+          {
+            "id": "lesson-3-3",
+            "title": "Presentation Best Practices & Delivery",
+            "subtitle": "Designing and delivering effective healthcare presentations",
+            "description": "Students learn professional presentation design principles—slide masters, consistent formatting, the 6x6 rule, effective color use—and delivery techniques including Presenter View, rehearsal timings, and audience engagement. Healthcare focus on presenting to patients, colleagues, and supervisors effectively.",
+            "estimatedMinutes": 90,
+            "sourceReference": "Week 3 Unit 3 - PowerPoint Modules 5, 8 (Advanced Tools, Delivering)",
+
+            "learningObjectives": [
+              "Apply design principles (contrast, alignment, repetition, proximity) for clear healthcare presentations (CO-5)",
+              "Utilize Slide Master and custom layouts for organizational consistency (CO-5)",
+              "Prepare presentations for delivery using Presenter View and rehearsal tools (CO-5)",
+              "Describe best practices for presenting healthcare information to diverse audiences (CO-5)"
+            ],
+
+            "keyTopics": [
+              "Design principles: contrast, alignment, repetition, proximity (CARP)",
+              "The 6x6 rule and slide readability",
+              "Color theory for healthcare presentations",
+              "Slide Master: editing master slides, creating custom layouts",
+              "Consistent branding across all slides",
+              "Presenter View and speaker notes",
+              "Rehearsal timings",
+              "Printing handouts and notes pages",
+              "Exporting presentations (PDF, video, images)",
+              "Presentation etiquette and delivery tips"
+            ],
+
+            "assessment": {
+              "type": "interactive",
+              "title": "Interactive 3C: Best Practices in PowerPoint",
+              "points": 30,
+              "description": "Interactive activity on design principles, Slide Master, and delivery preparation"
+            },
+
+            "suggestedActivities": [
+              "Evaluate 'before and after' slides applying design principles to improve healthcare presentations",
+              "Create a custom Slide Master with clinic branding for a standardized template",
+              "Practice using Presenter View with speaker notes for a staff training scenario"
+            ]
+          }
+        ],
+
+        "weeklyDiscussion": {
+          "title": "Week 3 Discussion",
+          "points": 60,
+          "description": "Students discuss effective presentation strategies and share their experiences creating healthcare presentations."
+        },
+
+        "weeklyAssignment": {
+          "title": "Training the Practice for the Upcoming Drive",
+          "points": 50,
+          "description": "Students create a professional PowerPoint presentation to train clinic staff on an upcoming healthcare initiative, demonstrating design principles and multimedia skills."
+        }
+      },
+
+      {
+        "id": "unit-4",
+        "title": "Spreadsheets with Microsoft Excel",
+        "subtitle": "Week 4: Excel Foundations, Formulas & Office Integration",
+        "description": "Students learn Microsoft Excel fundamentals—entering data, formatting worksheets, constructing formulas, and using functions for healthcare data analysis. The week concludes with integrating Excel data into Word documents, demonstrating how Office applications work together in healthcare workflows.",
+        "weekNumber": 4,
+        "duration": "~28.25 hours (9 clock + 19.25 out-of-class)",
+        "weeklyPoints": 200,
+
+        "learningObjectives": [
+          "CO-6: Navigate the Excel interface and create basic spreadsheets for healthcare data",
+          "CO-6: Apply formatting techniques (number formats, cell styles, conditional formatting) to worksheets",
+          "CO-6: Construct formulas using operators, cell references, and common functions (SUM, AVERAGE, COUNT, IF)",
+          "CO-7: Sort and filter data to extract meaningful healthcare insights",
+          "CO-7: Integrate data between Excel and Word for comprehensive healthcare reports"
+        ],
+
+        "lessons": [
+          {
+            "id": "lesson-4-1",
+            "title": "Excel Foundations",
+            "subtitle": "Understanding spreadsheets and entering healthcare data",
+            "description": "Students learn the Excel interface, spreadsheet concepts (cells, rows, columns, worksheets), data entry techniques, basic formatting, and creating simple spreadsheets for healthcare data tracking. Healthcare scenarios include entering patient vitals, appointment logs, and supply inventories.",
+            "estimatedMinutes": 90,
+            "sourceReference": "Week 4 Unit 1 - Excel Modules 1-2 (Getting Started, Formatting)",
+
+            "learningObjectives": [
+              "Navigate the Excel interface and identify key components (cells, rows, columns, sheets, formula bar) (CO-6)",
+              "Enter, edit, and format different data types (text, numbers, dates) in cells (CO-6)",
+              "Apply number formatting, cell styles, column widths, and row heights for readable worksheets (CO-6)",
+              "Create basic spreadsheets for tracking healthcare data (patient vitals, schedules, inventories) (CO-6)"
+            ],
+
+            "keyTopics": [
+              "Excel interface: Ribbon, formula bar, Name Box, sheet tabs",
+              "Cell references: A1 notation, ranges (A1:C10)",
+              "Data entry: text, numbers, dates, auto-fill",
+              "Editing cells: overwrite, Edit mode, clear contents",
+              "Column widths and row heights",
+              "Number formatting: currency, percentage, date, custom",
+              "Cell styles and formatting (borders, shading, font)",
+              "Conditional formatting basics",
+              "Freezing panes for large datasets",
+              "Printing worksheets: page setup, print area, headers"
+            ],
+
+            "assessment": {
+              "type": "interactive",
+              "title": "Interactive 4A: An Introduction to Excel",
+              "points": 30,
+              "description": "Interactive activity on Excel navigation, data entry, and basic formatting"
+            },
+
+            "suggestedActivities": [
+              "Create a patient vitals tracking spreadsheet with formatted headers and data types",
+              "Apply conditional formatting to highlight abnormal blood pressure readings",
+              "Format a clinic weekly schedule with merged cells, borders, and color coding"
+            ]
+          },
+          {
+            "id": "lesson-4-2",
+            "title": "Formulas & Data Analysis",
+            "subtitle": "Making data work for you",
+            "description": "Students learn to construct Excel formulas using arithmetic operators, cell references (relative and absolute), and essential functions. Healthcare applications include calculating medication dosages, averaging patient wait times, counting appointment types, and using IF functions for threshold-based alerts.",
+            "estimatedMinutes": 120,
+            "sourceReference": "Week 4 Unit 2 - Excel Module 5 Sections 5.1-5.5 (Tables), plus formulas content",
+
+            "learningObjectives": [
+              "Construct formulas using arithmetic operators (+, -, *, /) and cell references (CO-6)",
+              "Differentiate between relative, absolute, and mixed cell references (CO-6)",
+              "Apply common functions: SUM, AVERAGE, COUNT, MIN, MAX, IF (CO-6)",
+              "Sort and filter data to identify patterns in healthcare datasets (CO-7)"
+            ],
+
+            "keyTopics": [
+              "Formula basics: operators, order of operations, cell references",
+              "Relative vs. absolute references ($A$1 vs. A1)",
+              "SUM, AVERAGE, COUNT, COUNTA functions",
+              "MIN, MAX for identifying extremes",
+              "IF function for conditional logic",
+              "AutoSum for quick calculations",
+              "Sorting data: single column, multiple columns",
+              "Filtering data: AutoFilter, custom filters",
+              "Data validation basics",
+              "Named ranges for clarity"
+            ],
+
+            "assessment": {
+              "type": "interactive",
+              "title": "Interactive 4B: Columns, Rows, and Data",
+              "points": 30,
+              "description": "Interactive activity on formulas, functions, sorting, and filtering healthcare data"
+            },
+
+            "suggestedActivities": [
+              "Calculate average, minimum, and maximum patient wait times from a dataset",
+              "Use IF function to flag patients whose blood pressure exceeds a threshold",
+              "Sort a patient list by multiple criteria and apply filters to find specific records"
+            ]
+          },
+          {
+            "id": "lesson-4-3",
+            "title": "Office Integration & Data Management",
+            "subtitle": "Connecting Excel with the Microsoft Office ecosystem",
+            "description": "Students learn how Microsoft Office applications integrate with each other—embedding Excel data in Word documents, linking charts and tables, and managing data across applications. This lesson demonstrates how healthcare professionals create comprehensive reports that combine narrative (Word) with data (Excel).",
+            "estimatedMinutes": 90,
+            "sourceReference": "Week 4 Unit 3 - Integration Module 1 Sections 1.1-1.3",
+
+            "learningObjectives": [
+              "Import and export data between Word and Excel documents (CO-7)",
+              "Embed and link Excel tables and charts in Word documents (CO-7)",
+              "Apply data validation techniques to ensure healthcare data accuracy (CO-6)",
+              "Create formatted reports that combine narrative text with spreadsheet data (CO-7)"
+            ],
+
+            "keyTopics": [
+              "Copy/paste vs. Paste Special (link, embed)",
+              "Embedding an Excel table in a Word document",
+              "Linking Excel charts to Word (auto-updating)",
+              "Exporting Excel data to CSV and other formats",
+              "Data validation: drop-down lists, input messages, error alerts",
+              "Creating a comprehensive healthcare report (Word + Excel data)",
+              "Mail merge basics: form letters from Excel data",
+              "Best practices for data integrity in healthcare"
+            ],
+
+            "assessment": {
+              "type": "interactive",
+              "title": "Interactive 4C: Data Validation and Formulas",
+              "points": 30,
+              "description": "Interactive activity on Office integration, data validation, and combined document creation"
+            },
+
+            "suggestedActivities": [
+              "Create a Word report that embeds an Excel chart of monthly patient visits",
+              "Set up data validation in an Excel patient intake form (drop-downs for states, date formats)",
+              "Produce a healthcare summary report combining Word narrative with linked Excel data"
+            ]
+          }
+        ],
+
+        "weeklyDiscussion": {
+          "title": "Week 4 Discussion",
+          "points": 60,
+          "description": "Students discuss the importance of accurate data entry and analysis in healthcare and share examples of how spreadsheets support patient care."
+        },
+
+        "weeklyAssignment": {
+          "title": "Collecting Data from the Upcoming Drive",
+          "points": 50,
+          "description": "Students create a formatted Excel spreadsheet to track data from a healthcare event, applying formulas, formatting, and data validation skills."
+        }
+      },
+
+      {
+        "id": "unit-5",
+        "title": "Advanced Excel & Healthcare Databases",
+        "subtitle": "Week 5: Charts, Data Visualization & Database Concepts",
+        "description": "Students advance their Excel skills with charts and data visualization, then explore database concepts essential to healthcare IT. Students learn how databases underpin electronic health records, practice management systems, and health information exchange. The week culminates with using Excel as a database for healthcare data analysis.",
+        "weekNumber": 5,
+        "duration": "~28 hours (9 clock + 19 out-of-class)",
+        "weeklyPoints": 200,
+
+        "learningObjectives": [
+          "CO-6: Create and customize charts and graphs to visualize healthcare data",
+          "CO-6: Apply advanced formulas for data analysis in healthcare contexts",
+          "CO-7: Compare different chart types and select appropriate visualizations for healthcare data",
+          "CO-7: Examine the role of databases (EHR, practice management) in healthcare",
+          "CO-7: Utilize Excel as a database with tables, sorting, filtering, and lookup functions",
+          "CO-7: Identify examples of healthcare databases and their impact on patient care"
+        ],
+
+        "lessons": [
+          {
+            "id": "lesson-5-1",
+            "title": "Charts, Graphs & Healthcare Data Visualization",
+            "subtitle": "Turning numbers into actionable insights",
+            "description": "Students learn to create and customize charts in Excel—bar, column, line, pie, and combination charts—and apply them to healthcare data visualization scenarios. Topics include selecting the right chart type for different data relationships, formatting charts for clarity, and interpreting healthcare data trends.",
+            "estimatedMinutes": 120,
+            "sourceReference": "Week 5 Unit 1 - Excel Modules 3-4 (Analyzing Data, Charts)",
+
+            "learningObjectives": [
+              "Create column, bar, line, pie, and combination charts from healthcare data (CO-6)",
+              "Select the most appropriate chart type based on the data relationship being communicated (CO-7)",
+              "Customize chart elements (titles, legends, data labels, axes) for professional presentation (CO-6)",
+              "Interpret healthcare data visualizations and draw evidence-based conclusions (CO-7)"
+            ],
+
+            "keyTopics": [
+              "Chart types: column, bar, line, pie, area, scatter, combination",
+              "When to use each chart type (comparison, trend, composition, distribution)",
+              "Creating charts from selected data ranges",
+              "Chart elements: title, legend, axes, data labels, gridlines",
+              "Formatting and customizing chart appearance",
+              "Moving charts to chart sheets",
+              "Sparklines for inline data trends",
+              "Advanced formulas: SUMIF, COUNTIF, AVERAGEIF",
+              "Healthcare data visualization: patient trends, utilization rates, outcomes"
+            ],
+
+            "assessment": {
+              "type": "interactive",
+              "title": "Interactive 5A: Using Formulas and Charts",
+              "points": 35,
+              "description": "Interactive activity on advanced formulas, chart creation, and healthcare data visualization"
+            },
+
+            "suggestedActivities": [
+              "Create multiple chart types from the same patient visit dataset and evaluate which tells the clearest story",
+              "Build a dashboard-style worksheet with sparklines showing monthly trends",
+              "Use SUMIF/COUNTIF to summarize patient data by department, then chart the results"
+            ]
+          },
+          {
+            "id": "lesson-5-2",
+            "title": "Database Concepts in Healthcare",
+            "subtitle": "Understanding the data backbone of healthcare IT",
+            "description": "Students explore fundamental database concepts—records, fields, tables, relationships—and learn how databases power healthcare information technology. Topics include electronic health records (EHR), practice management systems, health information exchange (HIE), and the role of data in patient care quality and billing. This lesson connects computer science concepts to students' future healthcare roles.",
+            "estimatedMinutes": 90,
+            "sourceReference": "Week 5 Unit 2 - Computer Concepts Module 13 (Databases)",
+
+            "learningObjectives": [
+              "Define database terminology: records, fields, tables, primary keys, relationships (CO-7)",
+              "Identify types of databases used in healthcare: EHR, practice management, pharmacy, laboratory (CO-7)",
+              "Explain how databases support patient care, billing, compliance, and quality reporting (CO-7)",
+              "Describe data privacy and security considerations for healthcare databases (CO-7)"
+            ],
+
+            "keyTopics": [
+              "Database fundamentals: tables, records (rows), fields (columns)",
+              "Primary keys and unique identifiers (patient IDs, MRNs)",
+              "Relational databases: tables linked by keys",
+              "Database management systems (DBMS) overview",
+              "Electronic Health Records (EHR): components, benefits, challenges",
+              "Practice management systems: scheduling, billing, reporting",
+              "Health Information Exchange (HIE) and interoperability",
+              "Pharmacy and laboratory information systems",
+              "HIPAA and data privacy in healthcare databases",
+              "Data integrity and quality in healthcare"
+            ],
+
+            "assessment": {
+              "type": "interactive",
+              "title": "Interactive 5B: Database Concepts",
+              "points": 20,
+              "description": "Interactive activity on database terminology, healthcare database types, and data management concepts"
+            },
+
+            "suggestedActivities": [
+              "Identify the records, fields, and primary keys in a patient registration database example",
+              "Match healthcare database types (EHR, PMS, LIS) to their functions",
+              "Case study: trace a patient's data through multiple healthcare systems"
+            ]
+          },
+          {
+            "id": "lesson-5-3",
+            "title": "Excel as a Healthcare Database",
+            "subtitle": "Organizing, querying, and reporting on healthcare data",
+            "description": "Students apply database concepts using Excel's table and data management features—creating structured tables, applying sorting and filtering, using lookup functions (VLOOKUP), and generating summary reports. This hands-on lesson bridges the gap between database theory and practical data management that students will encounter in healthcare roles.",
+            "estimatedMinutes": 90,
+            "sourceReference": "Week 5 Unit 3 - Excel Module 5 Sections 5.6-5.9 (Working with Tables B)",
+
+            "learningObjectives": [
+              "Create and format Excel tables with structured references for healthcare data (CO-6, CO-7)",
+              "Apply advanced sorting and multi-level filtering to extract specific records (CO-7)",
+              "Use VLOOKUP or XLOOKUP to retrieve data from healthcare tables (CO-6)",
+              "Create summary reports with subtotals and pivot table basics from healthcare data (CO-7)"
+            ],
+
+            "keyTopics": [
+              "Converting data ranges to Excel Tables",
+              "Structured references in table formulas",
+              "Table styles and formatting",
+              "Advanced sorting: multi-level, custom sort orders",
+              "Advanced filtering: custom criteria, filter by color",
+              "VLOOKUP / XLOOKUP for data retrieval",
+              "Subtotals for grouped data",
+              "Pivot Tables: creating, formatting, filtering (introduction)",
+              "Data analysis with tables: totals row, calculated columns",
+              "Exporting table data for reports and presentations"
+            ],
+
+            "assessment": {
+              "type": "interactive",
+              "title": "Interactive 5C: Excel as a Database",
+              "points": 35,
+              "description": "Interactive activity on Excel tables, lookup functions, and data analysis"
+            },
+
+            "suggestedActivities": [
+              "Convert a patient dataset into an Excel Table and add calculated columns",
+              "Use VLOOKUP to pull patient information from a lookup table by Patient ID",
+              "Create a basic Pivot Table summarizing patient visits by department and month"
+            ]
+          }
+        ],
+
+        "weeklyDiscussion": {
+          "title": "Week 5 Discussion",
+          "points": 60,
+          "description": "Students discuss the role of databases in healthcare and reflect on how the computer skills learned in this course will support their careers."
+        },
+
+        "weeklyAssignment": {
+          "title": "Sharing the Good News!",
+          "points": 50,
+          "description": "Students create a comprehensive report using charts, data analysis, and visualizations from Excel to summarize results from a healthcare initiative."
+        }
+      }
+    ]
+  },
+
+  "objectiveAlignmentMatrix": {
+    "note": "Maps each Course Objective to the lessons where it is formally addressed.",
+    "CO-1": {
+      "text": "Explore key computer software terms and concepts.",
+      "lessons": ["lesson-1-1"],
+      "coverage": "Fully addressed in Week 1 Lesson 1 through software categorization, productivity suite overview, and healthcare application context."
+    },
+    "CO-2": {
+      "text": "Investigate Microsoft Windows features.",
+      "lessons": ["lesson-1-2", "lesson-2-1"],
+      "coverage": "Primary coverage in Week 1 Lesson 2 (Windows navigation, File Explorer). Reinforced in Week 2 Lesson 1 (file management for Word documents)."
+    },
+    "CO-3": {
+      "text": "Illustrate knowledge of web browsers.",
+      "lessons": ["lesson-1-3"],
+      "coverage": "Fully addressed in Week 1 Lesson 3 covering browser navigation, search techniques, and healthcare source evaluation."
+    },
+    "CO-4": {
+      "text": "Create documents using MS Word.",
+      "lessons": ["lesson-2-1", "lesson-2-2", "lesson-2-3"],
+      "coverage": "Comprehensively addressed across all three Week 2 lessons: creation fundamentals, formatting/editing, and advanced tools (styles, templates)."
+    },
+    "CO-5": {
+      "text": "Create presentations using MS PowerPoint.",
+      "lessons": ["lesson-3-1", "lesson-3-2", "lesson-3-3"],
+      "coverage": "Comprehensively addressed across all three Week 3 lessons: fundamentals, multimedia, and best practices/delivery."
+    },
+    "CO-6": {
+      "text": "Develop spreadsheet using MS Excel.",
+      "lessons": ["lesson-4-1", "lesson-4-2", "lesson-4-3", "lesson-5-1", "lesson-5-3"],
+      "coverage": "Extensively covered across Weeks 4-5: foundations, formulas, data validation, charts, and Excel tables/database features."
+    },
+    "CO-7": {
+      "text": "Describe how healthcare information technology works within the context of the health care provider community.",
+      "lessons": ["lesson-1-3", "lesson-4-2", "lesson-4-3", "lesson-5-1", "lesson-5-2", "lesson-5-3"],
+      "coverage": "Threaded throughout the course: Outlook/professional communication (Week 1), data management/Office integration (Week 4), healthcare databases and data visualization (Week 5)."
+    }
+  },
+
+  "assessmentStrategy": {
+    "formativeAssessments": {
+      "type": "Interactive activities",
+      "frequency": "3 per week (one per lesson)",
+      "totalActivities": 15,
+      "totalPoints": 450,
+      "percentage": "45%",
+      "format": "Scenario-based interactive exercises with immediate feedback, aligned to lesson learning objectives"
+    },
+    "discussions": {
+      "frequency": "1 per week",
+      "totalDiscussions": 5,
+      "totalPoints": 300,
+      "percentage": "30%",
+      "format": "Peer discussion with initial post and replies, requiring application of weekly concepts to healthcare contexts"
+    },
+    "assignments": {
+      "frequency": "1 per week",
+      "totalAssignments": 5,
+      "totalPoints": 250,
+      "percentage": "25%",
+      "format": "Hands-on application assignments producing healthcare-relevant documents, presentations, or spreadsheets"
+    },
+    "gradingScale": {
+      "A": { "range": "89.5-100.0", "label": "Outstanding", "qualityPoints": 4 },
+      "B": { "range": "79.5-89.49", "label": "Above Average", "qualityPoints": 3 },
+      "C": { "range": "69.5-79.49", "label": "Average", "qualityPoints": 2 },
+      "D": { "range": "59.5-69.49", "label": "Below Average", "qualityPoints": 1 },
+      "F": { "range": "Below 59.5", "label": "Failure", "qualityPoints": 0 }
+    }
+  },
+
+  "employerAlignmentNotes": {
+    "note": "Topics from Alorica/Carenet employer assessments mapped to this course",
+    "covered": [
+      "Windows navigation and file management (CO-2) → Employer: Windows OS proficiency",
+      "Web browser and internet research (CO-3) → Employer: Internet navigation",
+      "Word document creation (CO-4) → Employer: Document creation skills",
+      "Excel data entry and formulas (CO-6) → Employer: Spreadsheet/data entry",
+      "Professional email via Outlook (CO-7) → Employer: Email communication",
+      "Database concepts (CO-7) → Employer: Data management understanding"
+    ],
+    "gapsRequiringNewObjectives": [
+      "Typing proficiency (35+ WPM) — Requires new CO (typing assessments already built as SCORM packages)",
+      "Dedicated Outlook objective — Currently taught under CO-7 umbrella, recommend standalone CO"
+    ]
+  },
+
+  "metadata": {
+    "phase": "0-blueprint",
+    "status": "draft",
+    "sourceDocument": "CI2000 IMSCC export + official syllabus + employer gap analysis + student feedback + unification analysis",
+    "totalLessons": 15,
+    "totalEstimatedMinutes": 1425,
+    "generatedAt": "2026-02-16T00:00:00.000Z",
+    "updatedAt": "2026-02-16T00:00:00.000Z"
+  }
+}

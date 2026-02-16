@@ -1,0 +1,356 @@
+{
+  "lessonId": "lesson-5-1",
+  "moduleId": "unit-5",
+  "title": "Charts, Graphs & Healthcare Data Visualization",
+  "duration": 90,
+  "deliveryMode": "async",
+  "objectives": [
+    "Create column, bar, line, pie, and combination charts from healthcare data (CO-6)",
+    "Select the appropriate chart type for a given data relationship such as comparison, trend, composition, or distribution (CO-7)",
+    "Customize chart elements including titles, legends, data labels, and axes (CO-6)",
+    "Interpret healthcare data visualizations to support clinical and administrative decision-making (CO-7)"
+  ],
+  "sourceChunks": [
+    {
+      "source": "https://support.microsoft.com/en-us/office/create-a-chart-from-start-to-finish-0baf399e-dd61-4e18-8a73-b3fd5d9680c2",
+      "sections": [
+        "Create a chart",
+        "Add chart elements",
+        "Format a chart"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/available-chart-types-in-office-a6187218-807e-4103-9e0a-27cdb19afb90",
+      "sections": [
+        "Column charts",
+        "Bar charts",
+        "Line charts",
+        "Pie charts",
+        "Area charts",
+        "Scatter charts",
+        "Combo charts"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/sumif-function-169b8c99-c05c-4483-a712-1697a653039b",
+      "sections": [
+        "SUMIF syntax",
+        "SUMIF examples"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/countif-function-e0de10c6-f885-4e71-abb4-1f464816df34",
+      "sections": [
+        "COUNTIF syntax",
+        "COUNTIF examples"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/office/create-a-sparkline-in-a-cell-14e5d498-1bfc-4cce-ae87-e2ffe60fc4e4",
+      "sections": [
+        "Create sparklines",
+        "Format sparklines"
+      ]
+    },
+    {
+      "source": "https://learn.microsoft.com/en-us/training/modules/create-charts-in-excel/",
+      "sections": [
+        "Chart creation fundamentals",
+        "Chart types and selection"
+      ]
+    },
+    {
+      "source": "https://www.healthit.gov/topic/health-it-and-health-information-exchange-basics/health-it-data-analytics",
+      "sections": [
+        "Data analytics in healthcare",
+        "Population health dashboards"
+      ]
+    }
+  ],
+  "content": {
+    "sections": [
+      {
+        "id": "section-1",
+        "type": "text",
+        "title": "Why Data Visualization Matters in Healthcare",
+        "content": "<p>Healthcare organizations generate massive volumes of data every day &mdash; patient visits, lab results, billing transactions, staffing hours, supply orders, and outcomes measurements. Raw numbers in a spreadsheet can be overwhelming and difficult to interpret, especially when a clinic manager or administrator needs to make a decision quickly. This is where <strong>data visualization</strong> becomes essential.</p><p>A <strong>chart</strong> or <strong>graph</strong> transforms rows and columns of numbers into a visual picture that reveals patterns, trends, and outliers at a glance. Consider the difference between scanning 500 rows of monthly patient-visit data versus glancing at a line chart that clearly shows a seasonal spike in visits every January. The chart communicates the same information in seconds rather than minutes.</p><h4>The Role of Charts in Healthcare Decision-Making</h4><p>In healthcare settings, data visualizations support critical functions:</p><ul><li><strong>Clinical quality improvement</strong> &ndash; Tracking patient outcomes, readmission rates, and infection rates over time to identify areas for improvement.</li><li><strong>Financial management</strong> &ndash; Comparing revenue to expenses across departments, monitoring insurance claim denial rates, and forecasting budget needs.</li><li><strong>Operational efficiency</strong> &ndash; Visualizing patient wait times, appointment no-show rates, and room utilization to optimize scheduling.</li><li><strong>Regulatory compliance</strong> &ndash; Generating charts for accreditation audits, quality reporting programs like HEDIS and MIPS, and public health reporting.</li><li><strong>Population health</strong> &ndash; Identifying disease trends in patient populations, tracking vaccination rates, and monitoring chronic disease management outcomes.</li></ul><p>Microsoft Excel is one of the most widely used tools for creating healthcare data visualizations because it is already installed on most clinic workstations and integrates seamlessly with other data sources. Learning to create clear, accurate charts in Excel is a fundamental skill for healthcare administrative professionals.</p><blockquote><strong>Healthcare Connection:</strong> A clinic quality coordinator uses a line chart to track monthly patient satisfaction scores over the past two years. The chart immediately reveals a downward trend that started six months ago, prompting an investigation into staffing changes that coincided with the decline. Without the chart, this pattern might have gone unnoticed in the raw survey data.</blockquote>",
+        "wordCount": 340
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "title": "Chart Types and When to Use Each",
+        "content": "<p>Excel offers a wide variety of chart types, but choosing the right one is critical. An inappropriate chart type can distort the data or make it harder to understand. The key is to match the chart type to the <strong>relationship</strong> you want to show in your data. There are four fundamental data relationships, and each one maps to specific chart types.</p><h4>Comparison: Column and Bar Charts</h4><p>Use <strong>column charts</strong> and <strong>bar charts</strong> when you want to compare values across categories. A column chart uses vertical bars, while a bar chart uses horizontal bars. Column charts work well when you have a small number of categories and short labels. Bar charts are better when you have many categories or long category names that would overlap on a horizontal axis.</p><p><em>Healthcare example:</em> A column chart comparing the number of patient visits by department (Cardiology, Orthopedics, Primary Care, Pediatrics, OB/GYN) during a single quarter makes it easy to see which departments are busiest.</p><h4>Trend Over Time: Line and Area Charts</h4><p><strong>Line charts</strong> connect data points with a continuous line, making them ideal for showing how a value changes over time. Each point on the line represents a measurement at a specific time interval. <strong>Area charts</strong> are similar to line charts but fill the area below the line with color, which is useful for showing the magnitude of change or comparing cumulative totals across multiple series.</p><p><em>Healthcare example:</em> A line chart tracking monthly emergency department visits over 24 months reveals seasonal patterns &mdash; spikes during flu season in winter and a dip during summer months.</p><h4>Composition: Pie and Doughnut Charts</h4><p><strong>Pie charts</strong> show how parts make up a whole. Each slice of the pie represents a category's percentage of the total. Pie charts work best with a small number of categories (ideally 5 or fewer) and when one or two categories clearly dominate. <strong>Doughnut charts</strong> are similar but include a hollow center, allowing you to display additional information or multiple data series.</p><p><em>Healthcare example:</em> A pie chart showing the percentage breakdown of insurance types among a clinic's patients (Medicare 35%, Commercial 30%, Medicaid 20%, Self-Pay 10%, Other 5%) gives a quick view of the payer mix.</p><h4>Distribution and Relationship: Scatter Charts</h4><p><strong>Scatter charts</strong> (also called XY charts) plot individual data points using two numeric axes to show the relationship or correlation between two variables. They are particularly valuable in research and clinical quality analysis.</p><p><em>Healthcare example:</em> A scatter chart plotting patient wait time on the X-axis against patient satisfaction score on the Y-axis can reveal whether longer wait times correlate with lower satisfaction ratings.</p><h4>Multiple Relationships: Combination Charts</h4><p><strong>Combination (combo) charts</strong> merge two chart types &mdash; typically a column chart and a line chart &mdash; on the same axes. This is useful when you have two data series measured on different scales. One series uses the primary vertical axis and the other uses a secondary vertical axis.</p><p><em>Healthcare example:</em> A combo chart showing monthly patient volume as columns (left axis, count of visits) and average wait time as a line (right axis, minutes) allows administrators to see whether increased volume is driving longer wait times.</p>",
+        "wordCount": 520
+      },
+      {
+        "id": "table-1",
+        "type": "table",
+        "title": "Chart Types: Selection Guide for Healthcare Data",
+        "sectionId": "section-2",
+        "placement": "after-section",
+        "table": {
+          "headers": [
+            "Chart Type",
+            "Data Relationship",
+            "Best For",
+            "Healthcare Example"
+          ],
+          "rows": [
+            [
+              "Column Chart",
+              "Comparison",
+              "Comparing values across a small number of categories",
+              "Patient visits by department in Q1"
+            ],
+            [
+              "Bar Chart",
+              "Comparison",
+              "Comparing values when category labels are long or numerous",
+              "Top 15 diagnosis codes by frequency"
+            ],
+            [
+              "Line Chart",
+              "Trend over time",
+              "Showing change across continuous time intervals",
+              "Monthly ER visits over 24 months"
+            ],
+            [
+              "Area Chart",
+              "Trend / cumulative",
+              "Showing magnitude of change or stacked totals over time",
+              "Cumulative vaccine doses administered by week"
+            ],
+            [
+              "Pie Chart",
+              "Composition",
+              "Showing parts of a whole (5 or fewer categories)",
+              "Insurance payer mix: Medicare, Medicaid, Commercial, Self-Pay"
+            ],
+            [
+              "Scatter Chart",
+              "Correlation / distribution",
+              "Revealing relationships between two numeric variables",
+              "Wait time vs. patient satisfaction scores"
+            ],
+            [
+              "Combination Chart",
+              "Multiple relationships",
+              "Displaying two data series on different scales together",
+              "Monthly patient volume (columns) + average wait time (line)"
+            ],
+            [
+              "Sparkline",
+              "Trend (compact)",
+              "Showing a mini trend within a single cell",
+              "Inline trend of daily appointments per provider row"
+            ]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "title": "Creating Charts from Healthcare Data in Excel",
+        "content": "<p>Creating a chart in Excel follows a consistent workflow regardless of the chart type. According to Microsoft's official documentation, the process involves selecting your data, inserting a chart, and then customizing its appearance. Let's walk through this process using a realistic healthcare scenario.</p><h4>Step 1: Prepare Your Data</h4><p>Good charts start with well-organized data. Your data should be arranged in rows and columns with clear headers. For most charts, each column represents a data series and each row represents a category or time period. Avoid blank rows or columns within your data range, as these can confuse Excel's chart engine.</p><p><em>Scenario:</em> Imagine you manage the front office for a multi-specialty clinic. You have a spreadsheet tracking monthly patient visits by department for the past six months:</p><ul><li>Column A: Month (January through June)</li><li>Column B: Primary Care visits</li><li>Column C: Cardiology visits</li><li>Column D: Orthopedics visits</li><li>Column E: Pediatrics visits</li></ul><h4>Step 2: Select the Data Range</h4><p>Click and drag to select the entire data range including headers. In our example, you would select the range <strong>A1:E7</strong> (headers plus six months of data across four departments). Excel uses the headers to automatically label your chart series and categories.</p><h4>Step 3: Insert the Chart</h4><p>Navigate to the <strong>Insert</strong> tab on the Ribbon. In the <strong>Charts</strong> group, you will see icons for each major chart type. For our department comparison, select <strong>Column Chart</strong> and choose the <strong>Clustered Column</strong> subtype. Excel instantly generates a chart embedded in your worksheet, with each department represented by a different colored bar and each month displayed along the horizontal axis.</p><p>Alternatively, you can select <strong>Recommended Charts</strong> to let Excel analyze your data and suggest the most appropriate chart types. This is a helpful feature when you are unsure which chart type best fits your data.</p><h4>Step 4: Position and Resize</h4><p>The new chart appears as a floating object on your worksheet. Click and drag it to position it below or beside your data. Use the corner handles to resize the chart. For a polished look, align the chart edges with your data columns so the layout appears organized and professional.</p><h4>Chart Sheets vs. Embedded Charts</h4><p>By default, Excel creates an <strong>embedded chart</strong> that sits on the same worksheet as your data. If you want a full-page chart for printing or presentation, you can move it to its own <strong>chart sheet</strong>. Right-click the chart and select <strong>Move Chart</strong>, then choose <strong>New Sheet</strong>. Chart sheets are ideal when you need to print individual charts for a meeting handout or include them in a printed report.</p><blockquote><strong>Healthcare Connection:</strong> A practice administrator creates a clustered column chart showing patient visits by department for each of the past six months. At the monthly management meeting, the chart immediately reveals that Primary Care visits spiked in March during flu season while Orthopedics visits remained flat. This insight drives a discussion about seasonal staffing adjustments.</blockquote>",
+        "wordCount": 480
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "title": "Customizing Chart Elements for Professional Presentations",
+        "content": "<p>A default chart generated by Excel is functional but rarely presentation-ready. Customizing chart elements transforms a basic chart into a clear, professional visualization that communicates your message effectively. Excel provides several key elements you can add, modify, or remove.</p><h4>Chart Title</h4><p>Every chart should have a descriptive title that tells the viewer exactly what data is being displayed. Select the default title text (\"Chart Title\") and type a specific, informative title. For our clinic example, a strong title would be <strong>\"Monthly Patient Visits by Department: January&ndash;June 2026\"</strong> rather than a vague label like \"Patient Data.\"</p><h4>Axis Titles</h4><p>Axis titles label the horizontal (category) and vertical (value) axes so the viewer understands the units of measurement. Select the chart, then select the <strong>+</strong> (Chart Elements) button that appears next to the chart. Check <strong>Axis Titles</strong> to add them. For our example, the horizontal axis title would be \"Month\" and the vertical axis title would be \"Number of Patient Visits.\"</p><h4>Legend</h4><p>The <strong>legend</strong> identifies which color or pattern corresponds to each data series. By default, Excel places the legend at the bottom of the chart. You can reposition it to the right, top, or left by selecting the legend and dragging it, or by using the Chart Elements menu. When a chart has many series, placing the legend on the right side often provides the best readability.</p><h4>Data Labels</h4><p><strong>Data labels</strong> display the exact numeric value on or near each data point. They are useful when precision matters &mdash; for example, when presenting patient counts to administrators who need exact numbers. However, data labels can clutter a chart with many data points, so use them selectively. You can add data labels from the Chart Elements menu and format them to show values, percentages, or category names.</p><h4>Gridlines</h4><p><strong>Gridlines</strong> are horizontal or vertical lines that extend from the axis across the chart area, helping the viewer estimate values accurately. Excel includes major horizontal gridlines by default. You can add minor gridlines for greater precision or remove gridlines entirely for a cleaner look. In healthcare presentations, keeping major gridlines is generally recommended because stakeholders often need to read approximate values from the chart.</p><h4>Formatting Colors and Styles</h4><p>Excel's <strong>Chart Styles</strong> gallery, accessible from the <strong>Design</strong> tab, offers pre-built color schemes and layouts. You can also format individual elements by right-clicking them and selecting <strong>Format</strong>. In a healthcare organization, consider using your organization's brand colors or department-specific colors for consistency. For UMA-branded materials, you might use navy (#1d6ba6) as the primary series color and teal (#00b4d8) as the secondary series color.</p><h4>Formatting the Chart Area</h4><p>Additional formatting options include changing the chart background color, adding borders, adjusting font sizes for readability, and modifying the plot area dimensions. A clean white background with clear gridlines and readable fonts is typically the best approach for healthcare data that may be printed or projected.</p><p>All of these customizations are accessible through the <strong>Chart Elements</strong> button (+), the <strong>Design</strong> tab, and the <strong>Format</strong> tab that appear whenever a chart is selected. Microsoft's documentation recommends using the Chart Elements button for quick additions and the Format pane (right-click any element and choose Format) for detailed customization.</p><blockquote><strong>Healthcare Connection:</strong> When preparing a chart for a regulatory audit or accreditation review, attention to detail matters. A clearly titled chart with proper axis labels, a legend, and consistent formatting demonstrates professionalism and makes the data easier for reviewers to evaluate. Poorly formatted charts can raise questions about data accuracy, even if the underlying numbers are correct.</blockquote>",
+        "wordCount": 560
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "title": "Conditional Summarization: SUMIF, COUNTIF, and AVERAGEIF",
+        "content": "<p>Before you create a chart, you often need to <strong>summarize raw data</strong> into meaningful categories. Healthcare spreadsheets frequently contain hundreds or thousands of rows &mdash; one row per patient visit, per transaction, or per lab result. You cannot chart every individual row; instead, you need to aggregate the data. Excel's conditional summarization functions &mdash; <strong>SUMIF</strong>, <strong>COUNTIF</strong>, and <strong>AVERAGEIF</strong> &mdash; let you total, count, or average values based on specific criteria, creating the summary data that feeds your charts.</p><h4>SUMIF: Sum Values That Meet a Condition</h4><p>The <strong>SUMIF</strong> function adds up values in a range where a corresponding range meets a criterion. Its syntax is:</p><p><strong>=SUMIF(range, criteria, [sum_range])</strong></p><ul><li><strong>range</strong> &ndash; The range of cells evaluated against the criteria (e.g., department names).</li><li><strong>criteria</strong> &ndash; The condition that determines which cells to sum (e.g., \"Cardiology\").</li><li><strong>sum_range</strong> &ndash; The range of cells to add up when the criteria is met (e.g., charge amounts).</li></ul><p><em>Healthcare example:</em> Your spreadsheet contains thousands of billing records with Department in column B and Charge Amount in column D. To find the total charges for Cardiology:</p><p><strong>=SUMIF(B:B, \"Cardiology\", D:D)</strong></p><p>This formula scans every cell in column B, and whenever it finds \"Cardiology,\" it adds the corresponding value from column D to the total.</p><h4>COUNTIF: Count Entries That Meet a Condition</h4><p>The <strong>COUNTIF</strong> function counts the number of cells in a range that meet a criterion. Its syntax is:</p><p><strong>=COUNTIF(range, criteria)</strong></p><ul><li><strong>range</strong> &ndash; The range of cells to count.</li><li><strong>criteria</strong> &ndash; The condition that determines which cells are counted.</li></ul><p><em>Healthcare example:</em> To count the number of patient visits to the Pediatrics department:</p><p><strong>=COUNTIF(B:B, \"Pediatrics\")</strong></p><p>This formula scans column B and counts every cell that contains \"Pediatrics.\" You could use this for each department to create a summary table that feeds a column chart comparing visit volumes.</p><h4>AVERAGEIF: Average Values That Meet a Condition</h4><p>The <strong>AVERAGEIF</strong> function calculates the average of values in a range where a corresponding range meets a criterion. Its syntax mirrors SUMIF:</p><p><strong>=AVERAGEIF(range, criteria, [average_range])</strong></p><p><em>Healthcare example:</em> To find the average wait time for patients in the Emergency Department:</p><p><strong>=AVERAGEIF(B:B, \"Emergency\", E:E)</strong></p><p>where column B contains department names and column E contains wait times in minutes.</p><h4>Building Chart-Ready Summaries</h4><p>A common workflow in healthcare data analysis is to create a small <strong>summary table</strong> using these functions, then chart that summary table rather than the raw data. For example, you might create a summary with department names in one column, COUNTIF-calculated visit counts in a second column, SUMIF-calculated total charges in a third column, and AVERAGEIF-calculated average wait times in a fourth column. This summary table becomes the data source for multiple charts on a department performance dashboard.</p><blockquote><strong>Healthcare Connection:</strong> A billing analyst needs to compare total charges by insurance type for a quarterly financial review. The raw data contains 12,000 rows of individual transactions. Using SUMIF, the analyst creates a concise summary table with one row per insurance type and a total-charges column. This summary table drives a pie chart showing revenue composition by payer, which the CFO uses to evaluate the clinic's payer mix strategy.</blockquote>",
+        "wordCount": 570
+      },
+      {
+        "id": "table-2",
+        "type": "table",
+        "title": "Conditional Summarization Functions: Syntax and Healthcare Examples",
+        "sectionId": "section-5",
+        "placement": "after-section",
+        "table": {
+          "headers": [
+            "Function",
+            "Syntax",
+            "Purpose",
+            "Healthcare Example"
+          ],
+          "rows": [
+            [
+              "SUMIF",
+              "=SUMIF(range, criteria, sum_range)",
+              "Adds values where a condition is met",
+              "=SUMIF(B:B, \"Cardiology\", D:D) totals all charges for the Cardiology department"
+            ],
+            [
+              "COUNTIF",
+              "=COUNTIF(range, criteria)",
+              "Counts cells where a condition is met",
+              "=COUNTIF(B:B, \"Pediatrics\") counts all Pediatrics patient visits"
+            ],
+            [
+              "AVERAGEIF",
+              "=AVERAGEIF(range, criteria, average_range)",
+              "Averages values where a condition is met",
+              "=AVERAGEIF(B:B, \"Emergency\", E:E) averages ER wait times"
+            ],
+            [
+              "SUMIFS",
+              "=SUMIFS(sum_range, range1, criteria1, range2, criteria2)",
+              "Adds values where multiple conditions are met",
+              "=SUMIFS(D:D, B:B, \"Cardiology\", C:C, \"Medicare\") totals Cardiology charges for Medicare patients"
+            ],
+            [
+              "COUNTIFS",
+              "=COUNTIFS(range1, criteria1, range2, criteria2)",
+              "Counts cells where multiple conditions are met",
+              "=COUNTIFS(B:B, \"Primary Care\", F:F, \"No-Show\") counts Primary Care no-shows"
+            ]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-6",
+        "type": "text",
+        "title": "Sparklines and Healthcare Dashboards",
+        "content": "<p>While full-sized charts are essential for reports and presentations, sometimes you need a quick, compact visualization right inside your data table. <strong>Sparklines</strong> are tiny charts that fit within a single cell, providing an at-a-glance view of a data trend without taking up chart space on the worksheet.</p><h4>What Are Sparklines?</h4><p>Sparklines were introduced in Excel 2010 and have become a favorite tool for creating compact dashboards. They are miniature charts &mdash; line, column, or win/loss &mdash; embedded directly in a cell. Unlike regular charts, sparklines do not have axes, labels, or legends. Their purpose is to show the <em>shape</em> of the data trend, not precise values. You read a sparkline the way you would read a pulse on a heart monitor: the pattern tells the story.</p><h4>Creating Sparklines</h4><p>To create a sparkline, select the cell where you want the sparkline to appear, navigate to the <strong>Insert</strong> tab, and select one of the sparkline types in the <strong>Sparklines</strong> group: <strong>Line</strong>, <strong>Column</strong>, or <strong>Win/Loss</strong>. Excel prompts you to specify the data range. For example, if row 2 contains monthly patient visits for Primary Care across columns B through M (January through December), you would set the data range to <strong>B2:M2</strong> and place the sparkline in cell <strong>N2</strong>.</p><p>You can then copy the sparkline cell down to create sparklines for each department row, giving you a column of mini-trends that allow instant visual comparison across departments.</p><h4>Formatting Sparklines</h4><p>Although sparklines are small, you can customize them through the <strong>Sparkline</strong> tab that appears when a sparkline cell is selected. Options include changing the sparkline color, marking high and low points with colored dots, adding first/last point markers, and changing the sparkline type. Highlighting the high point in red and the low point in green, for example, immediately draws attention to peak and trough months.</p><h4>Building a Healthcare Dashboard with Sparklines</h4><p>A <strong>dashboard</strong> is a single-screen summary of key metrics. In healthcare, dashboards might track patient volumes, financial performance, quality indicators, and staffing metrics. Sparklines are a powerful dashboard component because they pack trend information into a compact space.</p><p><em>Scenario:</em> You are creating a department performance dashboard for a clinic. Your spreadsheet has one row per department with columns for monthly patient visits (January through December). In the column after December, you add a sparkline for each department. The resulting dashboard looks like this:</p><ul><li>Column A: Department name</li><li>Columns B&ndash;M: Monthly visit counts</li><li>Column N: Sparkline showing the 12-month trend</li><li>Column O: Year-to-date total (SUM formula)</li><li>Column P: Year-over-year change (percentage formula)</li></ul><p>At a glance, the clinic director can see which departments are trending up, which are declining, and which have seasonal patterns &mdash; all without scrolling through pages of data or opening separate chart sheets.</p><h4>Combining Full Charts and Sparklines</h4><p>The most effective healthcare reports combine full-sized charts for detailed analysis with sparklines for summary views. A management report might include a full-page line chart tracking overall patient volume trends, followed by a summary table with sparklines for each department's individual trend. This layered approach provides both the big picture and department-level detail in a compact, readable format.</p><blockquote><strong>Healthcare Connection:</strong> A clinic operations manager creates a dashboard with sparklines showing daily appointment counts for each provider over the past 30 days. During a staff meeting, she notices that one provider's sparkline shows a sharp decline in the most recent week. Investigation reveals the provider had an unusually high no-show rate, prompting the clinic to implement a same-day appointment confirmation process for that provider's patients.</blockquote>",
+        "wordCount": 580
+      }
+    ],
+    "activities": [
+      {
+        "type": "knowledge-check",
+        "id": "kc-5-1-1",
+        "title": "Selecting the Right Chart Type",
+        "prompt": "A healthcare quality coordinator needs to display how the clinic's patient population is distributed across five insurance types (Medicare, Medicaid, Commercial, Self-Pay, and Tricare) to show each type's percentage of total patients. Which chart type is MOST appropriate?",
+        "options": [
+          "Line chart",
+          "Pie chart",
+          "Scatter chart",
+          "Sparkline"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A pie chart is the best choice for showing composition, meaning how parts make up a whole. Since the coordinator wants to display each insurance type as a percentage of the total patient population (5 categories summing to 100%), a pie chart clearly communicates this relationship. Line charts show trends over time, scatter charts show correlations between two numeric variables, and sparklines are miniature in-cell trend indicators.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-5-1-2",
+        "title": "Using COUNTIF for Healthcare Data",
+        "prompt": "A medical office spreadsheet has patient visit records with the department name in column C. A billing analyst needs to count how many visits were made to the Radiology department. Which formula correctly accomplishes this?",
+        "options": [
+          "=SUM(C:C, \"Radiology\")",
+          "=COUNTIF(C:C, \"Radiology\")",
+          "=AVERAGEIF(C:C, \"Radiology\")",
+          "=COUNT(C:C, \"Radiology\")"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The COUNTIF function counts the number of cells in a range that match a specified criterion. The syntax =COUNTIF(C:C, \"Radiology\") scans every cell in column C and counts each cell that contains the text \"Radiology.\" SUM adds numeric values and does not accept a criteria argument in this format. AVERAGEIF calculates a conditional average, not a count. COUNT counts cells that contain numbers and does not accept a text criterion.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-5-1-3",
+        "title": "Interpreting Chart Elements",
+        "prompt": "A clinic administrator creates a combination chart showing monthly patient volume as columns on the primary axis and average wait time as a line on the secondary axis. What is the PRIMARY advantage of using a combination chart in this scenario instead of two separate charts?",
+        "options": [
+          "Combination charts use less memory than two separate charts",
+          "It allows the viewer to see the relationship between volume and wait time on a shared time axis",
+          "Combination charts automatically calculate the correlation between the two variables",
+          "The line chart always appears on top, making wait time easier to read"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The primary advantage of a combination chart is that it displays two data series on a shared horizontal axis, allowing the viewer to visually compare how the two variables move in relation to each other over the same time periods. By seeing patient volume and wait time aligned month-by-month, the administrator can observe whether increases in volume coincide with longer wait times. Combination charts do not automatically calculate correlations or necessarily use less memory.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-5-1-4",
+        "title": "Interpreting Healthcare Data Visualizations",
+        "prompt": "A clinic quality coordinator reviews a line chart tracking monthly Emergency Department visits over 12 months. The chart shows a gradual increase from January through April, a sharp dip in May, a return to the previous trend in June, and another sharp spike in December. Which interpretation is BEST supported by this visualization?",
+        "options": [
+          "The clinic should hire more staff for every month because visits are always increasing",
+          "The May dip likely reflects a seasonal or operational anomaly worth investigating, while the December spike suggests predictable seasonal demand that the clinic should plan staffing around",
+          "The chart is unreliable because the data fluctuates too much to draw conclusions",
+          "The December spike means the clinic is failing to manage patient flow and should reduce marketing"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Interpreting data visualizations means identifying patterns and drawing evidence-based conclusions. The overall upward trend from January through April followed by a return to trend in June suggests the May dip is an anomaly (perhaps a holiday, system downtime, or data entry gap) that warrants investigation. The December spike aligns with typical flu season demand seen nationally in healthcare data. Strong interpretation connects visual patterns to actionable insights — investigating anomalies and planning for predictable seasonal surges — rather than overreacting to normal fluctuation or dismissing the data entirely.",
+        "placement": "end-of-lesson"
+      }
+    ]
+  },
+  "videoResources": [
+    {
+      "title": "Pivot Table Excel Tutorial",
+      "url": "https://www.youtube.com/watch?v=m0wI61ahfLc",
+      "source": "Kevin Stratvert",
+      "duration": "13:00",
+      "placement": "after-section",
+      "sectionId": "section-2"
+    },
+    {
+      "title": "Top 14 Excel Pivot Table Tips and Tricks",
+      "url": "https://www.youtube.com/watch?v=3g1CSG5zvQ0",
+      "source": "Kevin Stratvert",
+      "duration": "15:00",
+      "placement": "after-section",
+      "sectionId": "section-4"
+    }
+  ],
+  "metadata": {
+    "totalWordCount": 4010,
+    "estimatedReadingTime": "17 minutes",
+    "bloomsLevel": "Creating",
+    "citations": [
+      "Microsoft. (2026). Create a chart from start to finish. Retrieved from https://support.microsoft.com/en-us/office/create-a-chart-from-start-to-finish-0baf399e-dd61-4e18-8a73-b3fd5d9680c2",
+      "Microsoft. (2026). Available chart types in Office. Retrieved from https://support.microsoft.com/en-us/office/available-chart-types-in-office-a6187218-807e-4103-9e0a-27cdb19afb90",
+      "Microsoft. (2026). SUMIF function. Retrieved from https://support.microsoft.com/en-us/office/sumif-function-169b8c99-c05c-4483-a712-1697a653039b",
+      "Microsoft. (2026). COUNTIF function. Retrieved from https://support.microsoft.com/en-us/office/countif-function-e0de10c6-f885-4e71-abb4-1f464816df34",
+      "Microsoft. (2026). Create a sparkline in a cell. Retrieved from https://support.microsoft.com/en-us/office/create-a-sparkline-in-a-cell-14e5d498-1bfc-4cce-ae87-e2ffe60fc4e4",
+      "Microsoft. (2026). Create charts in Excel. Retrieved from https://learn.microsoft.com/en-us/training/modules/create-charts-in-excel/",
+      "HealthIT.gov. (2026). Health IT data analytics. Retrieved from https://www.healthit.gov/topic/health-it-and-health-information-exchange-basics/health-it-data-analytics"
+    ],
+    "healthcareContext": {
+      "scenariosIncluded": [
+        "Charting monthly patient visits by department over six months",
+        "Line chart tracking patient satisfaction score decline",
+        "Pie chart showing insurance payer mix composition",
+        "Scatter chart correlating wait time and satisfaction scores",
+        "Combination chart comparing patient volume and wait time",
+        "SUMIF totaling charges by insurance type for quarterly review",
+        "COUNTIF counting department visits for comparative column chart",
+        "AVERAGEIF calculating average ER wait times",
+        "Sparkline dashboard tracking daily appointments per provider",
+        "Department performance dashboard with sparklines and summary totals"
+      ],
+      "applicationsHighlighted": [
+        "Excel chart creation and customization for healthcare reporting",
+        "SUMIF/COUNTIF/AVERAGEIF for healthcare data summarization",
+        "Sparklines for compact dashboard visualizations",
+        "Healthcare quality improvement dashboards",
+        "Financial payer mix analysis and revenue visualization",
+        "Regulatory compliance reporting charts"
+      ]
+    }
+  }
+}

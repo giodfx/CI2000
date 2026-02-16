@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "timestamp": "2026-02-16T18:58:39.198Z",
+  "checks": [
+    {
+      "name": "Agent Instructions",
+      "status": "WARNING",
+      "message": "agent-instructions.json not found - no opportunities identified"
+    },
+    {
+      "name": "Opportunity Implementation",
+      "status": "WARNING",
+      "message": "No opportunities identified - cannot validate implementation"
+    },
+    {
+      "name": "Interactive Density",
+      "status": "PASS",
+      "message": "NaN% of lessons have interactives"
+    }
+  ],
+  "summary": "PASS with 2 warnings",
+  "details": {
+    "opportunitiesIdentified": 0,
+    "interactivesCreated": 0,
+    "missingInteractives": [],
+    "interactiveTypes": {},
+    "accessibilityIssues": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "timestamp": "2026-02-16T16:12:52.952Z",
+  "checks": [
+    {
+      "name": "Experience Design File",
+      "status": "PASS",
+      "message": "experience-design.json exists"
+    },
+    {
+      "name": "Experience Metaphor",
+      "status": "PASS",
+      "message": "Defined: \"The Connected Clinic\""
+    },
+    {
+      "name": "Tone and Voice",
+      "status": "PASS",
+      "message": "Complete: Encouraging healthcare mentor — a knowledgeable colleague who guides without condescending | Formality Semi-formal — professional language but approachable and conversational | Grade 10-12 — accessible to adult learners with varied educational backgrounds"
+    },
+    {
+      "name": "Terminology Substitutions",
+      "status": "PASS",
+      "message": "5 substitution rules defined"
+    },
+    {
+      "name": "Content Language Guidelines",
+      "status": "PASS",
+      "message": "Content language guidelines defined"
+    },
+    {
+      "name": "Visual Style Guide",
+      "status": "PASS",
+      "message": "Visual style guide defined"
+    }
+  ],
+  "summary": "PASS"
+}

@@ -1,0 +1,330 @@
+{
+  "lessonId": "lesson-1-2",
+  "moduleId": "unit-1",
+  "title": "Microsoft Windows & File Management",
+  "duration": 90,
+  "deliveryMode": "async",
+  "objectives": [
+    "Navigate the Windows 11 desktop, taskbar, and Start menu to locate and launch applications (CO-2)",
+    "Create, rename, copy, move, and delete files and folders using File Explorer (CO-2)",
+    "Apply healthcare-appropriate file naming conventions to organize medical documentation (CO-2)"
+  ],
+  "sourceChunks": [
+    {
+      "source": "https://support.microsoft.com/en-us/windows/find-and-open-file-explorer-ef370130-1cca-9dc5-e0df-2f7416fe1cb1",
+      "sections": [
+        "Opening File Explorer",
+        "Navigating File Explorer"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/windows/file-explorer-in-windows-efbbfc1c-0c84-4ff4-823a-72ca3b1fbba4",
+      "sections": [
+        "File Explorer features",
+        "Managing files and folders",
+        "Quick Access",
+        "Navigation pane"
+      ]
+    },
+    {
+      "source": "https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file",
+      "sections": [
+        "File naming rules",
+        "Maximum path length",
+        "Reserved characters"
+      ]
+    },
+    {
+      "source": "https://support.microsoft.com/en-us/windows/tips-for-windows-11-4b282e86-2021-4da0-99e2-7e1c1508e81b",
+      "sections": [
+        "Desktop tips",
+        "Taskbar tips",
+        "Start menu tips",
+        "Snap layouts"
+      ]
+    }
+  ],
+  "content": {
+    "sections": [
+      {
+        "id": "section-1",
+        "type": "text",
+        "title": "The Windows 11 Desktop: Your Healthcare Digital Workspace",
+        "content": "<p>When you power on a clinic workstation and sign in, the first thing you see is the <strong>Windows 11 desktop</strong>. This is your digital workspace &mdash; the starting point for every task you perform on the computer. Just as a well-organized physical desk helps you work efficiently, understanding the layout of the Windows desktop helps you navigate software quickly and confidently in a fast-paced healthcare environment.</p><h4>Desktop Components</h4><p>The Windows 11 desktop has several key areas:</p><ul><li><strong>Desktop background (wallpaper)</strong> &ndash; The main screen area where you can place shortcut icons for frequently used programs. In many healthcare settings, the IT department sets a standardized wallpaper that may display the organization's logo or important reminders.</li><li><strong>Desktop icons</strong> &ndash; Small pictures that represent applications, files, or shortcuts. Common icons on a healthcare workstation might include shortcuts to the EHR system, Microsoft Word, a web browser, and a scanning application.</li><li><strong>Taskbar</strong> &ndash; The horizontal bar at the bottom of the screen. The taskbar is one of the most important navigation tools in Windows. It shows pinned applications, currently open programs, and system notifications. In Windows 11, the taskbar icons are <em>centered</em> by default, which differs from the left-aligned layout in earlier versions of Windows.</li><li><strong>Start button</strong> &ndash; Located at the center of the taskbar (or the left, depending on settings). Selecting the Start button opens the <strong>Start menu</strong>, your gateway to all installed applications, recent files, and system settings.</li><li><strong>System tray (notification area)</strong> &ndash; Located at the right end of the taskbar. It displays the clock, date, network status, volume control, and notification icons. In a healthcare setting, you might see security software icons, VPN connection status, or printer notifications here.</li><li><strong>Search bar</strong> &ndash; Located next to the Start button. You can type the name of any application, file, or setting to find it instantly. This is often the fastest way to open programs.</li></ul><h4>The Start Menu</h4><p>The Windows 11 Start menu is divided into two main sections:</p><ol><li><strong>Pinned apps</strong> &ndash; A grid of application icons that you or your IT department have pinned for quick access. Common pinned apps on a healthcare workstation include Microsoft Word, Excel, Outlook, the web browser, and the EHR application.</li><li><strong>Recommended</strong> &ndash; A list of recently opened files and applications. This section adapts to your usage patterns, making it easy to pick up where you left off. For example, if you were working on a patient scheduling spreadsheet yesterday, it will likely appear in the Recommended section today.</li></ol><p>To access the full list of all installed applications, select <strong>All apps</strong> at the top right of the Start menu. Applications are listed alphabetically, making them easy to browse.</p><h4>Snap Layouts for Multitasking</h4><p>Healthcare professionals frequently need to work with multiple applications simultaneously &mdash; for example, viewing a patient record in the EHR while composing a referral letter in Word. Windows 11 introduces <strong>Snap Layouts</strong>, a feature that makes arranging multiple windows easy. Hover your mouse over the maximize button (the square icon at the top-right corner of any window), and a grid of layout options appears. You can snap two, three, or four windows side by side with a single click. This is far more efficient than manually dragging and resizing windows.</p><blockquote><strong>Healthcare Connection:</strong> A medical receptionist might snap the scheduling system to the left half of the screen and Outlook to the right half, allowing them to check appointment availability while responding to a patient's email &mdash; all without switching back and forth between windows.</blockquote>",
+        "wordCount": 610
+      },
+      {
+        "id": "section-2",
+        "type": "text",
+        "title": "Navigating File Explorer",
+        "content": "<p><strong>File Explorer</strong> is the Windows application you use to browse, find, and manage all the files and folders on your computer and network. If the desktop is your workspace, File Explorer is your filing cabinet. Mastering File Explorer is essential for healthcare professionals who handle large volumes of digital documents &mdash; from scanned insurance cards to completed intake forms.</p><h4>Opening File Explorer</h4><p>There are several ways to open File Explorer:</p><ul><li>Select the <strong>folder icon</strong> pinned to the taskbar (it looks like a yellow folder).</li><li>Press <strong>Windows key + E</strong> on your keyboard (the fastest method).</li><li>Right-click the Start button and select <strong>File Explorer</strong> from the menu.</li><li>Type <strong>&quot;File Explorer&quot;</strong> in the search bar and press Enter.</li></ul><h4>Understanding the File Explorer Layout</h4><p>When File Explorer opens, you will see several panels and areas:</p><ul><li><strong>Navigation pane (left side)</strong> &ndash; Displays a tree structure of key locations: Quick Access (frequently used folders), OneDrive, This PC (local drives), and Network locations. In a healthcare setting, you may also see mapped network drives where shared departmental files are stored.</li><li><strong>Address bar (top)</strong> &ndash; Shows your current location in the folder hierarchy. You can select any segment of the path to jump to that level, or type a path directly. For example, typing <em>C:\\Users\\JSmith\\Documents\\Patient_Forms</em> takes you directly to that folder.</li><li><strong>Content area (center)</strong> &ndash; Displays the files and folders in the current location. You can switch between different <strong>view modes</strong>: Large Icons (helpful for identifying image files like scanned documents), Details (shows file name, date modified, type, and size &mdash; best for document management), List, and Tiles.</li><li><strong>Ribbon or command bar (top)</strong> &ndash; Provides buttons for common actions like creating new folders, copying, pasting, renaming, and deleting. In Windows 11, this is a streamlined command bar with the most common actions visible and additional options in a &quot;...&quot; (more) menu.</li><li><strong>Search box (top right)</strong> &ndash; Allows you to search within the current folder and its subfolders. Type part of a file name, and matching results appear instantly.</li></ul><h4>Quick Access and Pinned Folders</h4><p><strong>Quick Access</strong> appears at the top of the Navigation pane and provides instant access to folders you use most often. Windows automatically adds frequently accessed folders, but you can also pin folders manually by right-clicking a folder and selecting <strong>Pin to Quick Access</strong>. For a healthcare professional, useful pinned folders might include:</p><ul><li>A &quot;Patient_Forms&quot; folder for frequently used intake documents</li><li>A &quot;Templates&quot; folder for letter and report templates</li><li>A shared network folder for the department's standard operating procedures</li><li>A &quot;Training_Materials&quot; folder for continuing education documents</li></ul><p>Quick Access saves you from navigating through multiple folder levels every time you need to reach a commonly used location.</p><blockquote><strong>Healthcare Connection:</strong> According to Microsoft's File Explorer documentation, Quick Access is designed to surface the files and folders you use most. In a medical office, pinning your most-used folders &mdash; such as patient intake forms and insurance verification templates &mdash; to Quick Access can save several minutes of navigation per day, adding up to significant time savings over weeks and months.</blockquote>",
+        "wordCount": 540
+      },
+      {
+        "id": "section-3",
+        "type": "text",
+        "title": "Essential File Operations",
+        "content": "<p>Managing files is a core skill for any healthcare professional. Whether you are saving a scanned insurance card, organizing patient correspondence, or archiving completed reports, you need to know how to create, rename, copy, move, and delete files and folders efficiently. Let's walk through each operation.</p><h4>Creating Files and Folders</h4><p>To create a new folder in File Explorer:</p><ol><li>Navigate to the location where you want the new folder (e.g., <em>Documents\\Clinic_Records</em>).</li><li>Select <strong>New</strong> in the command bar, then select <strong>Folder</strong>.</li><li>Type a descriptive name for the folder and press <strong>Enter</strong>.</li></ol><p>You can also right-click in any empty area of the content pane, select <strong>New</strong>, and choose <strong>Folder</strong> or a specific file type (such as Microsoft Word Document or Microsoft Excel Worksheet).</p><h4>Renaming Files and Folders</h4><p>To rename a file or folder:</p><ol><li>Right-click the item and select <strong>Rename</strong>, or select the item and press <strong>F2</strong>.</li><li>Type the new name and press <strong>Enter</strong>.</li></ol><p><strong>Important:</strong> When renaming files, do <em>not</em> change the file extension (the part after the last period, such as <em>.docx</em>, <em>.xlsx</em>, or <em>.pdf</em>). Changing the extension can make the file unreadable. Windows may hide extensions by default; you can show them by selecting <strong>View</strong> in the command bar and checking <strong>File name extensions</strong>.</p><h4>Copying and Moving Files</h4><p>There are several methods for copying and moving files:</p><ul><li><strong>Right-click method:</strong> Right-click the file, select <strong>Copy</strong> (or <strong>Cut</strong> to move), navigate to the destination folder, right-click in empty space, and select <strong>Paste</strong>.</li><li><strong>Keyboard shortcuts:</strong> Select the file, press <strong>Ctrl+C</strong> to copy (or <strong>Ctrl+X</strong> to cut), navigate to the destination, and press <strong>Ctrl+V</strong> to paste.</li><li><strong>Drag and drop:</strong> Click and drag a file from one location to another. Dragging between drives <em>copies</em> the file; dragging within the same drive <em>moves</em> it. Hold <strong>Ctrl</strong> while dragging to force a copy.</li></ul><p>The difference between <strong>copy</strong> and <strong>move</strong> is important: copying creates a duplicate in the new location (the original stays in place), while moving transfers the file entirely (the original is removed from the source location).</p><h4>Deleting Files and the Recycle Bin</h4><p>To delete a file or folder, select it and press the <strong>Delete</strong> key, or right-click and select <strong>Delete</strong>. Deleted items are moved to the <strong>Recycle Bin</strong>, a temporary holding area on the desktop. Items remain in the Recycle Bin until you empty it, giving you a safety net to recover accidentally deleted files.</p><p>To restore a deleted file:</p><ol><li>Open the <strong>Recycle Bin</strong> by double-clicking its desktop icon.</li><li>Find the file you want to recover.</li><li>Right-click the file and select <strong>Restore</strong>. The file returns to its original location.</li></ol><p>To permanently delete all items, right-click the Recycle Bin icon and select <strong>Empty Recycle Bin</strong>. Be cautious with this action &mdash; once the Recycle Bin is emptied, files cannot be easily recovered.</p><h4>Selecting Multiple Files</h4><p>Healthcare workers frequently need to work with multiple files at once &mdash; for example, moving all of Monday's scanned intake forms into a dated folder. Useful selection techniques include:</p><ul><li><strong>Ctrl+Click</strong> &ndash; Hold Ctrl and click individual files to select non-consecutive items.</li><li><strong>Shift+Click</strong> &ndash; Click the first file, hold Shift, and click the last file to select a consecutive range.</li><li><strong>Ctrl+A</strong> &ndash; Select all items in the current folder.</li></ul><blockquote><strong>Healthcare Connection:</strong> Imagine a billing specialist who needs to move 30 completed claim forms from a &quot;Processing&quot; folder to a &quot;Completed_January&quot; folder. Using Ctrl+A to select all files, then Ctrl+X and Ctrl+V to move them, completes the task in seconds rather than moving files one by one.</blockquote>",
+        "wordCount": 660
+      },
+      {
+        "id": "section-4",
+        "type": "text",
+        "title": "File Types Every Healthcare Professional Should Know",
+        "content": "<p>Files come in many different formats, each designed for a specific purpose. Recognizing common file types helps you choose the right application to open a file, avoid compatibility issues, and communicate effectively with colleagues and IT support. The file type is indicated by the <strong>file extension</strong> &mdash; the letters after the period at the end of a file name.</p><p>Here are the most common file types you will encounter in a healthcare workplace:</p><ul><li><strong>.docx</strong> (Microsoft Word Document) &ndash; Used for text-based documents such as patient letters, referral forms, clinic policies, and procedure manuals. Word documents support rich formatting, images, tables, and track changes for collaborative editing.</li><li><strong>.xlsx</strong> (Microsoft Excel Spreadsheet) &ndash; Used for data organized in rows and columns. Healthcare applications include supply inventory lists, staff scheduling grids, budget reports, and patient volume statistics.</li><li><strong>.pptx</strong> (Microsoft PowerPoint Presentation) &ndash; Used for slide-based presentations. Common in healthcare for staff training, orientation programs, patient education materials, and departmental reports.</li><li><strong>.pdf</strong> (Portable Document Format) &ndash; A universal format that preserves the exact appearance of a document regardless of what device or software opens it. PDFs are standard for insurance Explanation of Benefits (EOBs), signed consent forms, lab results, and any document that must look the same everywhere.</li><li><strong>.jpg / .png</strong> (Image files) &ndash; Common for scanned documents, medical images, clinic photos, and marketing materials. JPG files are compressed for smaller size; PNG files support transparency and are used for logos and graphics.</li><li><strong>.csv</strong> (Comma-Separated Values) &ndash; A plain-text format for tabular data. Used for importing and exporting data between systems &mdash; for example, exporting a patient list from the EHR to load into a mailing system.</li><li><strong>.txt</strong> (Plain Text) &ndash; A simple format with no formatting. Sometimes used for system logs, configuration files, or quick notes.</li><li><strong>.zip</strong> (Compressed Archive) &ndash; A compressed file that can contain multiple files and folders. Used for sending several related documents as a single attachment, such as a set of training materials or a batch of scanned records.</li></ul>",
+        "wordCount": 340
+      },
+      {
+        "id": "table-1",
+        "type": "table",
+        "title": "Common File Types in Healthcare Settings",
+        "sectionId": "section-4",
+        "placement": "after-section",
+        "table": {
+          "headers": [
+            "Extension",
+            "File Type",
+            "Opens With",
+            "Healthcare Example"
+          ],
+          "rows": [
+            [
+              ".docx",
+              "Word Document",
+              "Microsoft Word",
+              "Patient consent forms, referral letters, policy manuals"
+            ],
+            [
+              ".xlsx",
+              "Excel Spreadsheet",
+              "Microsoft Excel",
+              "Supply inventory, staff schedules, budget tracking"
+            ],
+            [
+              ".pptx",
+              "PowerPoint Presentation",
+              "Microsoft PowerPoint",
+              "New hire orientation, safety training slides"
+            ],
+            [
+              ".pdf",
+              "Portable Document Format",
+              "Adobe Reader, Edge browser",
+              "Insurance EOBs, signed consent forms, lab reports"
+            ],
+            [
+              ".jpg / .png",
+              "Image File",
+              "Photos app, image viewers",
+              "Scanned insurance cards, wound care photos, clinic logos"
+            ],
+            [
+              ".csv",
+              "Comma-Separated Values",
+              "Excel, Notepad, database apps",
+              "Patient lists exported from EHR, data imports between systems"
+            ],
+            [
+              ".txt",
+              "Plain Text",
+              "Notepad",
+              "System logs, configuration files, quick reference notes"
+            ],
+            [
+              ".zip",
+              "Compressed Archive",
+              "File Explorer, WinZip",
+              "Batch of scanned records, training material packages"
+            ]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-5",
+        "type": "text",
+        "title": "Healthcare File Naming Conventions and Organization",
+        "content": "<p>In a healthcare environment, proper file naming and folder organization are not just good habits &mdash; they are <strong>professional necessities</strong>. When multiple staff members access shared files, consistent naming prevents confusion, saves time, and supports compliance with record-keeping standards. A disorganized file system can lead to misfiled documents, duplicated work, and even compliance issues.</p><h4>Why File Naming Matters in Healthcare</h4><p>Consider this scenario: A medical records clerk needs to find a patient's signed consent form from three months ago. If the file was saved as <em>Scan001.pdf</em>, finding it among hundreds of similarly named scans would be nearly impossible. But if it was saved as <em>PT10452_2026-01-15_ConsentSurgery.pdf</em>, the clerk can immediately identify the patient, date, and document type.</p><h4>Recommended Healthcare File Naming Format</h4><p>A widely adopted convention in healthcare settings follows this pattern:</p><p><strong>[Identifier]_[Date]_[DocumentType]_[Version]</strong></p><p>Each component serves a specific purpose:</p><ul><li><strong>Identifier</strong> &ndash; A patient ID, employee ID, department code, or project name. <em>Never use the patient's full name in file names on shared drives</em>, as this can create HIPAA concerns. Use de-identified codes or medical record numbers (MRNs) assigned by the organization.</li><li><strong>Date</strong> &ndash; Use the ISO format <strong>YYYY-MM-DD</strong> (e.g., 2026-02-15). This format ensures that files sort chronologically when listed alphabetically. Avoid formats like MM/DD/YYYY because the forward slash is an illegal character in file names.</li><li><strong>Document Type</strong> &ndash; A brief, standardized descriptor such as <em>ConsentForm</em>, <em>LabResults</em>, <em>InsuranceVerification</em>, <em>ProgressNote</em>, or <em>ReferralLetter</em>.</li><li><strong>Version (optional)</strong> &ndash; A version indicator like <em>v1</em>, <em>v2</em>, or <em>FINAL</em> for documents that go through revisions.</li></ul><h4>File Naming Rules from Microsoft</h4><p>According to Microsoft's official documentation on file naming, Windows file names must follow these technical rules:</p><ul><li>File names cannot contain these characters: <strong>\\ / : * ? &quot; &lt; &gt; |</strong></li><li>File names should not exceed <strong>255 characters</strong> (including the path). Long file names combined with deep folder structures can exceed the maximum path length and cause errors.</li><li>Avoid leading or trailing spaces and periods.</li><li>Certain names are reserved by Windows and cannot be used as file names: <em>CON, PRN, AUX, NUL, COM1-COM9, LPT1-LPT9</em>.</li></ul><h4>Folder Organization Best Practices</h4><p>In addition to naming individual files well, organizing them into a logical folder structure is equally important. A recommended healthcare folder hierarchy might look like this:</p><ul><li><strong>Department folder</strong> (e.g., <em>Front_Desk</em>, <em>Billing</em>, <em>Clinical</em>)</li><li>&nbsp;&nbsp;&nbsp;&nbsp;<strong>Year folder</strong> (e.g., <em>2026</em>)</li><li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Month folder</strong> (e.g., <em>01_January</em>, <em>02_February</em>)</li><li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Document type subfolder</strong> (e.g., <em>Consent_Forms</em>, <em>Insurance_Verifications</em>)</li></ul><p>This hierarchical structure makes it easy for any staff member to locate documents, even if they did not create them. Combined with descriptive file names, this approach creates a self-documenting file system.</p><h4>Common File Naming Mistakes to Avoid</h4><p>Healthcare professionals commonly make these file naming mistakes:</p><ul><li><strong>Vague names</strong> &ndash; Names like <em>Document1.docx</em>, <em>Untitled.xlsx</em>, or <em>New Folder</em> tell you nothing about the content.</li><li><strong>Using patient full names</strong> &ndash; This creates HIPAA risks on shared drives. Use patient ID numbers or MRNs instead.</li><li><strong>Inconsistent date formats</strong> &ndash; Mixing <em>01-15-2026</em>, <em>Jan 15 2026</em>, and <em>2026-01-15</em> makes sorting impossible. Standardize on YYYY-MM-DD.</li><li><strong>Spaces in file names</strong> &ndash; While Windows allows spaces, they can cause issues with some systems and web applications. Use underscores (_) or hyphens (-) instead.</li><li><strong>Not including version information</strong> &ndash; Saving over previous versions without version numbers means you cannot recover earlier drafts.</li></ul><blockquote><strong>Healthcare Connection:</strong> A well-organized digital filing system mirrors the discipline required in physical medical records management. Just as paper charts follow strict filing protocols, digital healthcare documents require consistent naming and organization to ensure patient safety, regulatory compliance, and operational efficiency.</blockquote>",
+        "wordCount": 760
+      },
+      {
+        "id": "table-2",
+        "type": "table",
+        "title": "Healthcare File Naming Examples",
+        "sectionId": "section-5",
+        "placement": "after-section",
+        "table": {
+          "headers": [
+            "Poor File Name",
+            "Improved File Name",
+            "Why It Is Better"
+          ],
+          "rows": [
+            [
+              "Scan001.pdf",
+              "PT10452_2026-01-15_ConsentSurgery.pdf",
+              "Includes patient ID, date (sortable format), and document type"
+            ],
+            [
+              "budget.xlsx",
+              "Billing_2026-Q1_SupplyBudget_v2.xlsx",
+              "Identifies department, time period, content, and version"
+            ],
+            [
+              "John Smith Referral.docx",
+              "PT20891_2026-02-10_ReferralCardiology.pdf",
+              "Uses patient ID instead of name (HIPAA compliant) and includes specialty"
+            ],
+            [
+              "New Folder",
+              "2026_02_February_InsuranceVerifications",
+              "Descriptive folder name within organized hierarchy"
+            ],
+            [
+              "notes.txt",
+              "StaffMtg_2026-02-12_ActionItems.txt",
+              "Identifies meeting type, date, and content purpose"
+            ],
+            [
+              "training (2).pptx",
+              "AllStaff_2026-01_HIPAARefresher_FINAL.pptx",
+              "Identifies audience, date, topic, and version status"
+            ]
+          ]
+        },
+        "styling": {
+          "headerBackground": "#1d6ba6",
+          "headerTextColor": "#ffffff",
+          "alternatingRows": true,
+          "borderColor": "#006ba6"
+        }
+      },
+      {
+        "id": "section-6",
+        "type": "text",
+        "title": "Analyzing File Management Strategies: Choosing the Right Approach",
+        "content": "<p>Now that you understand the tools and techniques of Windows file management, it is time to step back and think critically about <strong>how and why</strong> you organize files in specific ways. In a healthcare workplace, you will encounter different filing approaches across departments, inherited systems from previous staff, and situations where you need to evaluate which strategy best fits the need. This analytical thinking &mdash; comparing approaches, identifying weaknesses, and recommending improvements &mdash; is what separates a proficient user from someone who simply follows steps.</p><h4>Comparing Flat vs. Hierarchical Folder Structures</h4><p>A <strong>flat structure</strong> places all files in a single folder (or very few folders), relying on descriptive file names and the search function to locate items. A <strong>hierarchical structure</strong> uses nested folders organized by category, date, or department. Each approach has trade-offs:</p><ul><li><strong>Flat structure advantages:</strong> Simpler to set up, all files visible in one view, works well with small file counts (under 50 files). The Search function in File Explorer can compensate for lack of folder organization.</li><li><strong>Flat structure disadvantages:</strong> Becomes unmanageable as file count grows into the hundreds. Difficult to set folder-level permissions. Relies entirely on consistent file naming &mdash; one poorly named file can be lost.</li><li><strong>Hierarchical structure advantages:</strong> Scales well as file volume grows. Enables folder-level access permissions (critical for HIPAA compliance &mdash; restricting billing files to billing staff, for example). Provides visual organization that helps any staff member navigate, even without training.</li><li><strong>Hierarchical structure disadvantages:</strong> Requires upfront planning. Over-nesting (too many folder levels) can make paths exceed the 255-character Windows limit and slow navigation. Requires staff to follow the system consistently.</li></ul><h4>Diagnosing Common File Management Problems</h4><p>When you encounter a disorganized file system in a healthcare setting, you need to <strong>diagnose</strong> the root cause before recommending a fix. Consider these common scenarios and what they reveal:</p><ul><li><strong>Problem:</strong> Staff members cannot find files, even with the search function. <strong>Likely cause:</strong> Inconsistent or vague file naming (e.g., <em>Document1.docx</em>, <em>Scan003.pdf</em>). <strong>Fix:</strong> Implement a standardized naming convention and rename existing files in a batch.</li><li><strong>Problem:</strong> Multiple versions of the same document exist in different folders. <strong>Likely cause:</strong> No version control strategy. Staff copy files to work on them locally instead of editing in place. <strong>Fix:</strong> Establish a version numbering convention (v1, v2, FINAL) and designate one folder as the &ldquo;source of truth&rdquo; for each document type.</li><li><strong>Problem:</strong> A shared folder has grown to over 1,000 files and no subfolders. <strong>Likely cause:</strong> No one established a folder hierarchy, and files accumulated over months or years. <strong>Fix:</strong> Design a hierarchical structure (Year &gt; Month &gt; Document Type), then reorganize existing files. This is easier to do during a slow period than to defer indefinitely.</li><li><strong>Problem:</strong> Sensitive patient information appears in file names on a shared drive. <strong>Likely cause:</strong> No HIPAA-aware naming policy. <strong>Fix:</strong> Replace patient names with medical record numbers (MRNs) or patient IDs in all file names. Educate staff on de-identification requirements.</li></ul><h4>Evaluating a File System: Questions to Ask</h4><p>When analyzing any file management system &mdash; whether in a new job, after a department reorganization, or during a compliance audit &mdash; ask these diagnostic questions:</p><ol><li><strong>Scalability:</strong> Will this system still work when the file count doubles or triples?</li><li><strong>Findability:</strong> Can a new employee locate a specific document within 60 seconds without help?</li><li><strong>Security:</strong> Are sensitive files protected by folder-level permissions, or is everything accessible to everyone?</li><li><strong>Consistency:</strong> Do all staff follow the same naming and filing conventions, or has each person created their own approach?</li><li><strong>Recoverability:</strong> If a file is accidentally deleted or overwritten, can it be restored? Are backups in place?</li></ol><p>Answering these questions transforms your file management knowledge from &ldquo;I know how to copy a file&rdquo; to &ldquo;I can analyze whether a filing system meets our clinic's needs and recommend improvements.&rdquo;</p><blockquote><strong>Healthcare Connection:</strong> During a HIPAA compliance audit, an auditor examines how digital files are organized on the clinic's shared drive. The auditor asks: <em>How do you ensure that only authorized staff can access patient records? How do you prevent patient names from appearing in file names? How do you track document versions to ensure staff are using the most current forms?</em> Your ability to analyze file management practices &mdash; not just perform file operations &mdash; is what enables you to answer these questions confidently and identify gaps before an auditor does.</blockquote>",
+        "wordCount": 710
+      }
+    ],
+    "activities": [
+      {
+        "type": "knowledge-check",
+        "id": "kc-1-2-4",
+        "title": "Analyzing File Organization Strategies",
+        "prompt": "A small medical clinic has two departments that each developed their own file organization system. Department A stores all files in a single folder sorted by date (e.g., 2026-01-15_ConsentForm.pdf, 2026-01-15_LabResults.pdf). Department B uses a hierarchical folder structure: Year > Month > Document Type (e.g., 2026/01_January/Consent_Forms/PT10452_ConsentSurgery.pdf). A new office manager must recommend ONE system for the entire clinic. Which analysis BEST supports the decision?",
+        "options": [
+          "Department A's system is better because all files are in one place and the date-sorted names make them easy to find",
+          "Department B's system is better because hierarchical folders scale well as file volume grows, reduce visual clutter, and allow department-level access permissions on subfolders",
+          "Neither system is effective; the clinic should store all files in the Recycle Bin until they are needed",
+          "Both systems are equally effective and the manager should let each department keep its own approach"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Analyzing the two approaches reveals that Department B's hierarchical structure offers significant advantages for a growing clinic: subfolders keep individual folders manageable as volume increases, the structure supports granular access permissions (e.g., restricting the Billing folder to billing staff), and the consistent Year > Month > Type hierarchy makes it intuitive for any staff member to locate files. Department A's flat structure works for very small file counts but becomes unwieldy at scale — scrolling through hundreds of date-sorted files in a single folder is inefficient. Maintaining two different systems creates inconsistency and training overhead, so unifying under one approach is important.",
+        "placement": "after-section",
+        "sectionId": "section-5"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-1-2-1",
+        "title": "Windows 11 Navigation",
+        "prompt": "A medical receptionist needs to quickly open Microsoft Outlook but does not see its icon on the desktop or taskbar. What is the FASTEST way to find and launch Outlook on a Windows 11 computer?",
+        "options": [
+          "Shut down the computer and restart it to refresh the desktop icons",
+          "Type \"Outlook\" in the Search bar next to the Start button and press Enter",
+          "Open File Explorer and browse through the C: drive to find the Outlook program file",
+          "Right-click the desktop wallpaper and select \"New\" to create an Outlook shortcut"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Search bar next to the Start button is the fastest way to find and launch any application in Windows 11. Simply type the application name and press Enter. This is significantly faster than browsing through file directories, and you do not need to restart the computer or create a new shortcut.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-1-2-2",
+        "title": "File Operations",
+        "prompt": "A billing specialist accidentally deleted an important insurance verification document from the Billing folder. The Recycle Bin has NOT been emptied. What should the specialist do to recover the file?",
+        "options": [
+          "Check the Recycle Bin on the desktop, find the file, right-click it, and select Restore",
+          "Open File Explorer and search for the file in the original Billing folder",
+          "Create a new file with the same name to replace the deleted one",
+          "Contact the IT department to recover the file from a backup server"
+        ],
+        "correctAnswer": 0,
+        "explanation": "When a file is deleted in Windows, it is moved to the Recycle Bin rather than permanently erased. As long as the Recycle Bin has not been emptied, you can open it, find the deleted file, right-click it, and select Restore. The file will be returned to its original location. This is the simplest and fastest recovery method.",
+        "placement": "end-of-lesson"
+      },
+      {
+        "type": "knowledge-check",
+        "id": "kc-1-2-3",
+        "title": "Healthcare File Naming",
+        "prompt": "A clinic is implementing standardized file naming conventions. Which of the following file names BEST follows healthcare file naming best practices?",
+        "options": [
+          "John_Doe_consent_form_january.pdf",
+          "scan003.pdf",
+          "PT10452_2026-01-15_ConsentSurgery.pdf",
+          "Consent Form (final version).docx"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The name PT10452_2026-01-15_ConsentSurgery.pdf follows best practices: it uses a patient ID number instead of the patient's name (HIPAA compliant), includes the date in YYYY-MM-DD sortable format, clearly identifies the document type, uses underscores instead of spaces, and has the correct .pdf extension. The other options use patient names (HIPAA risk), vague names, or spaces and parentheses that can cause system issues.",
+        "placement": "end-of-lesson"
+      }
+    ]
+  },
+  "videoResources": [
+    {
+      "title": "Windows 11 — In-Depth Overview",
+      "url": "https://www.youtube.com/watch?v=UAUfMwjqZnw",
+      "source": "Kevin Stratvert",
+      "duration": "15:00",
+      "placement": "after-section",
+      "sectionId": "section-1"
+    },
+    {
+      "title": "Meet Windows 11: The Basics",
+      "url": "https://support.microsoft.com/en-us/meetwindows11",
+      "source": "Microsoft Support",
+      "duration": "10:00",
+      "placement": "after-section",
+      "sectionId": "section-3"
+    }
+  ],
+  "metadata": {
+    "totalWordCount": 4520,
+    "estimatedReadingTime": "19 minutes",
+    "bloomsLevel": "Analyzing",
+    "citations": [
+      "Microsoft. (2026). Find and open File Explorer. Retrieved from https://support.microsoft.com/en-us/windows/find-and-open-file-explorer-ef370130-1cca-9dc5-e0df-2f7416fe1cb1",
+      "Microsoft. (2026). File Explorer in Windows. Retrieved from https://support.microsoft.com/en-us/windows/file-explorer-in-windows-efbbfc1c-0c84-4ff4-823a-72ca3b1fbba4",
+      "Microsoft. (2026). Naming Files, Paths, and Namespaces. Retrieved from https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file",
+      "Microsoft. (2026). Tips for Windows 11. Retrieved from https://support.microsoft.com/en-us/windows/tips-for-windows-11-4b282e86-2021-4da0-99e2-7e1c1508e81b"
+    ],
+    "healthcareContext": {
+      "scenariosIncluded": [
+        "Medical receptionist snapping scheduling system and Outlook side-by-side",
+        "Pinning frequently used healthcare folders to Quick Access",
+        "Billing specialist moving completed claim forms between folders",
+        "Medical records clerk searching for patient consent form by file name",
+        "Implementing standardized file naming with patient IDs and dates",
+        "Comparing flat vs. hierarchical folder structures for clinic adoption",
+        "Diagnosing file management problems (duplicate versions, HIPAA naming violations)",
+        "HIPAA compliance audit evaluating file organization practices"
+      ],
+      "applicationsHighlighted": [
+        "Windows 11 desktop navigation and Start menu",
+        "File Explorer for healthcare document management",
+        "Snap Layouts for multitasking between EHR and Office apps",
+        "Quick Access for healthcare folder pinning",
+        "Recycle Bin for accidental deletion recovery",
+        "HIPAA-compliant file naming conventions",
+        "Analytical evaluation of file management strategies",
+        "File system troubleshooting and compliance gap analysis"
+      ]
+    }
+  }
+}
