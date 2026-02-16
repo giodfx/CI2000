@@ -5,11 +5,7 @@
   "duration": 90,
   "deliveryMode": "async",
   "objectives": [
-    "Apply character formatting (font, size, color, bold, italic, underline) to enhance document readability (CO-4)",
-    "Configure paragraph formatting (alignment, line spacing, indentation, bullets, numbering) for professional layout (CO-4)",
-    "Insert and format tables to organize structured healthcare data (CO-4)",
-    "Insert, position, and resize graphics and images within documents (CO-4)",
-    "Utilize Find and Replace, spell check, and other editing tools (CO-4)"
+    "Apply text, paragraph, and table formatting to produce readable healthcare documents (CO-4)"
   ],
   "sourceChunks": [
     {

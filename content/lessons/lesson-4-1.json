@@ -5,10 +5,7 @@
   "duration": 90,
   "deliveryMode": "async",
   "objectives": [
-    "Navigate the Excel interface and identify key components (cells, rows, columns, sheets, formula bar) (CO-6)",
-    "Enter, edit, and format different data types (text, numbers, dates) in cells (CO-6)",
-    "Apply number formatting, cell styles, column widths, and row heights for readable worksheets (CO-6)",
-    "Create basic spreadsheets for tracking healthcare data (patient vitals, schedules, inventories) (CO-6)"
+    "Navigate Excel and create formatted spreadsheets for healthcare data entry and tracking (CO-6)"
   ],
   "sourceChunks": [
     {

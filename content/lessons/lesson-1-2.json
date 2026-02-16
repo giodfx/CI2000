@@ -5,9 +5,7 @@
   "duration": 90,
   "deliveryMode": "async",
   "objectives": [
-    "Navigate the Windows 11 desktop, taskbar, and Start menu to locate and launch applications (CO-2)",
-    "Create, rename, copy, move, and delete files and folders using File Explorer (CO-2)",
-    "Apply healthcare-appropriate file naming conventions to organize medical documentation (CO-2)"
+    "Navigate Windows and organize files and folders using healthcare file management conventions (CO-2)"
   ],
   "sourceChunks": [
     {

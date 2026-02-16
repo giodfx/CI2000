@@ -5,10 +5,7 @@
   "duration": 90,
   "deliveryMode": "async",
   "objectives": [
-    "Insert and configure multimedia elements including images, audio, and video (CO-5)",
-    "Apply slide transitions and object animations purposefully (CO-5)",
-    "Create SmartArt graphics and charts to visualize healthcare information (CO-5)",
-    "Record narration and create video presentations in PowerPoint (CO-5)"
+    "Enhance presentations with multimedia elements, transitions, and purposeful animations (CO-5)"
   ],
   "sourceChunks": [
     {

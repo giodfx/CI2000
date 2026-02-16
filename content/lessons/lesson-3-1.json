@@ -5,11 +5,7 @@
   "duration": 90,
   "deliveryMode": "async",
   "objectives": [
-    "Create a new presentation using blank slides and templates (CO-5)",
-    "Apply slide layouts, themes, and color variants for consistent design (CO-5)",
-    "Enter, format, and arrange text on slides using text boxes and placeholders (CO-5)",
-    "Insert, position, and resize images, shapes, and clip art (CO-5)",
-    "Rearrange, duplicate, and delete slides to refine presentation flow (CO-5)"
+    "Create presentations using templates, themes, images, and slide layouts for healthcare communication (CO-5)"
   ],
   "sourceChunks": [
     {

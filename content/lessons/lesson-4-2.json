@@ -5,10 +5,7 @@
   "duration": 90,
   "deliveryMode": "async",
   "objectives": [
-    "Construct formulas using arithmetic operators (+, -, *, /) and cell references (CO-6)",
-    "Differentiate between relative, absolute, and mixed cell references (CO-6)",
-    "Apply common functions: SUM, AVERAGE, COUNT, MIN, MAX, IF (CO-6)",
-    "Sort and filter data to identify patterns in healthcare datasets (CO-7)"
+    "Construct formulas and functions (SUM, AVERAGE, COUNT, IF) to analyze healthcare data (CO-6)"
   ],
   "sourceChunks": [
     {

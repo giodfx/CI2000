@@ -5,10 +5,7 @@
   "duration": 90,
   "deliveryMode": "async",
   "objectives": [
-    "Apply design principles (contrast, alignment, repetition, proximity) for clear healthcare presentations (CO-5)",
-    "Utilize Slide Master and custom layouts for organizational consistency (CO-5)",
-    "Prepare presentations for delivery using Presenter View and rehearsal tools (CO-5)",
-    "Describe best practices for presenting healthcare information to diverse audiences (CO-5)"
+    "Apply design principles and use delivery tools to prepare effective healthcare presentations (CO-5)"
   ],
   "sourceChunks": [
     {

@@ -5,9 +5,7 @@
   "duration": 90,
   "deliveryMode": "async",
   "objectives": [
-    "Identify major software categories and provide healthcare-specific examples of each (CO-1)",
-    "Differentiate between hardware and software components in a healthcare computing environment (CO-1)",
-    "Describe how the Microsoft 365 suite supports common healthcare administrative tasks (CO-1, CO-7)"
+    "Classify computer software types and explain how productivity suites support healthcare workflows (CO-1)"
   ],
   "sourceChunks": [
     {

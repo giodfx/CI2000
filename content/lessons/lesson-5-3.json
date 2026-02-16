@@ -5,10 +5,7 @@
   "duration": 90,
   "deliveryMode": "async",
   "objectives": [
-    "Create and format Excel tables with structured references for healthcare data management (CO-6, CO-7)",
-    "Apply advanced sorting and multi-level filtering to organize patient and operational records (CO-7)",
-    "Use VLOOKUP and XLOOKUP functions to retrieve patient data from structured tables (CO-6)",
-    "Generate summary reports using subtotals and basic PivotTables from healthcare datasets (CO-7)"
+    "Use Excel tables, lookup functions, and pivot tables to manage and summarize healthcare data (CO-6, CO-7)"
   ],
   "sourceChunks": [
     {

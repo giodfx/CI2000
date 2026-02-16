@@ -5,10 +5,7 @@
   "duration": 90,
   "deliveryMode": "async",
   "objectives": [
-    "Create new Word documents from blank templates and saved templates (CO-4)",
-    "Enter, select, edit, and navigate text using keyboard and mouse techniques (CO-4)",
-    "Save documents in multiple formats (.docx, .pdf) for different healthcare purposes (CO-4)",
-    "Apply digital file and folder management to organize Word documents (CO-2)"
+    "Create, edit, and save Word documents in multiple formats for healthcare purposes (CO-4)"
   ],
   "sourceChunks": [
     {

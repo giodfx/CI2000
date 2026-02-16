@@ -5,10 +5,7 @@
   "duration": 90,
   "deliveryMode": "async",
   "objectives": [
-    "Apply effective internet search techniques to locate healthcare information efficiently (CO-3)",
-    "Evaluate the credibility and reliability of online health information sources (CO-3)",
-    "Compose and send professional emails with attachments using Microsoft Outlook (CO-7)",
-    "Use the Outlook calendar to create appointments and schedule meetings (CO-7)"
+    "Evaluate online healthcare information sources and compose professional communications in Outlook (CO-3, CO-7)"
   ],
   "sourceChunks": [
     {

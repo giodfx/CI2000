@@ -5,10 +5,7 @@
   "duration": 90,
   "deliveryMode": "async",
   "objectives": [
-    "Define database terminology including records, fields, tables, keys, and relationships (CO-7)",
-    "Identify healthcare database types such as EHR, practice management, pharmacy, and lab information systems (CO-7)",
-    "Explain how databases support patient care, billing, and regulatory compliance in healthcare settings (CO-7)",
-    "Describe data privacy and security requirements for healthcare databases under HIPAA (CO-7)"
+    "Explain how databases (EHR, practice management) support healthcare operations and patient care (CO-7)"
   ],
   "sourceChunks": [
     {

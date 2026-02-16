@@ -5,10 +5,7 @@
   "duration": 90,
   "deliveryMode": "async",
   "objectives": [
-    "Import and export data between Word and Excel documents (CO-7)",
-    "Embed and link Excel tables and charts in Word documents (CO-7)",
-    "Apply data validation techniques to ensure healthcare data accuracy (CO-6)",
-    "Create formatted reports that combine narrative text with spreadsheet data (CO-7)"
+    "Integrate Excel data with Word documents and apply data validation for healthcare accuracy (CO-6, CO-7)"
   ],
   "sourceChunks": [
     {

@@ -5,10 +5,7 @@
   "duration": 90,
   "deliveryMode": "async",
   "objectives": [
-    "Create column, bar, line, pie, and combination charts from healthcare data (CO-6)",
-    "Select the appropriate chart type for a given data relationship such as comparison, trend, composition, or distribution (CO-7)",
-    "Customize chart elements including titles, legends, data labels, and axes (CO-6)",
-    "Interpret healthcare data visualizations to support clinical and administrative decision-making (CO-7)"
+    "Create and customize charts to visualize healthcare data patterns and trends (CO-6, CO-7)"
   ],
   "sourceChunks": [
     {

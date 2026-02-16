@@ -5,9 +5,7 @@
   "duration": 90,
   "deliveryMode": "async",
   "objectives": [
-    "Apply built-in styles and themes to create consistent, professional documents (CO-4)",
-    "Utilize and customize Word templates for standardized healthcare forms and correspondence (CO-4)",
-    "Create and modify headers, footers, page numbers, and document properties (CO-4)"
+    "Use styles, themes, and templates to create standardized multi-page healthcare documents (CO-4)"
   ],
   "sourceChunks": [
     {
